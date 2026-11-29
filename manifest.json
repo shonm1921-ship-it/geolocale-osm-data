@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:04:37.660Z",
+ "generated": "2026-11-29T09:05:13.528Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -23436,13 +23436,13 @@
    "w": -2.2775,
    "n": 52.6672,
    "e": -1.9704,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 7046,
-   "lines": 4895,
-   "buildings": 176459,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 7057,
+   "lines": 4878,
+   "buildings": 176458,
    "source": "region-4.osm.pbf+region-4.osm.pbf+region-4.osm.pbf",
-   "bytes": 1469430,
-   "rawBytes": 5644288,
+   "bytes": 1472140,
+   "rawBytes": 5656576,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/wolverhampton.sqlite.gz"
   },
   {
