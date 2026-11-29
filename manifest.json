@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:22:53.292Z",
+ "generated": "2026-11-29T11:23:43.581Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1812,13 +1812,13 @@
    "w": 17.0963,
    "n": 44.8393,
    "e": 17.3042,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 2678,
-   "lines": 440,
-   "buildings": 56145,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 2733,
+   "lines": 441,
+   "buildings": 56153,
    "source": "region-9.osm.pbf",
-   "bytes": 455778,
-   "rawBytes": 1728512,
+   "bytes": 460001,
+   "rawBytes": 1740800,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/banjaluka.sqlite.gz"
   },
   {
@@ -13950,13 +13950,13 @@
    "w": 17.7017,
    "n": 43.411,
    "e": 17.9006,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 2577,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 2581,
    "lines": 478,
-   "buildings": 19563,
+   "buildings": 19562,
    "source": "region-9.osm.pbf",
-   "bytes": 334965,
-   "rawBytes": 1187840,
+   "bytes": 335838,
+   "rawBytes": 1191936,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/mostar.sqlite.gz"
   },
   {
@@ -19084,13 +19084,13 @@
    "w": 18.2166,
    "n": 43.9294,
    "e": 18.5384,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 3674,
-   "lines": 943,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 3678,
+   "lines": 772,
    "buildings": 85094,
    "source": "region-9.osm.pbf",
-   "bytes": 667765,
-   "rawBytes": 2363392,
+   "bytes": 655793,
+   "rawBytes": 2318336,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/sarajevo.sqlite.gz"
   },
   {
@@ -22161,13 +22161,13 @@
    "w": 18.5728,
    "n": 44.6092,
    "e": 18.8426,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 793,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 794,
    "lines": 466,
-   "buildings": 23473,
+   "buildings": 23571,
    "source": "region-9.osm.pbf",
-   "bytes": 228000,
-   "rawBytes": 856064,
+   "bytes": 228720,
+   "rawBytes": 860160,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/tuzla.sqlite.gz"
   },
   {
