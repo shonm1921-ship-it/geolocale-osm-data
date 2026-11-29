@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:31:45.128Z",
+ "generated": "2026-11-29T10:34:43.020Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -18574,13 +18574,13 @@
    "w": -111.9879,
    "n": 40.8464,
    "e": -111.7211,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 13047,
-   "lines": 5749,
-   "buildings": 252494,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 13087,
+   "lines": 5759,
+   "buildings": 254449,
    "source": "region-1.osm.pbf",
-   "bytes": 2218172,
-   "rawBytes": 9011200,
+   "bytes": 2224087,
+   "rawBytes": 9048064,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/saltlakecity.sqlite.gz"
   },
   {
