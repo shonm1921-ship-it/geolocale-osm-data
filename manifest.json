@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:28:42.791Z",
+ "generated": "2026-11-29T11:29:21.891Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -17843,13 +17843,13 @@
    "w": -104.7638,
    "n": 50.5478,
    "e": -104.4842,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 4352,
-   "lines": 1301,
-   "buildings": 99979,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 4354,
+   "lines": 1305,
+   "buildings": 100062,
    "source": "region-6.osm.pbf",
-   "bytes": 613724,
-   "rawBytes": 2322432,
+   "bytes": 614887,
+   "rawBytes": 2326528,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/regina.sqlite.gz"
   },
   {
@@ -19152,13 +19152,13 @@
    "w": -106.7898,
    "n": 52.2224,
    "e": -106.4602,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 5003,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 5010,
    "lines": 1094,
-   "buildings": 105064,
+   "buildings": 105693,
    "source": "region-6.osm.pbf",
-   "bytes": 688420,
-   "rawBytes": 2723840,
+   "bytes": 695174,
+   "rawBytes": 2744320,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/saskatoon.sqlite.gz"
   },
   {
