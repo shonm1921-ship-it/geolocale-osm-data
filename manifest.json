@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:35:15.288Z",
+ "generated": "2026-11-29T09:36:20.478Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11060,13 +11060,13 @@
    "w": 102.5657,
    "n": 25.1374,
    "e": 102.9072,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 5521,
-   "lines": 5890,
-   "buildings": 13914,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 5553,
+   "lines": 5973,
+   "buildings": 14218,
    "source": "region-3.osm.pbf",
-   "bytes": 1196271,
-   "rawBytes": 4354048,
+   "bytes": 1215529,
+   "rawBytes": 4435968,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kunming.sqlite.gz"
   },
   {
