@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:03:28.557Z",
+ "generated": "2026-11-29T09:04:17.022Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1642,12 +1642,12 @@
    "w": 116.7326,
    "n": -1.1326,
    "e": 117.0174,
-   "osm_date": "2026-10-31T21:23:06Z",
+   "osm_date": "2026-11-28T21:20:38Z",
    "places": 1405,
    "lines": 609,
    "buildings": 190134,
    "source": "region-2.osm.pbf",
-   "bytes": 389041,
+   "bytes": 389112,
    "rawBytes": 1601536,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/balikpapan.sqlite.gz"
   },
@@ -16840,12 +16840,12 @@
    "w": 109.2506,
    "n": 0.0674,
    "e": 109.4294,
-   "osm_date": "2026-10-31T21:23:06Z",
+   "osm_date": "2026-11-28T21:20:38Z",
    "places": 867,
    "lines": 665,
    "buildings": 214184,
    "source": "region-2.osm.pbf",
-   "bytes": 329515,
+   "bytes": 329520,
    "rawBytes": 1249280,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/pontianak.sqlite.gz"
   },
@@ -18659,13 +18659,13 @@
    "w": 117.0409,
    "n": -0.3618,
    "e": 117.2596,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 2752,
-   "lines": 569,
-   "buildings": 228440,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 2753,
+   "lines": 573,
+   "buildings": 228510,
    "source": "region-2.osm.pbf",
-   "bytes": 591891,
-   "rawBytes": 2433024,
+   "bytes": 592292,
+   "rawBytes": 2424832,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/samarinda.sqlite.gz"
   },
   {
