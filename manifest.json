@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:32:10.265Z",
+ "generated": "2026-11-29T09:32:39.989Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -18846,13 +18846,13 @@
    "w": -66.189,
    "n": 18.5344,
    "e": -65.951,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 8220,
-   "lines": 1758,
-   "buildings": 277567,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 8452,
+   "lines": 1763,
+   "buildings": 277634,
    "source": "region-5.osm.pbf",
-   "bytes": 1251271,
-   "rawBytes": 4620288,
+   "bytes": 1272134,
+   "rawBytes": 4698112,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/sanjuanpr.sqlite.gz"
   },
   {
