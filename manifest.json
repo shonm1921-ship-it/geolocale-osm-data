@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:11:41.844Z",
+ "generated": "2026-11-29T10:12:43.895Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -7575,13 +7575,13 @@
    "w": 6.4225,
    "n": 53.3074,
    "e": 6.6913,
-   "osm_date": "2026-10-31T21:23:06Z",
+   "osm_date": "2026-11-28T21:20:38Z",
    "places": 4099,
-   "lines": 5579,
-   "buildings": 149254,
+   "lines": 5633,
+   "buildings": 149306,
    "source": "region-1.osm.pbf+region-1.osm.pbf",
-   "bytes": 1523005,
-   "rawBytes": 6180864,
+   "bytes": 1538340,
+   "rawBytes": 6275072,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/groningen.sqlite.gz"
   },
   {
