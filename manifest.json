@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:30:01.831Z",
+ "generated": "2026-11-29T08:30:04.371Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -23827,13 +23827,13 @@
    "w": 105.9939,
    "n": 38.8674,
    "e": 106.4661,
-   "osm_date": "2026-10-31T21:23:06Z",
+   "osm_date": "2026-11-28T21:20:38Z",
    "places": 507,
-   "lines": 3258,
+   "lines": 3264,
    "buildings": 7598,
    "source": "region-1.osm.pbf",
-   "bytes": 504248,
-   "rawBytes": 2109440,
+   "bytes": 504634,
+   "rawBytes": 2113536,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/yinchuan.sqlite.gz"
   },
   {
