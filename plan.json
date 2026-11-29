@@ -2114,6 +2114,34 @@
    "continent": "asia"
   },
   {
+   "city": "kohphangan",
+   "name": "Koh Phangan",
+   "country": "Thailand",
+   "s": 9.6082,
+   "w": 99.8978,
+   "n": 9.8632,
+   "e": 100.134,
+   "centres": 11,
+   "regions": [
+    "thailand"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "kohtao",
+   "name": "Koh Tao",
+   "country": "Thailand",
+   "s": 9.9966,
+   "w": 99.7528,
+   "n": 10.1903,
+   "e": 99.9182,
+   "centres": 8,
+   "regions": [
+    "thailand"
+   ],
+   "continent": "asia"
+  },
+  {
    "city": "krabi",
    "name": "Krabi",
    "country": "Thailand",
@@ -21837,6 +21865,8 @@
    "cities": [
     "huahin",
     "kohsamui",
+    "kohphangan",
+    "kohtao",
     "krabi",
     "chiangrai",
     "khonkaen",
