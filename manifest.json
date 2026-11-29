@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:48:00.091Z",
+ "generated": "2026-11-29T12:52:13.682Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -3070,13 +3070,13 @@
    "w": -71.2132,
    "n": 42.4634,
    "e": -70.9502,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 18012,
-   "lines": 7941,
-   "buildings": 325996,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 18090,
+   "lines": 7934,
+   "buildings": 325977,
    "source": "region-9.osm.pbf",
-   "bytes": 3154153,
-   "rawBytes": 12009472,
+   "bytes": 3168740,
+   "rawBytes": 12083200,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/boston.sqlite.gz"
   },
   {
