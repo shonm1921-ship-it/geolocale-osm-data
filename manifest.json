@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:59:50.363Z",
+ "generated": "2026-11-29T08:59:58.339Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -9785,13 +9785,13 @@
    "w": 8.2323,
    "n": 49.1041,
    "e": 8.5727,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 19946,
-   "lines": 5064,
-   "buildings": 171834,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 20223,
+   "lines": 5074,
+   "buildings": 171966,
    "source": "region-1.osm.pbf+region-1.osm.pbf",
-   "bytes": 2441532,
-   "rawBytes": 8867840,
+   "bytes": 2471631,
+   "rawBytes": 8994816,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/karlsruhe.sqlite.gz"
   },
   {
@@ -16517,13 +16517,13 @@
    "w": 8.5655,
    "n": 48.9583,
    "e": 8.8051,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 4181,
-   "lines": 1499,
-   "buildings": 74910,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 4186,
+   "lines": 1501,
+   "buildings": 75049,
    "source": "region-1.osm.pbf",
-   "bytes": 650888,
-   "rawBytes": 2396160,
+   "bytes": 653823,
+   "rawBytes": 2408448,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/pforzheim.sqlite.gz"
   },
   {
