@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:54:57.318Z",
+ "generated": "2026-11-29T08:55:16.157Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -14545,13 +14545,13 @@
    "w": 120.4805,
    "n": 32.4574,
    "e": 121.2495,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 2288,
-   "lines": 10203,
-   "buildings": 32576,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 2292,
+   "lines": 10207,
+   "buildings": 32647,
    "source": "region-4.osm.pbf+region-4.osm.pbf",
-   "bytes": 1444683,
-   "rawBytes": 5713920,
+   "bytes": 1438424,
+   "rawBytes": 5672960,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nantong.sqlite.gz"
   },
   {
@@ -19458,13 +19458,13 @@
    "w": 121.2412,
    "n": 31.3274,
    "e": 121.6128,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 14446,
-   "lines": 11022,
-   "buildings": 76849,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 14518,
+   "lines": 11066,
+   "buildings": 76993,
    "source": "region-4.osm.pbf",
-   "bytes": 2710108,
-   "rawBytes": 9654272,
+   "bytes": 2723888,
+   "rawBytes": 9699328,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/shanghai.sqlite.gz"
   },
   {
