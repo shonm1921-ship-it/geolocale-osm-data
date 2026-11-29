@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:17:07.980Z",
+ "generated": "2026-11-29T10:18:47.439Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -15055,13 +15055,13 @@
    "w": 5.6907,
    "n": 51.9333,
    "e": 5.9931,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 7921,
-   "lines": 4640,
-   "buildings": 252742,
+   "osm_date": "2026-11-27T21:21:21Z",
+   "places": 7934,
+   "lines": 4653,
+   "buildings": 253148,
    "source": "region-1.osm.pbf+region-1.osm.pbf+region-1.osm.pbf+region-1.osm.pbf",
-   "bytes": 1582422,
-   "rawBytes": 6135808,
+   "bytes": 1587449,
+   "rawBytes": 6156288,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/nijmegen.sqlite.gz"
   },
   {
