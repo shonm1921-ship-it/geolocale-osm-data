@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:10:17.815Z",
+ "generated": "2026-11-29T13:10:20.031Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -6861,13 +6861,13 @@
    "w": -119.9091,
    "n": 36.9274,
    "e": -119.6259,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 3963,
-   "lines": 3367,
-   "buildings": 81982,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 3964,
+   "lines": 3368,
+   "buildings": 82019,
    "source": "region-8.osm.pbf",
-   "bytes": 954488,
-   "rawBytes": 3874816,
+   "bytes": 955543,
+   "rawBytes": 3878912,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/fresno.sqlite.gz"
   },
   {
@@ -18370,13 +18370,13 @@
    "w": -121.6162,
    "n": 38.7174,
    "e": -121.2881,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 7543,
-   "lines": 4100,
-   "buildings": 209963,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 7568,
+   "lines": 4113,
+   "buildings": 213627,
    "source": "region-8.osm.pbf",
-   "bytes": 1454515,
-   "rawBytes": 5869568,
+   "bytes": 1467604,
+   "rawBytes": 5931008,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/sacramento.sqlite.gz"
   },
   {
@@ -18812,13 +18812,13 @@
    "w": -122.5502,
    "n": 37.8694,
    "e": -122.304,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 13512,
-   "lines": 3108,
-   "buildings": 183854,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 13555,
+   "lines": 3118,
+   "buildings": 183874,
    "source": "region-8.osm.pbf",
-   "bytes": 1821633,
-   "rawBytes": 6914048,
+   "bytes": 1832379,
+   "rawBytes": 6983680,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/sanfrancisco.sqlite.gz"
   },
   {
