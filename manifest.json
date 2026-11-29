@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:07:21.079Z",
+ "generated": "2026-11-29T11:07:22.227Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -3359,13 +3359,13 @@
    "w": 152.9161,
    "n": -27.3796,
    "e": 153.1239,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 16068,
-   "lines": 7970,
-   "buildings": 107175,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 16101,
+   "lines": 7975,
+   "buildings": 107496,
    "source": "region-6.osm.pbf",
-   "bytes": 2185947,
-   "rawBytes": 8003584,
+   "bytes": 2196298,
+   "rawBytes": 8069120,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/brisbane.sqlite.gz"
   },
   {
@@ -3835,13 +3835,13 @@
    "w": 145.5986,
    "n": -16.6726,
    "e": 145.8485,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 1913,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 1929,
    "lines": 1252,
-   "buildings": 51188,
+   "buildings": 51209,
    "source": "region-6.osm.pbf",
-   "bytes": 406535,
-   "rawBytes": 1536000,
+   "bytes": 408517,
+   "rawBytes": 1540096,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/cairns.sqlite.gz"
   },
   {
@@ -21719,13 +21719,13 @@
    "w": 151.8395,
    "n": -27.3976,
    "e": 152.056,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 1713,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 1716,
    "lines": 1304,
-   "buildings": 13128,
+   "buildings": 13133,
    "source": "region-6.osm.pbf",
-   "bytes": 325347,
-   "rawBytes": 1269760,
+   "bytes": 326428,
+   "rawBytes": 1277952,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/toowoomba.sqlite.gz"
   },
   {
@@ -21821,13 +21821,13 @@
    "w": 146.6607,
    "n": -19.0826,
    "e": 146.9214,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 1466,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 1471,
    "lines": 1484,
-   "buildings": 19114,
+   "buildings": 19115,
    "source": "region-6.osm.pbf",
-   "bytes": 379381,
-   "rawBytes": 1531904,
+   "bytes": 379578,
+   "rawBytes": 1536000,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/townsville.sqlite.gz"
   },
   {
