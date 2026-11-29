@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:02:44.961Z",
+ "generated": "2026-11-29T11:03:18.825Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -673,12 +673,12 @@
    "w": 128.0501,
    "n": -3.5798,
    "e": 128.272,
-   "osm_date": "2026-10-31T21:23:06Z",
+   "osm_date": "2026-11-28T21:20:38Z",
    "places": 534,
    "lines": 303,
-   "buildings": 69545,
+   "buildings": 69542,
    "source": "region-9.osm.pbf",
-   "bytes": 160553,
+   "bytes": 160563,
    "rawBytes": 634880,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/ambon.sqlite.gz"
   },
@@ -21294,12 +21294,12 @@
    "w": 127.2606,
    "n": 0.9024,
    "e": 127.4534,
-   "osm_date": "2026-10-31T21:23:06Z",
+   "osm_date": "2026-11-28T21:20:38Z",
    "places": 261,
    "lines": 155,
    "buildings": 47124,
    "source": "region-9.osm.pbf",
-   "bytes": 94727,
+   "bytes": 94820,
    "rawBytes": 405504,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/ternate.sqlite.gz"
   },
