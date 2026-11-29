@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:53:36.125Z",
+ "generated": "2026-11-29T10:53:49.971Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -16211,13 +16211,13 @@
    "w": 2.1856,
    "n": 48.9544,
    "e": 2.4875,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 132798,
-   "lines": 17971,
-   "buildings": 612424,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 133617,
+   "lines": 18047,
+   "buildings": 612404,
    "source": "region-5.osm.pbf",
-   "bytes": 14967883,
-   "rawBytes": 49852416,
+   "bytes": 15108883,
+   "rawBytes": 50442240,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/paris.sqlite.gz"
   },
   {
