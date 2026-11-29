@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:26:49.684Z",
+ "generated": "2026-11-29T09:28:04.137Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -20529,13 +20529,13 @@
    "w": -4.103,
    "n": 51.7341,
    "e": -3.8158,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 3633,
-   "lines": 1934,
-   "buildings": 38089,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 3645,
+   "lines": 1949,
+   "buildings": 41052,
    "source": "region-4.osm.pbf",
-   "bytes": 612487,
-   "rawBytes": 2187264,
+   "bytes": 624518,
+   "rawBytes": 2285568,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/swansea.sqlite.gz"
   },
   {
