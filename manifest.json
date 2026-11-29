@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:42:19.370Z",
+ "generated": "2026-11-29T10:44:52.974Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -3036,13 +3036,13 @@
    "w": -0.7125,
    "n": 44.935,
    "e": -0.461,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 20040,
-   "lines": 3041,
-   "buildings": 381461,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 20069,
+   "lines": 3050,
+   "buildings": 381485,
    "source": "region-1.osm.pbf",
-   "bytes": 2603761,
-   "rawBytes": 9252864,
+   "bytes": 2611977,
+   "rawBytes": 9302016,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/bordeaux.sqlite.gz"
   },
   {
