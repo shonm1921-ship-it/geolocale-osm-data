@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:32:28.291Z",
+ "generated": "2026-11-29T12:32:52.562Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -4617,13 +4617,13 @@
    "w": 28.6662,
    "n": 47.1221,
    "e": 28.9873,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 40762,
-   "lines": 3055,
-   "buildings": 85732,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 40772,
+   "lines": 3068,
+   "buildings": 86530,
    "source": "region-9.osm.pbf",
-   "bytes": 3187548,
-   "rawBytes": 12152832,
+   "bytes": 3192640,
+   "rawBytes": 12181504,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/chisinau.sqlite.gz"
   },
   {
