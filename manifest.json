@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:59:02.410Z",
+ "generated": "2026-11-29T08:59:42.607Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -7303,13 +7303,13 @@
    "w": -5.7905,
    "n": 43.6216,
    "e": -5.529,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 3304,
-   "lines": 1227,
-   "buildings": 24108,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 3337,
+   "lines": 1241,
+   "buildings": 24207,
    "source": "region-4.osm.pbf",
-   "bytes": 497998,
-   "rawBytes": 1679360,
+   "bytes": 502256,
+   "rawBytes": 1695744,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/gijon.sqlite.gz"
   },
   {
@@ -15922,13 +15922,13 @@
    "w": -5.9579,
    "n": 43.4545,
    "e": -5.7073,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 5755,
-   "lines": 1531,
-   "buildings": 22539,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 5760,
+   "lines": 1533,
+   "buildings": 22565,
    "source": "region-4.osm.pbf",
-   "bytes": 742315,
-   "rawBytes": 2547712,
+   "bytes": 743849,
+   "rawBytes": 2560000,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/oviedo.sqlite.gz"
   },
   {
