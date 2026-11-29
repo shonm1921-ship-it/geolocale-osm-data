@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:26:03.258Z",
+ "generated": "2026-11-29T13:36:13.428Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1443,7 +1443,7 @@
    "lines": 2510,
    "buildings": 59870,
    "source": "region-5.osm.pbf",
-   "bytes": 500925,
+   "bytes": 500908,
    "rawBytes": 1970176,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/ayutthaya.sqlite.gz"
   },
@@ -1783,7 +1783,7 @@
    "lines": 22230,
    "buildings": 489004,
    "source": "region-5.osm.pbf",
-   "bytes": 6434816,
+   "bytes": 6434734,
    "rawBytes": 23986176,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/bangkok.sqlite.gz"
   },
@@ -3619,7 +3619,7 @@
    "lines": 1295,
    "buildings": 848,
    "source": "region-5.osm.pbf",
-   "bytes": 229450,
+   "bytes": 229447,
    "rawBytes": 954368,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/buriram.sqlite.gz"
   },
@@ -4486,7 +4486,7 @@
    "lines": 5549,
    "buildings": 60967,
    "source": "region-5.osm.pbf",
-   "bytes": 1969135,
+   "bytes": 1969128,
    "rawBytes": 6873088,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/chiangmai.sqlite.gz"
   },
@@ -4503,7 +4503,7 @@
    "lines": 1591,
    "buildings": 9087,
    "source": "region-5.osm.pbf",
-   "bytes": 462582,
+   "bytes": 462573,
    "rawBytes": 1699840,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/chiangrai.sqlite.gz"
   },
@@ -4673,7 +4673,7 @@
    "lines": 1866,
    "buildings": 14382,
    "source": "region-5.osm.pbf",
-   "bytes": 354369,
+   "bytes": 354350,
    "rawBytes": 1449984,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/chonburi.sqlite.gz"
   },
@@ -8158,7 +8158,7 @@
    "lines": 1200,
    "buildings": 144808,
    "source": "region-5.osm.pbf",
-   "bytes": 619551,
+   "bytes": 619519,
    "rawBytes": 2301952,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/hatyai.sqlite.gz"
   },
@@ -8583,7 +8583,7 @@
    "lines": 532,
    "buildings": 27086,
    "source": "region-5.osm.pbf",
-   "bytes": 255397,
+   "bytes": 255384,
    "rawBytes": 978944,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/huahin.sqlite.gz"
   },
@@ -9603,7 +9603,7 @@
    "lines": 403,
    "buildings": 5248,
    "source": "region-5.osm.pbf",
-   "bytes": 186923,
+   "bytes": 186922,
    "rawBytes": 753664,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kanchanaburi.sqlite.gz"
   },
@@ -10181,7 +10181,7 @@
    "lines": 2329,
    "buildings": 9334,
    "source": "region-5.osm.pbf",
-   "bytes": 530279,
+   "bytes": 530257,
    "rawBytes": 2170880,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/khonkaen.sqlite.gz"
   },
@@ -10645,6 +10645,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kohat.sqlite.gz"
   },
   {
+   "city": "kohphangan",
+   "name": "Koh Phangan",
+   "country": "Thailand",
+   "s": 9.6082,
+   "w": 99.8978,
+   "n": 9.8632,
+   "e": 100.134,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 1962,
+   "lines": 125,
+   "buildings": 2530,
+   "source": "region-5.osm.pbf",
+   "bytes": 218282,
+   "rawBytes": 765952,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kohphangan.sqlite.gz"
+  },
+  {
    "city": "kohsamui",
    "name": "Koh Samui",
    "country": "Thailand",
@@ -10657,9 +10674,26 @@
    "lines": 215,
    "buildings": 9496,
    "source": "region-5.osm.pbf",
-   "bytes": 283039,
+   "bytes": 283029,
    "rawBytes": 987136,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kohsamui.sqlite.gz"
+  },
+  {
+   "city": "kohtao",
+   "name": "Koh Tao",
+   "country": "Thailand",
+   "s": 9.9966,
+   "w": 99.7528,
+   "n": 10.1903,
+   "e": 99.9182,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 780,
+   "lines": 3,
+   "buildings": 1257,
+   "source": "region-5.osm.pbf",
+   "bytes": 81554,
+   "rawBytes": 303104,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kohtao.sqlite.gz"
   },
   {
    "city": "kolhapur",
@@ -10895,7 +10929,7 @@
    "lines": 682,
    "buildings": 8267,
    "source": "region-5.osm.pbf",
-   "bytes": 351137,
+   "bytes": 351103,
    "rawBytes": 1245184,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/krabi.sqlite.gz"
   },
@@ -11320,7 +11354,7 @@
    "lines": 1056,
    "buildings": 4464,
    "source": "region-5.osm.pbf",
-   "bytes": 323307,
+   "bytes": 323292,
    "rawBytes": 1224704,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/lampang.sqlite.gz"
   },
@@ -14329,7 +14363,7 @@
    "lines": 1319,
    "buildings": 5420,
    "source": "region-5.osm.pbf",
-   "bytes": 350943,
+   "bytes": 350933,
    "rawBytes": 1470464,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nakhonpathom.sqlite.gz"
   },
@@ -14346,7 +14380,7 @@
    "lines": 1404,
    "buildings": 3115,
    "source": "region-5.osm.pbf",
-   "bytes": 334217,
+   "bytes": 334214,
    "rawBytes": 1372160,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nakhonratchasima.sqlite.gz"
   },
@@ -14363,7 +14397,7 @@
    "lines": 384,
    "buildings": 2093,
    "source": "region-5.osm.pbf",
-   "bytes": 128868,
+   "bytes": 128865,
    "rawBytes": 544768,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nakhonsawan.sqlite.gz"
   },
@@ -14380,7 +14414,7 @@
    "lines": 389,
    "buildings": 2643,
    "source": "region-5.osm.pbf",
-   "bytes": 144289,
+   "bytes": 144279,
    "rawBytes": 614400,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nakhonsithammarat.sqlite.gz"
   },
@@ -15162,7 +15196,7 @@
    "lines": 4026,
    "buildings": 83742,
    "source": "region-5.osm.pbf",
-   "bytes": 1127178,
+   "bytes": 1127134,
    "rawBytes": 4284416,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nonthaburi.sqlite.gz"
   },
@@ -16012,7 +16046,7 @@
    "lines": 3189,
    "buildings": 52518,
    "source": "region-5.osm.pbf",
-   "bytes": 830831,
+   "bytes": 830786,
    "rawBytes": 3145728,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/pakkret.sqlite.gz"
   },
@@ -16318,7 +16352,7 @@
    "lines": 1204,
    "buildings": 16692,
    "source": "region-5.osm.pbf",
-   "bytes": 792483,
+   "bytes": 792475,
    "rawBytes": 2699264,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/pattaya.sqlite.gz"
   },
@@ -16556,7 +16590,7 @@
    "lines": 1107,
    "buildings": 10753,
    "source": "region-5.osm.pbf",
-   "bytes": 340914,
+   "bytes": 340895,
    "rawBytes": 1376256,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/phitsanulok.sqlite.gz"
   },
@@ -16607,7 +16641,7 @@
    "lines": 2087,
    "buildings": 84757,
    "source": "region-5.osm.pbf",
-   "bytes": 1197064,
+   "bytes": 1197051,
    "rawBytes": 3911680,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/phuket.sqlite.gz"
   },
@@ -17797,7 +17831,7 @@
    "lines": 977,
    "buildings": 16261,
    "source": "region-5.osm.pbf",
-   "bytes": 343667,
+   "bytes": 343660,
    "rawBytes": 1298432,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/rayong.sqlite.gz"
   },
@@ -18732,7 +18766,7 @@
    "lines": 3571,
    "buildings": 157005,
    "source": "region-5.osm.pbf",
-   "bytes": 910492,
+   "bytes": 910475,
    "rawBytes": 3645440,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/samutprakan.sqlite.gz"
   },
@@ -20007,7 +20041,7 @@
    "lines": 309,
    "buildings": 24371,
    "source": "region-5.osm.pbf",
-   "bytes": 168690,
+   "bytes": 168687,
    "rawBytes": 700416,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/songkhla.sqlite.gz"
   },
@@ -20449,7 +20483,7 @@
    "lines": 400,
    "buildings": 4133,
    "source": "region-5.osm.pbf",
-   "bytes": 152661,
+   "bytes": 152662,
    "rawBytes": 618496,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/suratthani.sqlite.gz"
   },
@@ -20466,7 +20500,7 @@
    "lines": 735,
    "buildings": 313,
    "source": "region-5.osm.pbf",
-   "bytes": 126817,
+   "bytes": 126812,
    "rawBytes": 540672,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/surin.sqlite.gz"
   },
@@ -22217,7 +22251,7 @@
    "lines": 2055,
    "buildings": 11791,
    "source": "region-5.osm.pbf",
-   "bytes": 336842,
+   "bytes": 336818,
    "rawBytes": 1458176,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/ubonratchathani.sqlite.gz"
   },
@@ -22251,7 +22285,7 @@
    "lines": 2779,
    "buildings": 2187,
    "source": "region-5.osm.pbf",
-   "bytes": 361860,
+   "bytes": 361853,
    "rawBytes": 1462272,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/udonthani.sqlite.gz"
   },
