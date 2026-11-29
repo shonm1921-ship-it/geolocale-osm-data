@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:05:13.528Z",
+ "generated": "2026-11-29T09:05:38.203Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -22280,12 +22280,12 @@
    "w": 106.6795,
    "n": 47.9924,
    "e": 107.0705,
-   "osm_date": "2026-11-21T21:20:51Z",
-   "places": 8662,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 8663,
    "lines": 1555,
-   "buildings": 223706,
+   "buildings": 223740,
    "source": "region-2.osm.pbf",
-   "bytes": 1288050,
+   "bytes": 1288626,
    "rawBytes": 5181440,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/ulaanbaatar.sqlite.gz"
   },
