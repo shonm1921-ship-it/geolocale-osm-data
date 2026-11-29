@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:02:27.647Z",
+ "generated": "2026-11-29T09:03:28.557Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11587,13 +11587,13 @@
    "w": -1.7561,
    "n": 53.9144,
    "e": -1.3938,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 8995,
-   "lines": 5654,
-   "buildings": 292018,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 9009,
+   "lines": 5691,
+   "buildings": 292348,
    "source": "region-4.osm.pbf+region-4.osm.pbf",
-   "bytes": 1986586,
-   "rawBytes": 6897664,
+   "bytes": 1994819,
+   "rawBytes": 6930432,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/leeds.sqlite.gz"
   },
   {
@@ -13559,13 +13559,13 @@
    "w": -1.3644,
    "n": 54.6472,
    "e": -1.0637,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 2775,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 2778,
    "lines": 2383,
-   "buildings": 38446,
+   "buildings": 38447,
    "source": "region-4.osm.pbf+region-4.osm.pbf",
-   "bytes": 661167,
-   "rawBytes": 2580480,
+   "bytes": 661432,
+   "rawBytes": 2584576,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/middlesbrough.sqlite.gz"
   },
   {
@@ -23912,13 +23912,13 @@
    "w": -1.2401,
    "n": 54.0373,
    "e": -0.9595,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 6966,
-   "lines": 2234,
-   "buildings": 62102,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 6971,
+   "lines": 2240,
+   "buildings": 62329,
    "source": "region-4.osm.pbf",
-   "bytes": 957514,
-   "rawBytes": 3375104,
+   "bytes": 960050,
+   "rawBytes": 3387392,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/york.sqlite.gz"
   },
   {
