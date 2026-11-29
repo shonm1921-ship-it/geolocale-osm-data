@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:17:46.547Z",
+ "generated": "2026-11-29T11:18:22.963Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -13236,12 +13236,12 @@
    "w": 31.0448,
    "n": -26.2226,
    "e": 31.2272,
-   "osm_date": "2026-10-31T21:23:06Z",
+   "osm_date": "2026-11-28T21:20:38Z",
    "places": 210,
    "lines": 120,
-   "buildings": 37039,
+   "buildings": 37036,
    "source": "region-7.osm.pbf",
-   "bytes": 146462,
+   "bytes": 146442,
    "rawBytes": 598016,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/mbabane.sqlite.gz"
   },
