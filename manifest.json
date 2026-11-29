@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:12:08.222Z",
+ "generated": "2026-11-29T09:12:17.256Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -18183,13 +18183,13 @@
    "w": 11.9361,
    "n": 54.2453,
    "e": 12.2513,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 29880,
-   "lines": 3416,
-   "buildings": 85383,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 29874,
+   "lines": 3417,
+   "buildings": 85411,
    "source": "region-1.osm.pbf",
-   "bytes": 2433331,
-   "rawBytes": 9224192,
+   "bytes": 2435219,
+   "rawBytes": 9248768,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/rostock.sqlite.gz"
   },
   {
