@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:00:48.319Z",
+ "generated": "2026-11-29T10:01:36.304Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -20172,13 +20172,13 @@
    "w": -90.4192,
    "n": 38.7234,
    "e": -90.1038,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 27490,
-   "lines": 7213,
-   "buildings": 74601,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 27760,
+   "lines": 7236,
+   "buildings": 75308,
    "source": "region-2.osm.pbf+region-2.osm.pbf",
-   "bytes": 2806729,
-   "rawBytes": 10547200,
+   "bytes": 2828090,
+   "rawBytes": 10629120,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/stlouis.sqlite.gz"
   },
   {
