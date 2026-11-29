@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:01:57.658Z",
+ "generated": "2026-11-29T09:02:27.647Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -7082,13 +7082,13 @@
    "w": 18.4463,
    "n": 54.4824,
    "e": 18.7757,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 16153,
-   "lines": 3961,
-   "buildings": 85704,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 21430,
+   "lines": 3992,
+   "buildings": 85826,
    "source": "region-5.osm.pbf",
-   "bytes": 2068962,
-   "rawBytes": 7340032,
+   "bytes": 2360665,
+   "rawBytes": 8486912,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/gdansk.sqlite.gz"
   },
   {
@@ -7099,13 +7099,13 @@
    "w": 18.3471,
    "n": 54.6089,
    "e": 18.6689,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 9353,
-   "lines": 3121,
-   "buildings": 78977,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 9423,
+   "lines": 3146,
+   "buildings": 79030,
    "source": "region-5.osm.pbf",
-   "bytes": 1355734,
-   "rawBytes": 4771840,
+   "bytes": 1365363,
+   "rawBytes": 4804608,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/gdynia.sqlite.gz"
   },
   {
@@ -19934,13 +19934,13 @@
    "w": 16.8889,
    "n": 54.5367,
    "e": 17.1465,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 1973,
-   "lines": 1055,
-   "buildings": 23914,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 1981,
+   "lines": 1059,
+   "buildings": 23984,
    "source": "region-5.osm.pbf",
-   "bytes": 406704,
-   "rawBytes": 1540096,
+   "bytes": 407916,
+   "rawBytes": 1544192,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/slupsk.sqlite.gz"
   },
   {
