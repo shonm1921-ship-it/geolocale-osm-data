@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:08:35.962Z",
+ "generated": "2026-11-29T09:08:37.996Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -20053,13 +20053,13 @@
    "w": -1.5419,
    "n": 51.0074,
    "e": -1.2631,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 4483,
-   "lines": 4377,
-   "buildings": 195716,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 4489,
+   "lines": 4380,
+   "buildings": 197356,
    "source": "region-4.osm.pbf",
-   "bytes": 1215792,
-   "rawBytes": 4825088,
+   "bytes": 1218894,
+   "rawBytes": 4837376,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/southampton.sqlite.gz"
   },
   {
