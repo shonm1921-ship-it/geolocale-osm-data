@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:42:36.911Z",
+ "generated": "2026-11-29T09:43:31.667Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -16738,13 +16738,13 @@
    "w": 19.5703,
    "n": 52.6139,
    "e": 19.8572,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 1431,
-   "lines": 1035,
-   "buildings": 36271,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 1450,
+   "lines": 1036,
+   "buildings": 36393,
    "source": "region-5.osm.pbf",
-   "bytes": 398161,
-   "rawBytes": 1482752,
+   "bytes": 400696,
+   "rawBytes": 1486848,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/plock.sqlite.gz"
   },
   {
@@ -17520,13 +17520,13 @@
    "w": 21.0487,
    "n": 51.4975,
    "e": 21.3038,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 11904,
-   "lines": 1754,
-   "buildings": 78251,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 11991,
+   "lines": 1769,
+   "buildings": 78406,
    "source": "region-5.osm.pbf",
-   "bytes": 1250419,
-   "rawBytes": 4259840,
+   "bytes": 1257287,
+   "rawBytes": 4304896,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/radom.sqlite.gz"
   },
   {
@@ -23198,13 +23198,13 @@
    "w": 20.8448,
    "n": 52.3364,
    "e": 21.2,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 87674,
-   "lines": 7205,
-   "buildings": 270455,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 89004,
+   "lines": 7229,
+   "buildings": 270791,
    "source": "region-5.osm.pbf",
-   "bytes": 8479772,
-   "rawBytes": 29429760,
+   "bytes": 8581533,
+   "rawBytes": 29839360,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/warsaw.sqlite.gz"
   },
   {
