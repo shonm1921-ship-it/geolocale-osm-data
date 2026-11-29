@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:58:31.174Z",
+ "generated": "2026-11-29T08:58:59.665Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2339,12 +2339,12 @@
    "w": -88.2863,
    "n": 17.5854,
    "e": -88.1114,
-   "osm_date": "2026-10-31T21:23:06Z",
+   "osm_date": "2026-11-28T21:20:38Z",
    "places": 924,
    "lines": 353,
    "buildings": 17409,
    "source": "region-4.osm.pbf",
-   "bytes": 160310,
+   "bytes": 160298,
    "rawBytes": 634880,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/belizecity.sqlite.gz"
   },
