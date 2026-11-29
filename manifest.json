@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:51:47.640Z",
+ "generated": "2026-11-29T08:52:06.243Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -7677,13 +7677,13 @@
    "w": 106.3447,
    "n": 26.7474,
    "e": 106.8253,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 1090,
-   "lines": 7093,
-   "buildings": 4427,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 1096,
+   "lines": 7111,
+   "buildings": 4443,
    "source": "region-3.osm.pbf",
-   "bytes": 785274,
-   "rawBytes": 3018752,
+   "bytes": 787512,
+   "rawBytes": 3031040,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/guiyang.sqlite.gz"
   },
   {
