@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:53:30.197Z",
+ "generated": "2026-11-29T09:53:44.720Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2509,13 +2509,13 @@
    "w": 13.1933,
    "n": 52.6163,
    "e": 13.5727,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 115141,
-   "lines": 10402,
-   "buildings": 718468,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 115499,
+   "lines": 10427,
+   "buildings": 719280,
    "source": "region-2.osm.pbf+region-2.osm.pbf",
-   "bytes": 11570817,
-   "rawBytes": 41066496,
+   "bytes": 11667377,
+   "rawBytes": 41549824,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/berlin.sqlite.gz"
   },
   {
@@ -5110,13 +5110,13 @@
    "w": 14.2253,
    "n": 51.8536,
    "e": 14.4649,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 4082,
-   "lines": 1569,
-   "buildings": 45072,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 4111,
+   "lines": 1567,
+   "buildings": 45086,
    "source": "region-2.osm.pbf",
-   "bytes": 607378,
-   "rawBytes": 2220032,
+   "bytes": 610309,
+   "rawBytes": 2228224,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/cottbus.sqlite.gz"
   },
   {
