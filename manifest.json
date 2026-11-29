@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:47:07.938Z",
+ "generated": "2026-11-29T11:48:06.182Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -214,13 +214,13 @@
    "w": 138.4118,
    "n": -34.7426,
    "e": 138.7489,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 21412,
-   "lines": 6845,
-   "buildings": 190469,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 21548,
+   "lines": 6893,
+   "buildings": 191249,
    "source": "region-9.osm.pbf",
-   "bytes": 2536022,
-   "rawBytes": 9490432,
+   "bytes": 2554951,
+   "rawBytes": 9560064,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/adelaide.sqlite.gz"
   },
   {
