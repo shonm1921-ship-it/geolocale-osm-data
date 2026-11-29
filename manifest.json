@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:44:52.974Z",
+ "generated": "2026-11-29T10:45:50.395Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -16925,13 +16925,13 @@
    "w": -122.8512,
    "n": 45.6574,
    "e": -122.5248,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 16280,
-   "lines": 8071,
-   "buildings": 419168,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 16330,
+   "lines": 8139,
+   "buildings": 419149,
    "source": "region-5.osm.pbf+region-5.osm.pbf",
-   "bytes": 3358193,
-   "rawBytes": 13316096,
+   "bytes": 3378762,
+   "rawBytes": 13369344,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/portlandor.sqlite.gz"
   },
   {
