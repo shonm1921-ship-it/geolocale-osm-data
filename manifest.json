@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:37:22.806Z",
+ "generated": "2026-11-29T08:37:37.221Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -22552,13 +22552,13 @@
    "w": 14.4038,
    "n": 35.9854,
    "e": 14.5982,
-   "osm_date": "2026-11-19T21:22:20Z",
-   "places": 5658,
-   "lines": 2106,
-   "buildings": 20960,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 5655,
+   "lines": 2107,
+   "buildings": 20961,
    "source": "region-2.osm.pbf",
-   "bytes": 837625,
-   "rawBytes": 2846720,
+   "bytes": 838374,
+   "rawBytes": 2850816,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/valletta.sqlite.gz"
   },
   {
