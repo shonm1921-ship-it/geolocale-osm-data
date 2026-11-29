@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:21:36.503Z",
+ "generated": "2026-11-29T09:21:47.034Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -16959,13 +16959,13 @@
    "w": 147.0817,
    "n": -9.3196,
    "e": 147.2883,
-   "osm_date": "2026-10-31T21:23:06Z",
+   "osm_date": "2026-11-28T21:20:38Z",
    "places": 801,
-   "lines": 562,
+   "lines": 569,
    "buildings": 13762,
    "source": "region-5.osm.pbf",
-   "bytes": 215003,
-   "rawBytes": 872448,
+   "bytes": 215677,
+   "rawBytes": 876544,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/portmoresby.sqlite.gz"
   },
   {
