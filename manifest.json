@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:27:07.339Z",
+ "generated": "2026-11-29T10:28:08.229Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -9411,12 +9411,12 @@
    "w": 31.4824,
    "n": 4.9574,
    "e": 31.6775,
-   "osm_date": "2026-11-21T21:20:51Z",
+   "osm_date": "2026-11-28T21:20:38Z",
    "places": 999,
    "lines": 310,
-   "buildings": 553656,
+   "buildings": 553667,
    "source": "region-0.osm.pbf",
-   "bytes": 389204,
+   "bytes": 389203,
    "rawBytes": 1339392,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/juba.sqlite.gz"
   },
