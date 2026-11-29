@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:37:37.221Z",
+ "generated": "2026-11-29T08:37:49.710Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -5365,13 +5365,13 @@
    "w": 121.1814,
    "n": 39.1174,
    "e": 121.8766,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 1950,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 1989,
    "lines": 4037,
-   "buildings": 27513,
+   "buildings": 27568,
    "source": "region-5.osm.pbf",
-   "bytes": 786486,
-   "rawBytes": 2957312,
+   "bytes": 789373,
+   "rawBytes": 2965504,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/dalian.sqlite.gz"
   },
   {
@@ -19577,13 +19577,13 @@
    "w": 123.2196,
    "n": 41.9874,
    "e": 123.5604,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 1601,
-   "lines": 4462,
-   "buildings": 7047,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 1608,
+   "lines": 4493,
+   "buildings": 7076,
    "source": "region-5.osm.pbf",
-   "bytes": 652618,
-   "rawBytes": 2449408,
+   "bytes": 656533,
+   "rawBytes": 2461696,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/shenyang.sqlite.gz"
   },
   {
