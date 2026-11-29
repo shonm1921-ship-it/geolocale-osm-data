@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:38:48.538Z",
+ "generated": "2026-11-29T11:39:50.031Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -8170,13 +8170,13 @@
    "w": -82.5163,
    "n": 23.2224,
    "e": -82.1617,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 9449,
-   "lines": 3031,
-   "buildings": 162708,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 9455,
+   "lines": 3034,
+   "buildings": 167486,
    "source": "region-7.osm.pbf",
-   "bytes": 1385539,
-   "rawBytes": 4497408,
+   "bytes": 1388287,
+   "rawBytes": 4505600,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/havana.sqlite.gz"
   },
   {
