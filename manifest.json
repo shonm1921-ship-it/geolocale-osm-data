@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:15:09.444Z",
+ "generated": "2026-11-29T11:16:05.215Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -13848,13 +13848,13 @@
    "w": -56.2892,
    "n": -34.8176,
    "e": -55.9708,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 6733,
-   "lines": 1122,
-   "buildings": 13715,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 6771,
+   "lines": 1125,
+   "buildings": 13757,
    "source": "region-7.osm.pbf",
-   "bytes": 845718,
-   "rawBytes": 3096576,
+   "bytes": 851941,
+   "rawBytes": 3117056,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/montevideo.sqlite.gz"
   },
   {
