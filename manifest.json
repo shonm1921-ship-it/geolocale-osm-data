@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:59:41.409Z",
+ "generated": "2026-11-29T11:59:46.345Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -15854,13 +15854,13 @@
    "w": -1.6459,
    "n": 12.4574,
    "e": -1.413,
-   "osm_date": "2026-11-21T21:20:51Z",
-   "places": 4119,
-   "lines": 955,
-   "buildings": 339002,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 4122,
+   "lines": 956,
+   "buildings": 339000,
    "source": "region-9.osm.pbf",
-   "bytes": 689809,
-   "rawBytes": 2514944,
+   "bytes": 690228,
+   "rawBytes": 2519040,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/ouagadougou.sqlite.gz"
   },
   {
