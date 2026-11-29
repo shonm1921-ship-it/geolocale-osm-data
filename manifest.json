@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:50:08.904Z",
+ "generated": "2026-11-29T08:50:12.625Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -17197,13 +17197,13 @@
    "w": 21.0585,
    "n": 42.7475,
    "e": 21.2796,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 3364,
-   "lines": 746,
-   "buildings": 50598,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 3365,
+   "lines": 749,
+   "buildings": 50597,
    "source": "region-1.osm.pbf",
-   "bytes": 524054,
-   "rawBytes": 1851392,
+   "bytes": 526592,
+   "rawBytes": 1859584,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/pristina.sqlite.gz"
   },
   {
