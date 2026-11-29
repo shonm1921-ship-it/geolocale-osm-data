@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:02:01.010Z",
+ "generated": "2026-11-29T10:03:38.236Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -22603,13 +22603,13 @@
    "w": -123.2593,
    "n": 49.3574,
    "e": -122.9667,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 20770,
-   "lines": 4817,
-   "buildings": 207819,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 21122,
+   "lines": 4981,
+   "buildings": 208019,
    "source": "region-3.osm.pbf",
-   "bytes": 2776816,
-   "rawBytes": 10481664,
+   "bytes": 2815594,
+   "rawBytes": 10645504,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/vancouver.sqlite.gz"
   },
   {
