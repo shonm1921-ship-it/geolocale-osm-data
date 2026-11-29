@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:10:20.031Z",
+ "generated": "2026-11-29T13:13:02.898Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11859,12 +11859,12 @@
    "w": 33.6806,
    "n": -13.8226,
    "e": 33.8644,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 669,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 671,
    "lines": 606,
-   "buildings": 364311,
+   "buildings": 364289,
    "source": "region-7.osm.pbf",
-   "bytes": 460725,
+   "bytes": 460683,
    "rawBytes": 1851392,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/lilongwe.sqlite.gz"
   },
