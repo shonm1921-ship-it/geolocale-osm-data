@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:25:24.609Z",
+ "generated": "2026-11-29T09:26:49.684Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -14987,12 +14987,12 @@
    "w": 2.0083,
    "n": 13.5994,
    "e": 2.1947,
-   "osm_date": "2026-11-21T21:20:51Z",
-   "places": 3697,
-   "lines": 657,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 3705,
+   "lines": 656,
    "buildings": 201199,
    "source": "region-2.osm.pbf",
-   "bytes": 577411,
+   "bytes": 577938,
    "rawBytes": 1974272,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/niamey.sqlite.gz"
   },
