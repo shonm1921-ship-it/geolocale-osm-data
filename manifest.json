@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:10:26.159Z",
+ "generated": "2026-11-29T09:11:35.620Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -3733,13 +3733,13 @@
    "w": 17.8827,
    "n": 53.2274,
    "e": 18.2323,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 5411,
-   "lines": 2764,
-   "buildings": 73838,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 5445,
+   "lines": 2772,
+   "buildings": 74349,
    "source": "region-4.osm.pbf",
-   "bytes": 987233,
-   "rawBytes": 3592192,
+   "bytes": 991971,
+   "rawBytes": 3608576,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/bydgoszcz.sqlite.gz"
   },
   {
@@ -21753,13 +21753,13 @@
    "w": 18.4644,
    "n": 53.0945,
    "e": 18.7748,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 9534,
-   "lines": 2659,
-   "buildings": 53589,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 9891,
+   "lines": 2662,
+   "buildings": 54045,
    "source": "region-4.osm.pbf",
-   "bytes": 1150054,
-   "rawBytes": 4026368,
+   "bytes": 1175377,
+   "rawBytes": 4120576,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/torun.sqlite.gz"
   },
   {
@@ -23385,13 +23385,13 @@
    "w": 18.9285,
    "n": 52.7329,
    "e": 19.183,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 2596,
-   "lines": 1316,
-   "buildings": 29328,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 2650,
+   "lines": 1321,
+   "buildings": 29431,
    "source": "region-4.osm.pbf",
-   "bytes": 463218,
-   "rawBytes": 1830912,
+   "bytes": 469454,
+   "rawBytes": 1843200,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/wloclawek.sqlite.gz"
   },
   {
