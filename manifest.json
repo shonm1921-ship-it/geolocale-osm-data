@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:39:12.484Z",
+ "generated": "2026-11-29T08:39:21.671Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -22824,12 +22824,12 @@
    "w": 55.3604,
    "n": -4.5276,
    "e": 55.5356,
-   "osm_date": "2026-10-31T21:23:06Z",
+   "osm_date": "2026-11-28T21:20:38Z",
    "places": 735,
    "lines": 256,
    "buildings": 24022,
    "source": "region-4.osm.pbf",
-   "bytes": 148857,
+   "bytes": 148865,
    "rawBytes": 561152,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/victoria.sqlite.gz"
   },
