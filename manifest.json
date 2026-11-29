@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:45:37.058Z",
+ "generated": "2026-11-29T11:47:04.042Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -21192,12 +21192,12 @@
    "w": -87.2875,
    "n": 14.1999,
    "e": -87.0905,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 2937,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 2939,
    "lines": 632,
-   "buildings": 104578,
+   "buildings": 104647,
    "source": "region-6.osm.pbf",
-   "bytes": 470495,
+   "bytes": 470414,
    "rawBytes": 1757184,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/tegucigalpa.sqlite.gz"
   },
