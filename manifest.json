@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:37:57.388Z",
+ "generated": "2026-11-29T09:38:12.561Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -17877,13 +17877,13 @@
    "w": 3.9068,
    "n": 49.3424,
    "e": 4.1601,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 10873,
-   "lines": 1871,
-   "buildings": 101223,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 10883,
+   "lines": 1873,
+   "buildings": 101274,
    "source": "region-1.osm.pbf",
-   "bytes": 1148724,
-   "rawBytes": 4038656,
+   "bytes": 1153520,
+   "rawBytes": 4059136,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/reims.sqlite.gz"
   },
   {
@@ -21991,13 +21991,13 @@
    "w": 3.9733,
    "n": 48.3715,
    "e": 4.1975,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 3738,
-   "lines": 1475,
-   "buildings": 84324,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 3751,
+   "lines": 1496,
+   "buildings": 84352,
    "source": "region-1.osm.pbf",
-   "bytes": 621022,
-   "rawBytes": 2232320,
+   "bytes": 623257,
+   "rawBytes": 2236416,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/troyes.sqlite.gz"
   },
   {
