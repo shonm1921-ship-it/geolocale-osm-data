@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:22:21.642Z",
+ "generated": "2026-11-29T11:22:53.292Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -5195,13 +5195,13 @@
    "w": -79.1275,
    "n": -2.8226,
    "e": -78.9125,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 7362,
-   "lines": 547,
-   "buildings": 45901,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 7406,
+   "lines": 553,
+   "buildings": 47030,
    "source": "region-7.osm.pbf",
-   "bytes": 878016,
-   "rawBytes": 2826240,
+   "bytes": 886408,
+   "rawBytes": 2854912,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/cuenca.sqlite.gz"
   },
   {
@@ -7643,13 +7643,13 @@
    "w": -80.0114,
    "n": -2.069,
    "e": -79.7973,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 10237,
-   "lines": 1905,
-   "buildings": 26647,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 10241,
+   "lines": 1909,
+   "buildings": 26660,
    "source": "region-7.osm.pbf",
-   "bytes": 1201049,
-   "rawBytes": 4030464,
+   "bytes": 1202579,
+   "rawBytes": 4038656,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/guayaquil.sqlite.gz"
   },
   {
@@ -17452,13 +17452,13 @@
    "w": -78.5794,
    "n": -0.1133,
    "e": -78.3596,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 14955,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 14964,
    "lines": 2290,
-   "buildings": 108348,
+   "buildings": 108332,
    "source": "region-7.osm.pbf",
-   "bytes": 1683766,
-   "rawBytes": 5287936,
+   "bytes": 1688039,
+   "rawBytes": 5304320,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/quito.sqlite.gz"
   },
   {
