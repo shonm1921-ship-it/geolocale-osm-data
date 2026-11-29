@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:30:16.659Z",
+ "generated": "2026-11-29T09:31:09.771Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -452,13 +452,13 @@
    "w": -106.7923,
    "n": 35.2174,
    "e": -106.4777,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 9683,
-   "lines": 2782,
-   "buildings": 222760,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 9855,
+   "lines": 2784,
+   "buildings": 222792,
    "source": "region-5.osm.pbf",
-   "bytes": 1560685,
-   "rawBytes": 6242304,
+   "bytes": 1572858,
+   "rawBytes": 6283264,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/albuquerque.sqlite.gz"
   },
   {
