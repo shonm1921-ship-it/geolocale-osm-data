@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:16:25.005Z",
+ "generated": "2026-11-29T12:16:49.959Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -14460,13 +14460,13 @@
    "w": 115.7192,
    "n": 28.7594,
    "e": 116.0408,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 3532,
-   "lines": 5991,
-   "buildings": 19907,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 3606,
+   "lines": 6131,
+   "buildings": 20282,
    "source": "region-8.osm.pbf",
-   "bytes": 1117760,
-   "rawBytes": 4345856,
+   "bytes": 1145805,
+   "rawBytes": 4452352,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nanchang.sqlite.gz"
   },
   {
