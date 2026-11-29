@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:42:52.684Z",
+ "generated": "2026-11-29T12:44:26.434Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1353,13 +1353,13 @@
    "w": 10.7666,
    "n": 48.4534,
    "e": 11.0175,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 15798,
-   "lines": 3615,
-   "buildings": 159978,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 15803,
+   "lines": 3614,
+   "buildings": 160007,
    "source": "region-8.osm.pbf",
-   "bytes": 1855203,
-   "rawBytes": 6914048,
+   "bytes": 1861422,
+   "rawBytes": 6946816,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/augsburg.sqlite.gz"
   },
   {
