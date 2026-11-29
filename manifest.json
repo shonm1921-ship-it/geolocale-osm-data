@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:39:07.903Z",
+ "generated": "2026-11-29T09:39:13.544Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -10261,13 +10261,13 @@
    "w": 20.5032,
    "n": 50.9214,
    "e": 20.7358,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 22167,
-   "lines": 1809,
-   "buildings": 54667,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 22540,
+   "lines": 1806,
+   "buildings": 54748,
    "source": "region-4.osm.pbf",
-   "bytes": 1799949,
-   "rawBytes": 6524928,
+   "bytes": 1825575,
+   "rawBytes": 6627328,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/kielce.sqlite.gz"
   },
   {
