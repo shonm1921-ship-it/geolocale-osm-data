@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:46:47.201Z",
+ "generated": "2026-11-29T08:46:49.492Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -17163,13 +17163,13 @@
    "w": -2.8277,
    "n": 53.8584,
    "e": -2.5746,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 2645,
-   "lines": 2275,
-   "buildings": 81588,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 2660,
+   "lines": 2280,
+   "buildings": 82004,
    "source": "region-4.osm.pbf",
-   "bytes": 659048,
-   "rawBytes": 2437120,
+   "bytes": 662125,
+   "rawBytes": 2457600,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/preston.sqlite.gz"
   },
   {
