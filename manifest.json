@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:21:07.766Z",
+ "generated": "2026-11-29T11:22:21.642Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -6385,13 +6385,13 @@
    "w": 10.9051,
    "n": 51.0663,
    "e": 11.1421,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 6350,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 6364,
    "lines": 1766,
-   "buildings": 62351,
+   "buildings": 62369,
    "source": "region-6.osm.pbf",
-   "bytes": 900392,
-   "rawBytes": 3207168,
+   "bytes": 904330,
+   "rawBytes": 3231744,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/erfurt.sqlite.gz"
   },
   {
@@ -7235,13 +7235,13 @@
    "w": 11.9556,
    "n": 50.9533,
    "e": 12.1901,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 2521,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 2519,
    "lines": 1464,
-   "buildings": 47030,
+   "buildings": 47029,
    "source": "region-6.osm.pbf",
-   "bytes": 496191,
-   "rawBytes": 1753088,
+   "bytes": 496406,
+   "rawBytes": 1757184,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/gera.sqlite.gz"
   },
   {
@@ -9207,13 +9207,13 @@
    "w": 11.4765,
    "n": 50.9956,
    "e": 11.7091,
-   "osm_date": "2026-10-31T21:23:06Z",
+   "osm_date": "2026-11-28T21:20:38Z",
    "places": 5463,
-   "lines": 1237,
-   "buildings": 38372,
+   "lines": 1238,
+   "buildings": 38384,
    "source": "region-6.osm.pbf",
-   "bytes": 657364,
-   "rawBytes": 2301952,
+   "bytes": 659551,
+   "rawBytes": 2314240,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/jena.sqlite.gz"
   },
   {
