@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:37:53.129Z",
+ "generated": "2026-11-29T08:38:20.425Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -20478,12 +20478,12 @@
    "w": 178.3491,
    "n": -18.0376,
    "e": 178.5326,
-   "osm_date": "2026-10-31T21:23:06Z",
+   "osm_date": "2026-11-28T21:20:38Z",
    "places": 700,
    "lines": 345,
    "buildings": 47662,
    "source": "region-5.osm.pbf",
-   "bytes": 203311,
+   "bytes": 203474,
    "rawBytes": 770048,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/suva.sqlite.gz"
   },
