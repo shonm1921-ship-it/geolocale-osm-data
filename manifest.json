@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:48:41.507Z",
+ "generated": "2026-11-29T08:49:28.847Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1166,13 +1166,13 @@
    "w": 58.1346,
    "n": 38.0716,
    "e": 58.5154,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 53401,
-   "lines": 1993,
-   "buildings": 65416,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 53521,
+   "lines": 2010,
+   "buildings": 65515,
    "source": "region-4.osm.pbf",
-   "bytes": 3341362,
-   "rawBytes": 13537280,
+   "bytes": 3350513,
+   "rawBytes": 13553664,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/ashgabat.sqlite.gz"
   },
   {
@@ -13083,7 +13083,7 @@
    "w": 61.74,
    "n": 37.7297,
    "e": 62.2773,
-   "osm_date": "2026-10-31T21:23:06Z",
+   "osm_date": "2026-11-28T21:20:38Z",
    "places": 349,
    "lines": 560,
    "buildings": 2600,
