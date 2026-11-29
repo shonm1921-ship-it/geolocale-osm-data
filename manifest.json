@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:08:18.549Z",
+ "generated": "2026-11-29T11:08:44.743Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -16789,13 +16789,13 @@
    "w": 19.1326,
    "n": 42.5234,
    "e": 19.3727,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 1458,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 1468,
    "lines": 1273,
    "buildings": 50651,
    "source": "region-9.osm.pbf",
-   "bytes": 436508,
-   "rawBytes": 1691648,
+   "bytes": 438493,
+   "rawBytes": 1699840,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/podgorica.sqlite.gz"
   },
   {
