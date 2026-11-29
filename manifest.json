@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:56:40.716Z",
+ "generated": "2026-11-29T09:56:54.050Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -22042,13 +22042,13 @@
    "w": -96.0764,
    "n": 36.2294,
    "e": -95.8616,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 5186,
-   "lines": 3606,
-   "buildings": 50047,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 5207,
+   "lines": 3607,
+   "buildings": 50145,
    "source": "region-2.osm.pbf",
-   "bytes": 910348,
-   "rawBytes": 3489792,
+   "bytes": 912997,
+   "rawBytes": 3510272,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/tulsa.sqlite.gz"
   },
   {
