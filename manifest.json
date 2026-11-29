@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:57:16.276Z",
+ "generated": "2026-11-29T11:58:00.953Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -8442,13 +8442,13 @@
    "w": 111.541,
    "n": 40.9274,
    "e": 111.919,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 625,
-   "lines": 1747,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 631,
+   "lines": 1769,
    "buildings": 3147,
    "source": "region-8.osm.pbf",
-   "bytes": 261328,
-   "rawBytes": 1011712,
+   "bytes": 263644,
+   "rawBytes": 1028096,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/hohhot.sqlite.gz"
   },
   {
