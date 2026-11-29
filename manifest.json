@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:47:37.319Z",
+ "generated": "2026-11-29T08:48:14.597Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -3138,13 +3138,13 @@
    "w": -1.9048,
    "n": 53.9045,
    "e": -1.6392,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 4524,
-   "lines": 2728,
-   "buildings": 109045,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 4534,
+   "lines": 2737,
+   "buildings": 109266,
    "source": "region-4.osm.pbf",
-   "bytes": 1021852,
-   "rawBytes": 3674112,
+   "bytes": 1024153,
+   "rawBytes": 3686400,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/bradford.sqlite.gz"
   },
   {
@@ -5909,13 +5909,13 @@
    "w": -1.2708,
    "n": 53.6145,
    "e": -1.0023,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 1226,
-   "lines": 1981,
-   "buildings": 8369,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 1227,
+   "lines": 1983,
+   "buildings": 8378,
    "source": "region-4.osm.pbf+region-4.osm.pbf",
-   "bytes": 391541,
-   "rawBytes": 1507328,
+   "bytes": 392759,
+   "rawBytes": 1511424,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/doncaster.sqlite.gz"
   },
   {
@@ -23164,13 +23164,13 @@
    "w": -1.6458,
    "n": 53.766,
    "e": -1.3738,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 3778,
-   "lines": 3257,
-   "buildings": 130811,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 3784,
+   "lines": 3276,
+   "buildings": 131001,
    "source": "region-4.osm.pbf+region-4.osm.pbf",
-   "bytes": 929961,
-   "rawBytes": 3510272,
+   "bytes": 933030,
+   "rawBytes": 3526656,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/wakefield.sqlite.gz"
   },
   {
