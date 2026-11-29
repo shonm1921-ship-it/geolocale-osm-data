@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:49:28.847Z",
+ "generated": "2026-11-29T08:49:38.695Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -9479,13 +9479,13 @@
    "w": 7.6462,
    "n": 49.515,
    "e": 7.8829,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 2346,
-   "lines": 1374,
-   "buildings": 53184,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 2350,
+   "lines": 1378,
+   "buildings": 53116,
    "source": "region-1.osm.pbf",
-   "bytes": 451787,
-   "rawBytes": 1757184,
+   "bytes": 453569,
+   "rawBytes": 1769472,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/kaiserslautern.sqlite.gz"
   },
   {
@@ -19764,13 +19764,13 @@
    "w": 7.9027,
    "n": 50.9811,
    "e": 8.1353,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 2526,
-   "lines": 2204,
-   "buildings": 87949,
+   "osm_date": "2026-11-27T21:21:21Z",
+   "places": 2531,
+   "lines": 2205,
+   "buildings": 87963,
    "source": "region-1.osm.pbf+region-1.osm.pbf",
-   "bytes": 618304,
-   "rawBytes": 2265088,
+   "bytes": 619650,
+   "rawBytes": 2269184,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/siegen.sqlite.gz"
   },
   {
@@ -21889,13 +21889,13 @@
    "w": 6.5193,
    "n": 49.827,
    "e": 6.7485,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 2912,
-   "lines": 1859,
-   "buildings": 55478,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 2915,
+   "lines": 1887,
+   "buildings": 55486,
    "source": "region-1.osm.pbf+region-1.osm.pbf",
-   "bytes": 599840,
-   "rawBytes": 2097152,
+   "bytes": 603749,
+   "rawBytes": 2121728,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/trier.sqlite.gz"
   },
   {
