@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:34:59.695Z",
+ "generated": "2026-11-29T10:35:58.063Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -13627,13 +13627,13 @@
    "w": -93.4112,
    "n": 45.0664,
    "e": -93.1268,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 21902,
-   "lines": 5861,
-   "buildings": 332351,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 21970,
+   "lines": 5878,
+   "buildings": 332901,
    "source": "region-0.osm.pbf",
-   "bytes": 2866767,
-   "rawBytes": 11378688,
+   "bytes": 2879764,
+   "rawBytes": 11436032,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/minneapolis.sqlite.gz"
   },
   {
