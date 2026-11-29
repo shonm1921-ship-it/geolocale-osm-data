@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:53:59.085Z",
+ "generated": "2026-11-29T08:54:17.302Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -129,13 +129,13 @@
    "w": -0.2807,
    "n": 5.7029,
    "e": -0.0333,
-   "osm_date": "2026-11-21T21:20:51Z",
-   "places": 8609,
-   "lines": 1346,
-   "buildings": 334064,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 8616,
+   "lines": 1344,
+   "buildings": 334148,
    "source": "region-3.osm.pbf",
-   "bytes": 1267957,
-   "rawBytes": 4108288,
+   "bytes": 1268894,
+   "rawBytes": 4112384,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/accra.sqlite.gz"
   },
   {
@@ -11043,13 +11043,13 @@
    "w": -1.7047,
    "n": 6.8015,
    "e": -1.5248,
-   "osm_date": "2026-11-21T21:20:51Z",
+   "osm_date": "2026-11-28T21:20:38Z",
    "places": 2169,
    "lines": 294,
-   "buildings": 202231,
+   "buildings": 202381,
    "source": "region-3.osm.pbf",
-   "bytes": 469004,
-   "rawBytes": 1667072,
+   "bytes": 469201,
+   "rawBytes": 1671168,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/kumasi.sqlite.gz"
   },
   {
@@ -20801,12 +20801,12 @@
    "w": -0.9383,
    "n": 9.4974,
    "e": -0.771,
-   "osm_date": "2026-11-21T21:20:51Z",
-   "places": 802,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 798,
    "lines": 114,
-   "buildings": 140668,
+   "buildings": 140699,
    "source": "region-3.osm.pbf",
-   "bytes": 277650,
+   "bytes": 277132,
    "rawBytes": 1003520,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/tamale.sqlite.gz"
   },
