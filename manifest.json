@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:31:22.203Z",
+ "generated": "2026-11-29T08:31:24.034Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -16942,12 +16942,12 @@
    "w": 57.4182,
    "n": -20.0893,
    "e": 57.5897,
-   "osm_date": "2026-11-21T21:20:51Z",
-   "places": 1926,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 1925,
    "lines": 984,
-   "buildings": 24438,
+   "buildings": 24439,
    "source": "region-3.osm.pbf",
-   "bytes": 331256,
+   "bytes": 331044,
    "rawBytes": 1187840,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/portlouis.sqlite.gz"
   },
