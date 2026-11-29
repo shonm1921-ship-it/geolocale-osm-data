@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:05:52.869Z",
+ "generated": "2026-11-29T09:07:16.137Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -6521,13 +6521,13 @@
    "w": -3.6483,
    "n": 50.8052,
    "e": -3.3637,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 6981,
-   "lines": 1658,
-   "buildings": 64278,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 7022,
+   "lines": 1672,
+   "buildings": 64549,
    "source": "region-4.osm.pbf",
-   "bytes": 867286,
-   "rawBytes": 3526656,
+   "bytes": 871685,
+   "rawBytes": 3543040,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/exeter.sqlite.gz"
   },
   {
