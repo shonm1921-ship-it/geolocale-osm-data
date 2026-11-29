@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:39:04.964Z",
+ "generated": "2026-11-29T12:39:33.471Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -13372,13 +13372,13 @@
    "w": -90.1394,
    "n": 35.2388,
    "e": -89.7976,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 14876,
-   "lines": 4678,
-   "buildings": 226490,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 14877,
+   "lines": 4687,
+   "buildings": 226516,
    "source": "region-8.osm.pbf+region-8.osm.pbf+region-8.osm.pbf",
-   "bytes": 2045944,
-   "rawBytes": 7786496,
+   "bytes": 2048864,
+   "rawBytes": 7806976,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/memphis.sqlite.gz"
   },
   {
@@ -14647,13 +14647,13 @@
    "w": -86.9394,
    "n": 36.2444,
    "e": -86.6763,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 5352,
-   "lines": 3711,
-   "buildings": 112608,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 5367,
+   "lines": 3729,
+   "buildings": 112604,
    "source": "region-8.osm.pbf",
-   "bytes": 1256151,
-   "rawBytes": 5140480,
+   "bytes": 1263757,
+   "rawBytes": 5173248,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/nashville.sqlite.gz"
   },
   {
