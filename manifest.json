@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:16:49.959Z",
+ "generated": "2026-11-29T12:18:21.955Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11978,13 +11978,13 @@
    "w": -92.492,
    "n": 34.8374,
    "e": -92.185,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 2760,
-   "lines": 2161,
-   "buildings": 43572,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 2769,
+   "lines": 2162,
+   "buildings": 43637,
    "source": "region-8.osm.pbf",
-   "bytes": 703780,
-   "rawBytes": 2891776,
+   "bytes": 705729,
+   "rawBytes": 2895872,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/littlerock.sqlite.gz"
   },
   {
