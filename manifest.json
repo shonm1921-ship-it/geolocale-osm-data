@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:42:35.838Z",
+ "generated": "2026-11-29T12:42:52.684Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1795,12 +1795,12 @@
    "w": 18.4674,
    "n": 4.4724,
    "e": 18.6576,
-   "osm_date": "2026-10-31T21:23:06Z",
+   "osm_date": "2026-11-28T21:20:38Z",
    "places": 295,
    "lines": 233,
-   "buildings": 158876,
+   "buildings": 158891,
    "source": "region-7.osm.pbf+region-7.osm.pbf",
-   "bytes": 200837,
+   "bytes": 200933,
    "rawBytes": 761856,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/bangui.sqlite.gz"
   },
@@ -3257,12 +3257,12 @@
    "w": 15.1534,
    "n": -4.1526,
    "e": 15.3628,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 3064,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 3069,
    "lines": 726,
-   "buildings": 332133,
+   "buildings": 332128,
    "source": "region-7.osm.pbf+region-7.osm.pbf",
-   "bytes": 600492,
+   "bytes": 601287,
    "rawBytes": 2252800,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/brazzaville.sqlite.gz"
   },
@@ -10329,13 +10329,13 @@
    "w": 15.1714,
    "n": -4.2476,
    "e": 15.4776,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 7132,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 7138,
    "lines": 1371,
-   "buildings": 633111,
+   "buildings": 636736,
    "source": "region-7.osm.pbf+region-7.osm.pbf",
-   "bytes": 1169763,
-   "rawBytes": 4407296,
+   "bytes": 1172731,
+   "rawBytes": 4419584,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/kinshasa.sqlite.gz"
   },
   {
