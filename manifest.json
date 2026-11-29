@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:45:55.252Z",
+ "generated": "2026-11-29T08:45:59.257Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -4260,13 +4260,13 @@
    "w": 125.1166,
    "n": 43.9714,
    "e": 125.5517,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 2026,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 2031,
    "lines": 2786,
-   "buildings": 14267,
+   "buildings": 14313,
    "source": "region-0.osm.pbf",
-   "bytes": 595592,
-   "rawBytes": 2322432,
+   "bytes": 596601,
+   "rawBytes": 2326528,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/changchun.sqlite.gz"
   },
   {
