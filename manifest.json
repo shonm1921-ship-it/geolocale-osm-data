@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:00:11.105Z",
+ "generated": "2026-11-29T10:00:48.319Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -6946,12 +6946,12 @@
    "w": 25.7839,
    "n": -24.4886,
    "e": 26.0291,
-   "osm_date": "2026-11-21T21:20:51Z",
+   "osm_date": "2026-11-28T21:20:38Z",
    "places": 812,
    "lines": 455,
    "buildings": 160607,
    "source": "region-0.osm.pbf",
-   "bytes": 389280,
+   "bytes": 389278,
    "rawBytes": 1454080,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/gaborone.sqlite.gz"
   },
