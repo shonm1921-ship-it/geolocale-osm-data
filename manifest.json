@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:23:43.416Z",
+ "generated": "2026-11-29T13:26:03.258Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -13644,13 +13644,13 @@
    "w": 27.3417,
    "n": 54.0094,
    "e": 27.7743,
-   "osm_date": "2026-10-31T21:23:06Z",
-   "places": 33037,
-   "lines": 5916,
-   "buildings": 101311,
+   "osm_date": "2026-11-28T21:20:38Z",
+   "places": 33084,
+   "lines": 5910,
+   "buildings": 101337,
    "source": "region-7.osm.pbf",
-   "bytes": 4067836,
-   "rawBytes": 15036416,
+   "bytes": 4081255,
+   "rawBytes": 15114240,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/minsk.sqlite.gz"
   },
   {
