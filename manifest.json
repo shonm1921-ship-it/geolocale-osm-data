@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:39:38.666Z",
+ "generated": "2026-12-06T19:40:34.988Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -304,7 +304,7 @@
    "lines": 1322,
    "buildings": 5521,
    "source": "region-5.osm.pbf",
-   "bytes": 442519,
+   "bytes": 442510,
    "rawBytes": 1802240,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/aguascalientes.sqlite.gz"
   },
@@ -3811,6 +3811,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/byronbay.sqlite.gz"
   },
   {
+   "city": "cabosanlucas",
+   "name": "Cabo San Lucas",
+   "country": "Mexico",
+   "s": 22.8148,
+   "w": -110.0389,
+   "n": 23.0101,
+   "e": -109.8135,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 850,
+   "lines": 229,
+   "buildings": 8916,
+   "source": "region-5.osm.pbf",
+   "bytes": 140593,
+   "rawBytes": 589824,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/cabosanlucas.sqlite.gz"
+  },
+  {
    "city": "caceres",
    "name": "Cáceres",
    "country": "Spain",
@@ -4044,7 +4061,7 @@
    "lines": 1286,
    "buildings": 4191,
    "source": "region-5.osm.pbf",
-   "bytes": 407106,
+   "bytes": 407111,
    "rawBytes": 1511424,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/cancun.sqlite.gz"
   },
@@ -5387,7 +5404,7 @@
    "lines": 587,
    "buildings": 1913,
    "source": "region-5.osm.pbf",
-   "bytes": 277528,
+   "bytes": 277532,
    "rawBytes": 1060864,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/culiacan.sqlite.gz"
   },
@@ -7869,7 +7886,7 @@
    "lines": 3300,
    "buildings": 57261,
    "source": "region-5.osm.pbf",
-   "bytes": 1875277,
+   "bytes": 1875245,
    "rawBytes": 7020544,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/guadalajara.sqlite.gz"
   },
@@ -8583,7 +8600,7 @@
    "lines": 652,
    "buildings": 2590,
    "source": "region-5.osm.pbf",
-   "bytes": 303149,
+   "bytes": 303143,
    "rawBytes": 1130496,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/hermosillo.sqlite.gz"
   },
@@ -13989,7 +14006,7 @@
    "lines": 901,
    "buildings": 4657,
    "source": "region-5.osm.pbf",
-   "bytes": 499311,
+   "bytes": 499321,
    "rawBytes": 1748992,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/meridamx.sqlite.gz"
   },
@@ -14091,7 +14108,7 @@
    "lines": 5589,
    "buildings": 137628,
    "source": "region-5.osm.pbf",
-   "bytes": 3333790,
+   "bytes": 3333525,
    "rawBytes": 11157504,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/mexico.sqlite.gz"
   },
@@ -14431,7 +14448,7 @@
    "lines": 2910,
    "buildings": 26683,
    "source": "region-5.osm.pbf",
-   "bytes": 1198347,
+   "bytes": 1198341,
    "rawBytes": 4259840,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/monterrey.sqlite.gz"
   },
@@ -14516,7 +14533,7 @@
    "lines": 829,
    "buildings": 4766,
    "source": "region-5.osm.pbf",
-   "bytes": 263332,
+   "bytes": 263328,
    "rawBytes": 966656,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/morelia.sqlite.gz"
   },
@@ -17513,6 +17530,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/piura.sqlite.gz"
   },
   {
+   "city": "playadelcarmen",
+   "name": "Playa del Carmen",
+   "country": "Mexico",
+   "s": 20.5651,
+   "w": -87.1586,
+   "n": 20.7312,
+   "e": -86.9931,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 17774,
+   "lines": 579,
+   "buildings": 27251,
+   "source": "region-5.osm.pbf",
+   "bytes": 1344004,
+   "rawBytes": 5132288,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/playadelcarmen.sqlite.gz"
+  },
+  {
    "city": "pleiku",
    "name": "Pleiku",
    "country": "Vietnam",
@@ -18052,7 +18086,7 @@
    "lines": 1767,
    "buildings": 55145,
    "source": "region-5.osm.pbf",
-   "bytes": 1105956,
+   "bytes": 1105971,
    "rawBytes": 3915776,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/puebla.sqlite.gz"
   },
@@ -18089,6 +18123,23 @@
    "bytes": 280458,
    "rawBytes": 1171456,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/puertoprincesa.sqlite.gz"
+  },
+  {
+   "city": "puertovallarta",
+   "name": "Puerto Vallarta",
+   "country": "Mexico",
+   "s": 20.5733,
+   "w": -105.3662,
+   "n": 20.832,
+   "e": -105.1347,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2073,
+   "lines": 574,
+   "buildings": 12700,
+   "source": "region-5.osm.pbf",
+   "bytes": 319974,
+   "rawBytes": 1323008,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/puertovallarta.sqlite.gz"
   },
   {
    "city": "pula",
@@ -18256,7 +18307,7 @@
    "lines": 1872,
    "buildings": 15976,
    "source": "region-5.osm.pbf",
-   "bytes": 751647,
+   "bytes": 751644,
    "rawBytes": 2576384,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/queretaro.sqlite.gz"
   },
@@ -19429,7 +19480,7 @@
    "lines": 1116,
    "buildings": 2127,
    "source": "region-5.osm.pbf",
-   "bytes": 288996,
+   "bytes": 288981,
    "rawBytes": 1093632,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/saltillo.sqlite.gz"
   },
@@ -19738,6 +19789,23 @@
    "bytes": 312313,
    "rawBytes": 1200128,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/sanmarino.sqlite.gz"
+  },
+  {
+   "city": "sanmigueldeallende",
+   "name": "San Miguel de Allende",
+   "country": "Mexico",
+   "s": 20.837,
+   "w": -100.8259,
+   "n": 20.9911,
+   "e": -100.6596,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 508,
+   "lines": 123,
+   "buildings": 326,
+   "source": "region-5.osm.pbf",
+   "bytes": 88026,
+   "rawBytes": 397312,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/sanmigueldeallende.sqlite.gz"
   },
   {
    "city": "sanpedrodeatacama",
@@ -23033,7 +23101,7 @@
    "lines": 227,
    "buildings": 16201,
    "source": "region-5.osm.pbf",
-   "bytes": 156646,
+   "bytes": 156649,
    "rawBytes": 561152,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/tulum.sqlite.gz"
   },
@@ -23781,7 +23849,7 @@
    "lines": 801,
    "buildings": 5047,
    "source": "region-5.osm.pbf",
-   "bytes": 395293,
+   "bytes": 395209,
    "rawBytes": 1433600,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/veracruz.sqlite.gz"
   },
