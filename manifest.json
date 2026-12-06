@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:00:10.792Z",
+ "generated": "2026-12-06T10:00:14.771Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -826,13 +826,13 @@
    "w": -0.6958,
    "n": 47.5574,
    "e": -0.4277,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 13998,
-   "lines": 2814,
-   "buildings": 138710,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 13999,
+   "lines": 2816,
+   "buildings": 138711,
    "source": "region-2.osm.pbf",
-   "bytes": 1686353,
-   "rawBytes": 6008832,
+   "bytes": 1686532,
+   "rawBytes": 6012928,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/angers.sqlite.gz"
   },
   {
@@ -11587,13 +11587,13 @@
    "w": -0.8772,
    "n": 48.1465,
    "e": -0.6639,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 1412,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1414,
    "lines": 1730,
    "buildings": 54029,
    "source": "region-2.osm.pbf",
-   "bytes": 533603,
-   "rawBytes": 2019328,
+   "bytes": 534446,
+   "rawBytes": 2023424,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/laval.sqlite.gz"
   },
   {
@@ -11757,13 +11757,13 @@
    "w": 0.0981,
    "n": 48.0767,
    "e": 0.3315,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 2757,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2756,
    "lines": 3201,
-   "buildings": 127577,
+   "buildings": 127574,
    "source": "region-2.osm.pbf",
-   "bytes": 849113,
-   "rawBytes": 2928640,
+   "bytes": 850284,
+   "rawBytes": 2945024,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/lemans.sqlite.gz"
   },
   {
@@ -14562,13 +14562,13 @@
    "w": -1.6969,
    "n": 47.2994,
    "e": -1.4158,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 13176,
-   "lines": 4606,
-   "buildings": 260705,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 13190,
+   "lines": 4618,
+   "buildings": 260712,
    "source": "region-2.osm.pbf",
-   "bytes": 2330170,
-   "rawBytes": 8323072,
+   "bytes": 2330797,
+   "rawBytes": 8310784,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/nantes.sqlite.gz"
   },
   {
