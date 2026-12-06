@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T14:21:46.706Z",
+ "generated": "2026-12-06T14:22:13.700Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -5280,12 +5280,12 @@
    "w": 18.9905,
    "n": 50.8937,
    "e": 19.2338,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 4321,
    "lines": 2182,
-   "buildings": 69232,
+   "buildings": 69249,
    "source": "region-8.osm.pbf",
-   "bytes": 745278,
+   "bytes": 745258,
    "rawBytes": 2932736,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/czestochowa.sqlite.gz"
   },
@@ -9887,13 +9887,13 @@
    "w": 18.8642,
    "n": 50.3374,
    "e": 19.1864,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 33302,
-   "lines": 4439,
-   "buildings": 197370,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 33339,
+   "lines": 4445,
+   "buildings": 197139,
    "source": "region-8.osm.pbf",
-   "bytes": 3392794,
-   "rawBytes": 12197888,
+   "bytes": 3395262,
+   "rawBytes": 12214272,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/katowice.sqlite.gz"
   },
   {
@@ -20053,13 +20053,13 @@
    "w": 19.0226,
    "n": 50.3703,
    "e": 19.2938,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 28226,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 28265,
    "lines": 3678,
-   "buildings": 127803,
+   "buildings": 127612,
    "source": "region-8.osm.pbf",
-   "bytes": 2543641,
-   "rawBytes": 9469952,
+   "bytes": 2546427,
+   "rawBytes": 9478144,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/sosnowiec.sqlite.gz"
   },
   {
