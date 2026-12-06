@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:44:13.249Z",
+ "generated": "2026-12-06T17:45:13.671Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -12311,6 +12311,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/luanda.sqlite.gz"
   },
   {
+   "city": "luangprabang",
+   "name": "Luang Prabang",
+   "country": "Laos",
+   "s": 19.8007,
+   "w": 102.049,
+   "n": 19.9707,
+   "e": 102.229,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1178,
+   "lines": 203,
+   "buildings": 7274,
+   "source": "region-1.osm.pbf",
+   "bytes": 174469,
+   "rawBytes": 655360,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/luangprabang.sqlite.gz"
+  },
+  {
    "city": "lubeck",
    "name": "Lübeck",
    "country": "Germany",
@@ -22679,6 +22696,23 @@
    "bytes": 2819532,
    "rawBytes": 10657792,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/vancouver.sqlite.gz"
+  },
+  {
+   "city": "vangvieng",
+   "name": "Vang Vieng",
+   "country": "Laos",
+   "s": 18.8103,
+   "w": 102.3365,
+   "n": 19.0268,
+   "e": 102.5513,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 568,
+   "lines": 165,
+   "buildings": 3767,
+   "source": "region-1.osm.pbf",
+   "bytes": 104526,
+   "rawBytes": 434176,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/vangvieng.sqlite.gz"
   },
   {
    "city": "varanasi",
