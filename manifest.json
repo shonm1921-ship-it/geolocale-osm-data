@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:40:37.311Z",
+ "generated": "2026-12-06T19:41:45.466Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11540,8 +11540,8 @@
    "places": 5588,
    "lines": 5989,
    "buildings": 14428,
-   "source": "region-3.osm.pbf",
-   "bytes": 1221062,
+   "source": "region-5.osm.pbf",
+   "bytes": 1221075,
    "rawBytes": 4460544,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kunming.sqlite.gz"
   },
@@ -12369,13 +12369,13 @@
    "w": 100.0714,
    "n": 26.9852,
    "e": 100.3282,
-   "osm_date": "2026-12-05T00:36:49Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 687,
    "lines": 784,
    "buildings": 18533,
-   "source": "region-0.osm.pbf",
-   "bytes": 241457,
-   "rawBytes": 1015808,
+   "source": "region-5.osm.pbf",
+   "bytes": 241491,
+   "rawBytes": 1019904,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/lijiang.sqlite.gz"
   },
   {
