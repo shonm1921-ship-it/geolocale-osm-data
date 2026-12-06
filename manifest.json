@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:34:22.641Z",
+ "generated": "2026-12-06T10:34:28.778Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2934,13 +2934,13 @@
    "w": -116.3631,
    "n": 43.7124,
    "e": -116.0569,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 2795,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2796,
    "lines": 2683,
    "buildings": 128414,
    "source": "region-4.osm.pbf",
-   "bytes": 836578,
-   "rawBytes": 3272704,
+   "bytes": 837033,
+   "rawBytes": 3280896,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/boise.sqlite.gz"
   },
   {
