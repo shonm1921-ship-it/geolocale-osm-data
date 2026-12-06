@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:40:34.988Z",
+ "generated": "2026-12-06T19:40:37.311Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -15195,8 +15195,8 @@
    "places": 2902,
    "lines": 3789,
    "buildings": 6900,
-   "source": "region-6.osm.pbf",
-   "bytes": 683912,
+   "source": "region-9.osm.pbf",
+   "bytes": 683896,
    "rawBytes": 2576384,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nanning.sqlite.gz"
   },
@@ -24762,12 +24762,12 @@
    "w": 110.3831,
    "n": 24.8875,
    "e": 110.6281,
-   "osm_date": "2026-11-29T00:41:21Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 442,
    "lines": 609,
-   "buildings": 1054,
-   "source": "region-0.osm.pbf",
-   "bytes": 167827,
+   "buildings": 1053,
+   "source": "region-9.osm.pbf",
+   "bytes": 168063,
    "rawBytes": 688128,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/yangshuo.sqlite.gz"
   },
