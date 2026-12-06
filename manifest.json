@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:56:58.287Z",
+ "generated": "2026-12-06T17:57:57.929Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -8790,6 +8790,23 @@
    "bytes": 787668,
    "rawBytes": 2699264,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/ibadan.sqlite.gz"
+  },
+  {
+   "city": "ibiza",
+   "name": "Ibiza",
+   "country": "Spain",
+   "s": 38.8181,
+   "w": 1.2143,
+   "n": 39.052,
+   "e": 1.621,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 3459,
+   "lines": 2097,
+   "buildings": 40388,
+   "source": "region-1.osm.pbf",
+   "bytes": 656851,
+   "rawBytes": 2265088,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/ibiza.sqlite.gz"
   },
   {
    "city": "ilam",
