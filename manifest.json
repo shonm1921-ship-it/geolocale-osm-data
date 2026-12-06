@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T11:13:32.778Z",
+ "generated": "2026-12-06T11:17:05.849Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -6334,13 +6334,13 @@
    "w": 6.7606,
    "n": 52.2989,
    "e": 7.0841,
-   "osm_date": "2026-11-27T21:21:21Z",
-   "places": 4051,
-   "lines": 3743,
-   "buildings": 216466,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 4049,
+   "lines": 3742,
+   "buildings": 216471,
    "source": "region-1.osm.pbf+region-1.osm.pbf+region-1.osm.pbf",
-   "bytes": 1114510,
-   "rawBytes": 4329472,
+   "bytes": 1114606,
+   "rawBytes": 4333568,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/enschede.sqlite.gz"
   },
   {
@@ -24252,13 +24252,13 @@
    "w": 5.9722,
    "n": 52.5938,
    "e": 6.2145,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 5776,
    "lines": 4215,
-   "buildings": 110189,
+   "buildings": 110228,
    "source": "region-1.osm.pbf+region-1.osm.pbf",
-   "bytes": 1335347,
-   "rawBytes": 5545984,
+   "bytes": 1336578,
+   "rawBytes": 5554176,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/zwolle.sqlite.gz"
   }
  ]
