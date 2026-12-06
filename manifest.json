@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T08:48:32.651Z",
+ "generated": "2026-12-06T08:48:36.921Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -8510,12 +8510,12 @@
    "w": 159.8517,
    "n": -9.3575,
    "e": 160.0933,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 174,
    "lines": 45,
    "buildings": 24776,
    "source": "region-3.osm.pbf",
-   "bytes": 84724,
+   "bytes": 84726,
    "rawBytes": 364544,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/honiara.sqlite.gz"
   },
