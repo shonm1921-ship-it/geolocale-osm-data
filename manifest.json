@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:59:26.054Z",
+ "generated": "2026-12-06T18:10:00.279Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -5084,6 +5084,23 @@
    "bytes": 503883,
    "rawBytes": 1757184,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/cordobaes.sqlite.gz"
+  },
+  {
+   "city": "corfu",
+   "name": "Corfu",
+   "country": "Greece",
+   "s": 39.5032,
+   "w": 19.7656,
+   "n": 39.7269,
+   "e": 20.2705,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2327,
+   "lines": 659,
+   "buildings": 12173,
+   "source": "region-1.osm.pbf+region-1.osm.pbf",
+   "bytes": 385363,
+   "rawBytes": 1421312,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/corfu.sqlite.gz"
   },
   {
    "city": "cork",
@@ -14351,6 +14368,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/mwanza.sqlite.gz"
   },
   {
+   "city": "mykonos",
+   "name": "Mykonos",
+   "country": "Greece",
+   "s": 37.3589,
+   "w": 25.2224,
+   "n": 37.5314,
+   "e": 25.4276,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1265,
+   "lines": 23,
+   "buildings": 2523,
+   "source": "region-1.osm.pbf",
+   "bytes": 129672,
+   "rawBytes": 479232,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/mykonos.sqlite.gz"
+  },
+  {
    "city": "mymensingh",
    "name": "Mymensingh",
    "country": "Bangladesh",
@@ -14944,6 +14978,23 @@
    "bytes": 20024,
    "rawBytes": 114688,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nawabshah.sqlite.gz"
+  },
+  {
+   "city": "naxos",
+   "name": "Naxos",
+   "country": "Greece",
+   "s": 36.9884,
+   "w": 25.1233,
+   "n": 37.1909,
+   "e": 25.5226,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2204,
+   "lines": 109,
+   "buildings": 10859,
+   "source": "region-1.osm.pbf",
+   "bytes": 254673,
+   "rawBytes": 888832,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/naxos.sqlite.gz"
   },
   {
    "city": "naypyidaw",
@@ -19262,6 +19313,23 @@
    "bytes": 999467,
    "rawBytes": 3452928,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/santodomingo.sqlite.gz"
+  },
+  {
+   "city": "santorini",
+   "name": "Santorini",
+   "country": "Greece",
+   "s": 36.3088,
+   "w": 25.3446,
+   "n": 36.5026,
+   "e": 25.569,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1717,
+   "lines": 11,
+   "buildings": 4158,
+   "source": "region-1.osm.pbf",
+   "bytes": 190909,
+   "rawBytes": 663552,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/santorini.sqlite.gz"
   },
   {
    "city": "saoluis",
@@ -24311,6 +24379,23 @@
    "bytes": 156972,
    "rawBytes": 569344,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/zahedan.sqlite.gz"
+  },
+  {
+   "city": "zakynthos",
+   "name": "Zakynthos",
+   "country": "Greece",
+   "s": 37.6736,
+   "w": 20.746,
+   "n": 37.883,
+   "e": 21.0325,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1551,
+   "lines": 60,
+   "buildings": 8158,
+   "source": "region-1.osm.pbf",
+   "bytes": 189754,
+   "rawBytes": 675840,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/zakynthos.sqlite.gz"
   },
   {
    "city": "zamboanga",
