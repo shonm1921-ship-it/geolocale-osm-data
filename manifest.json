@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:46:02.624Z",
+ "generated": "2026-12-06T19:49:27.606Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -184,8 +184,8 @@
    "places": 3194,
    "lines": 1149,
    "buildings": 55785,
-   "source": "region-9.osm.pbf",
-   "bytes": 538592,
+   "source": "region-7.osm.pbf",
+   "bytes": 538595,
    "rawBytes": 1941504,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/adana.sqlite.gz"
   },
@@ -915,8 +915,8 @@
    "places": 5966,
    "lines": 1428,
    "buildings": 76550,
-   "source": "region-9.osm.pbf",
-   "bytes": 955343,
+   "source": "region-7.osm.pbf",
+   "bytes": 955335,
    "rawBytes": 3309568,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/antalya.sqlite.gz"
   },
@@ -3703,8 +3703,8 @@
    "places": 3889,
    "lines": 1559,
    "buildings": 45204,
-   "source": "region-9.osm.pbf",
-   "bytes": 675045,
+   "source": "region-7.osm.pbf",
+   "bytes": 675058,
    "rawBytes": 2383872,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/bursa.sqlite.gz"
   },
@@ -6695,8 +6695,8 @@
    "places": 781,
    "lines": 273,
    "buildings": 7671,
-   "source": "region-9.osm.pbf",
-   "bytes": 135705,
+   "source": "region-7.osm.pbf",
+   "bytes": 135707,
    "rawBytes": 520192,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/erzurum.sqlite.gz"
   },
@@ -7341,8 +7341,8 @@
    "places": 2511,
    "lines": 617,
    "buildings": 184627,
-   "source": "region-9.osm.pbf",
-   "bytes": 510688,
+   "source": "region-7.osm.pbf",
+   "bytes": 510693,
    "rawBytes": 1949696,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/gaziantep.sqlite.gz"
   },
@@ -9330,8 +9330,8 @@
    "places": 34535,
    "lines": 5369,
    "buildings": 330859,
-   "source": "region-9.osm.pbf",
-   "bytes": 4349131,
+   "source": "region-7.osm.pbf",
+   "bytes": 4349140,
    "rawBytes": 15310848,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/istanbul.sqlite.gz"
   },
@@ -9364,8 +9364,8 @@
    "places": 9075,
    "lines": 2431,
    "buildings": 329412,
-   "source": "region-9.osm.pbf",
-   "bytes": 1303438,
+   "source": "region-7.osm.pbf",
+   "bytes": 1303439,
    "rawBytes": 4284416,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/izmir.sqlite.gz"
   },
@@ -10367,8 +10367,8 @@
    "places": 2864,
    "lines": 1347,
    "buildings": 36492,
-   "source": "region-9.osm.pbf",
-   "bytes": 548504,
+   "source": "region-7.osm.pbf",
+   "bytes": 548514,
    "rawBytes": 2048000,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/kayseri.sqlite.gz"
   },
@@ -11251,8 +11251,8 @@
    "places": 3234,
    "lines": 807,
    "buildings": 51715,
-   "source": "region-9.osm.pbf",
-   "bytes": 552035,
+   "source": "region-7.osm.pbf",
+   "bytes": 552047,
    "rawBytes": 2064384,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/konya.sqlite.gz"
   },
@@ -14056,8 +14056,8 @@
    "places": 2605,
    "lines": 628,
    "buildings": 10015,
-   "source": "region-9.osm.pbf",
-   "bytes": 413234,
+   "source": "region-7.osm.pbf",
+   "bytes": 413241,
    "rawBytes": 1511424,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/mersin.sqlite.gz"
   },
@@ -18922,6 +18922,23 @@
    "bytes": 2466384,
    "rawBytes": 9826304,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/reykjavik.sqlite.gz"
+  },
+  {
+   "city": "rhodes",
+   "name": "Rhodes",
+   "country": "Greece",
+   "s": 36.1481,
+   "w": 27.7543,
+   "n": 36.6807,
+   "e": 28.3111,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 4319,
+   "lines": 417,
+   "buildings": 22932,
+   "source": "region-7.osm.pbf+region-7.osm.pbf",
+   "bytes": 535032,
+   "rawBytes": 1789952,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/rhodes.sqlite.gz"
   },
   {
    "city": "richmond",
