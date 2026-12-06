@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:20:10.553Z",
+ "generated": "2026-12-06T19:20:14.597Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -6270,8 +6270,8 @@
    "places": 1829,
    "lines": 375,
    "buildings": 50460,
-   "source": "region-6.osm.pbf",
-   "bytes": 299614,
+   "source": "region-7.osm.pbf",
+   "bytes": 299607,
    "rawBytes": 1085440,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/durres.sqlite.gz"
   },
@@ -22301,8 +22301,8 @@
    "places": 7969,
    "lines": 1593,
    "buildings": 67081,
-   "source": "region-6.osm.pbf",
-   "bytes": 1060178,
+   "source": "region-7.osm.pbf",
+   "bytes": 1060155,
    "rawBytes": 3719168,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/tirana.sqlite.gz"
   },
