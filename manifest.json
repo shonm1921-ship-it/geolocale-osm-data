@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:33:11.045Z",
+ "generated": "2026-12-06T19:33:44.112Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -745,8 +745,8 @@
    "places": 4065,
    "lines": 1454,
    "buildings": 82096,
-   "source": "region-7.osm.pbf",
-   "bytes": 748928,
+   "source": "region-9.osm.pbf",
+   "bytes": 748930,
    "rawBytes": 2555904,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/amman.sqlite.gz"
   },
@@ -24069,8 +24069,8 @@
    "places": 114,
    "lines": 17,
    "buildings": 942,
-   "source": "region-0.osm.pbf",
-   "bytes": 26859,
+   "source": "region-9.osm.pbf",
+   "bytes": 26856,
    "rawBytes": 139264,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/wadirum.sqlite.gz"
   },
