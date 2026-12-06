@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:17:21.013Z",
+ "generated": "2026-12-06T18:48:18.426Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -10764,6 +10764,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kohat.sqlite.gz"
   },
   {
+   "city": "kohlipe",
+   "name": "Koh Lipe",
+   "country": "Thailand",
+   "s": 6.4161,
+   "w": 99.2238,
+   "n": 6.5797,
+   "e": 99.3829,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 308,
+   "lines": 4,
+   "buildings": 1009,
+   "source": "region-1.osm.pbf",
+   "bytes": 32332,
+   "rawBytes": 147456,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kohlipe.sqlite.gz"
+  },
+  {
    "city": "kohphangan",
    "name": "Koh Phangan",
    "country": "Thailand",
@@ -10779,6 +10796,23 @@
    "bytes": 218266,
    "rawBytes": 765952,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kohphangan.sqlite.gz"
+  },
+  {
+   "city": "kohsamet",
+   "name": "Koh Samet",
+   "country": "Thailand",
+   "s": 12.4642,
+   "w": 101.3756,
+   "n": 12.644,
+   "e": 101.5348,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 429,
+   "lines": 20,
+   "buildings": 252,
+   "source": "region-1.osm.pbf",
+   "bytes": 50993,
+   "rawBytes": 212992,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kohsamet.sqlite.gz"
   },
   {
    "city": "kohsamui",
@@ -16321,6 +16355,23 @@
    "bytes": 1264508,
    "rawBytes": 4321280,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/padua.sqlite.gz"
+  },
+  {
+   "city": "pai",
+   "name": "Pai",
+   "country": "Thailand",
+   "s": 19.2208,
+   "w": 98.322,
+   "n": 19.4621,
+   "e": 98.5379,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 701,
+   "lines": 115,
+   "buildings": 13567,
+   "source": "region-1.osm.pbf",
+   "bytes": 115751,
+   "rawBytes": 413696,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/pai.sqlite.gz"
   },
   {
    "city": "pakkret",
