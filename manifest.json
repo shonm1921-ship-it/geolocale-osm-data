@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:17:06.349Z",
+ "generated": "2026-12-06T18:17:21.013Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -936,6 +936,23 @@
    "bytes": 726181,
    "rawBytes": 2621440,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/antananarivo.sqlite.gz"
+  },
+  {
+   "city": "antiguaguatemala",
+   "name": "Antigua Guatemala",
+   "country": "Guatemala",
+   "s": 14.4266,
+   "w": -90.8508,
+   "n": 14.6607,
+   "e": -90.6051,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2215,
+   "lines": 366,
+   "buildings": 43374,
+   "source": "region-1.osm.pbf",
+   "bytes": 347313,
+   "rawBytes": 1376256,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/antiguaguatemala.sqlite.gz"
   },
   {
    "city": "antofagasta",
@@ -16423,6 +16440,23 @@
    "bytes": 897838,
    "rawBytes": 3207168,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/pamplona.sqlite.gz"
+  },
+  {
+   "city": "panajachel",
+   "name": "Panajachel",
+   "country": "Guatemala",
+   "s": 14.5658,
+   "w": -91.3422,
+   "n": 14.8396,
+   "e": -91.0692,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1706,
+   "lines": 122,
+   "buildings": 54044,
+   "source": "region-1.osm.pbf",
+   "bytes": 328603,
+   "rawBytes": 1245184,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/panajachel.sqlite.gz"
   },
   {
    "city": "panamacity",
