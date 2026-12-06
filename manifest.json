@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:30:19.959Z",
+ "generated": "2026-12-06T13:31:45.191Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11383,13 +11383,13 @@
    "w": 103.5166,
    "n": 36.5174,
    "e": 104.0034,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 3650,
-   "lines": 4973,
+   "lines": 5037,
    "buildings": 33711,
    "source": "region-7.osm.pbf",
-   "bytes": 981456,
-   "rawBytes": 3678208,
+   "bytes": 986625,
+   "rawBytes": 3698688,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/lanzhou.sqlite.gz"
   },
   {
