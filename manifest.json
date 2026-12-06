@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T08:41:16.506Z",
+ "generated": "2026-12-06T08:41:21.761Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -10805,12 +10805,12 @@
    "w": 134.3821,
    "n": 7.4344,
    "e": 134.6239,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 215,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 216,
    "lines": 99,
    "buildings": 2905,
    "source": "region-3.osm.pbf",
-   "bytes": 46709,
+   "bytes": 46764,
    "rawBytes": 225280,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/koror.sqlite.gz"
   },
