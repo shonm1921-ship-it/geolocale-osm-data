@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:19:22.171Z",
+ "generated": "2026-12-06T09:19:40.909Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1200,12 +1200,12 @@
    "w": 38.8301,
    "n": 15.4124,
    "e": 39.0149,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 470,
    "lines": 443,
    "buildings": 21231,
    "source": "region-5.osm.pbf",
-   "bytes": 183777,
+   "bytes": 183779,
    "rawBytes": 790528,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/asmara.sqlite.gz"
   },
