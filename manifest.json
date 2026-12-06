@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:58:33.997Z",
+ "generated": "2026-12-06T17:59:26.054Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -17511,6 +17511,23 @@
    "bytes": 1843044,
    "rawBytes": 6098944,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/pune.sqlite.gz"
+  },
+  {
+   "city": "puntadeleste",
+   "name": "Punta del Este",
+   "country": "Uruguay",
+   "s": -35.0306,
+   "w": -55.1223,
+   "n": -34.7941,
+   "e": -54.7792,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1407,
+   "lines": 227,
+   "buildings": 3886,
+   "source": "region-1.osm.pbf",
+   "bytes": 190289,
+   "rawBytes": 712704,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/puntadeleste.sqlite.gz"
   },
   {
    "city": "pyongyang",
