@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:02:23.297Z",
+ "generated": "2026-12-06T09:02:53.584Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -469,13 +469,13 @@
    "w": 37.0215,
    "n": 36.2874,
    "e": 37.2445,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 3642,
-   "lines": 724,
-   "buildings": 211434,
+   "lines": 728,
+   "buildings": 211421,
    "source": "region-3.osm.pbf",
-   "bytes": 611474,
-   "rawBytes": 2109440,
+   "bytes": 611830,
+   "rawBytes": 2113536,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/aleppo.sqlite.gz"
   },
   {
@@ -5399,13 +5399,13 @@
    "w": 36.1592,
    "n": 33.5994,
    "e": 36.3938,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 5268,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 5272,
    "lines": 1249,
-   "buildings": 62323,
+   "buildings": 62833,
    "source": "region-3.osm.pbf",
-   "bytes": 748412,
-   "rawBytes": 2625536,
+   "bytes": 749690,
+   "rawBytes": 2629632,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/damascus.sqlite.gz"
   },
   {
@@ -8476,12 +8476,12 @@
    "w": 36.578,
    "n": 34.8354,
    "e": 36.835,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 1264,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1265,
    "lines": 515,
    "buildings": 4301,
    "source": "region-3.osm.pbf",
-   "bytes": 227682,
+   "bytes": 227792,
    "rawBytes": 843776,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/homs.sqlite.gz"
   },
