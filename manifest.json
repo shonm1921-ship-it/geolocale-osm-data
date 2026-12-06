@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:37:50.301Z",
+ "generated": "2026-12-06T19:39:38.666Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -252,7 +252,7 @@
    "places": 2547,
    "lines": 928,
    "buildings": 55363,
-   "source": "region-6.osm.pbf",
+   "source": "region-9.osm.pbf",
    "bytes": 397900,
    "rawBytes": 1445888,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/agadir.sqlite.gz"
@@ -4196,8 +4196,8 @@
    "places": 5658,
    "lines": 2173,
    "buildings": 48485,
-   "source": "region-6.osm.pbf",
-   "bytes": 877247,
+   "source": "region-9.osm.pbf",
+   "bytes": 877245,
    "rawBytes": 3342336,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/casablanca.sqlite.gz"
   },
@@ -4489,6 +4489,23 @@
    "bytes": 327512,
    "rawBytes": 1245184,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/chartres.sqlite.gz"
+  },
+  {
+   "city": "chefchaouen",
+   "name": "Chefchaouen",
+   "country": "Morocco",
+   "s": 35.0575,
+   "w": -5.3609,
+   "n": 35.2789,
+   "e": -5.149,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 991,
+   "lines": 104,
+   "buildings": 8015,
+   "source": "region-9.osm.pbf",
+   "bytes": 139811,
+   "rawBytes": 548864,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/chefchaouen.sqlite.gz"
   },
   {
    "city": "chelyabinsk",
@@ -6684,6 +6701,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/espoo.sqlite.gz"
   },
   {
+   "city": "essaouira",
+   "name": "Essaouira",
+   "country": "Morocco",
+   "s": 31.3824,
+   "w": -9.8509,
+   "n": 31.5806,
+   "e": -9.6203,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 859,
+   "lines": 183,
+   "buildings": 2561,
+   "source": "region-9.osm.pbf",
+   "bytes": 133980,
+   "rawBytes": 520192,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/essaouira.sqlite.gz"
+  },
+  {
    "city": "essen",
    "name": "Essen",
    "country": "Germany",
@@ -6882,8 +6916,8 @@
    "places": 7990,
    "lines": 774,
    "buildings": 9264,
-   "source": "region-6.osm.pbf",
-   "bytes": 852742,
+   "source": "region-9.osm.pbf",
+   "bytes": 852740,
    "rawBytes": 2772992,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/fez.sqlite.gz"
   },
@@ -13563,8 +13597,8 @@
    "places": 4165,
    "lines": 1387,
    "buildings": 122718,
-   "source": "region-6.osm.pbf",
-   "bytes": 727848,
+   "source": "region-9.osm.pbf",
+   "bytes": 727841,
    "rawBytes": 2629632,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/marrakech.sqlite.gz"
   },
@@ -13869,7 +13903,7 @@
    "places": 2079,
    "lines": 531,
    "buildings": 7693,
-   "source": "region-6.osm.pbf",
+   "source": "region-9.osm.pbf",
    "bytes": 294697,
    "rawBytes": 1081344,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/meknes.sqlite.gz"
@@ -18323,8 +18357,8 @@
    "places": 5187,
    "lines": 1730,
    "buildings": 36485,
-   "source": "region-6.osm.pbf",
-   "bytes": 739086,
+   "source": "region-9.osm.pbf",
+   "bytes": 739105,
    "rawBytes": 2523136,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/rabat.sqlite.gz"
   },
