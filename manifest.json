@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:26:09.197Z",
+ "generated": "2026-12-06T15:26:32.523Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -4430,12 +4430,12 @@
    "w": 103.9647,
    "n": 30.8024,
    "e": 104.2233,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 10126,
    "lines": 6302,
-   "buildings": 68099,
+   "buildings": 68129,
    "source": "region-9.osm.pbf",
-   "bytes": 1872344,
+   "bytes": 1872563,
    "rawBytes": 6623232,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/chengdu.sqlite.gz"
   },
