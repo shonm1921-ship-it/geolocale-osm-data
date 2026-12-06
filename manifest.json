@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:18:42.623Z",
+ "generated": "2026-12-06T09:19:05.433Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -16160,12 +16160,12 @@
    "w": -79.6264,
    "n": 9.0806,
    "e": -79.3999,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 5334,
-   "lines": 1172,
-   "buildings": 51779,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 5339,
+   "lines": 1173,
+   "buildings": 51816,
    "source": "region-2.osm.pbf",
-   "bytes": 717202,
+   "bytes": 717054,
    "rawBytes": 2469888,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/panamacity.sqlite.gz"
   },
