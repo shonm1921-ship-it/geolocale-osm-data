@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:18:57.092Z",
+ "generated": "2026-12-06T19:20:10.553Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -320,8 +320,8 @@
    "places": 2883,
    "lines": 1730,
    "buildings": 107003,
-   "source": "region-8.osm.pbf",
-   "bytes": 647747,
+   "source": "region-5.osm.pbf",
+   "bytes": 647804,
    "rawBytes": 2494464,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/ahmedabad.sqlite.gz"
   },
@@ -7483,6 +7483,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/glasgow.sqlite.gz"
   },
   {
+   "city": "goa",
+   "name": "Goa",
+   "country": "India",
+   "s": 15.2055,
+   "w": 73.6947,
+   "n": 15.784,
+   "e": 74.0814,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 8880,
+   "lines": 2351,
+   "buildings": 23910,
+   "source": "region-5.osm.pbf",
+   "bytes": 1328759,
+   "rawBytes": 4345856,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/goa.sqlite.gz"
+  },
+  {
    "city": "goiania",
    "name": "Goiânia",
    "country": "Brazil",
@@ -10962,8 +10979,8 @@
    "places": 552,
    "lines": 366,
    "buildings": 8785,
-   "source": "region-8.osm.pbf",
-   "bytes": 201361,
+   "source": "region-5.osm.pbf",
+   "bytes": 201370,
    "rawBytes": 811008,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kolhapur.sqlite.gz"
   },
@@ -14498,8 +14515,8 @@
    "places": 11320,
    "lines": 4229,
    "buildings": 92443,
-   "source": "region-8.osm.pbf",
-   "bytes": 1822491,
+   "source": "region-5.osm.pbf",
+   "bytes": 1822522,
    "rawBytes": 6045696,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/mumbai.sqlite.gz"
   },
@@ -14702,8 +14719,8 @@
    "places": 2069,
    "lines": 1145,
    "buildings": 62550,
-   "source": "region-8.osm.pbf",
-   "bytes": 436399,
+   "source": "region-5.osm.pbf",
+   "bytes": 436415,
    "rawBytes": 1540096,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nagpur.sqlite.gz"
   },
@@ -15093,8 +15110,8 @@
    "places": 923,
    "lines": 1079,
    "buildings": 50768,
-   "source": "region-8.osm.pbf",
-   "bytes": 366779,
+   "source": "region-5.osm.pbf",
+   "bytes": 366781,
    "rawBytes": 1417216,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nashik.sqlite.gz"
   },
@@ -17881,8 +17898,8 @@
    "places": 9175,
    "lines": 3592,
    "buildings": 266319,
-   "source": "region-8.osm.pbf",
-   "bytes": 1843044,
+   "source": "region-5.osm.pbf",
+   "bytes": 1843041,
    "rawBytes": 6098944,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/pune.sqlite.gz"
   },
@@ -18238,8 +18255,8 @@
    "places": 358,
    "lines": 610,
    "buildings": 12597,
-   "source": "region-8.osm.pbf",
-   "bytes": 137968,
+   "source": "region-5.osm.pbf",
+   "bytes": 137978,
    "rawBytes": 552960,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/rajkot.sqlite.gz"
   },
@@ -21094,8 +21111,8 @@
    "places": 2109,
    "lines": 1316,
    "buildings": 35390,
-   "source": "region-8.osm.pbf",
-   "bytes": 414417,
+   "source": "region-5.osm.pbf",
+   "bytes": 414416,
    "rawBytes": 1613824,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/surat.sqlite.gz"
   },
@@ -22046,8 +22063,8 @@
    "places": 3365,
    "lines": 1816,
    "buildings": 55070,
-   "source": "region-8.osm.pbf",
-   "bytes": 683608,
+   "source": "region-5.osm.pbf",
+   "bytes": 683635,
    "rawBytes": 2400256,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/thane.sqlite.gz"
   },
@@ -23134,8 +23151,8 @@
    "places": 914,
    "lines": 1279,
    "buildings": 45247,
-   "source": "region-8.osm.pbf",
-   "bytes": 326225,
+   "source": "region-5.osm.pbf",
+   "bytes": 326226,
    "rawBytes": 1273856,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/vadodara.sqlite.gz"
   },
