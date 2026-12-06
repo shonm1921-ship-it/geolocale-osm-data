@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:09:29.663Z",
+ "generated": "2026-12-06T19:09:32.174Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -13926,6 +13926,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/minsk.sqlite.gz"
   },
   {
+   "city": "moab",
+   "name": "Moab",
+   "country": "USA",
+   "s": 38.4263,
+   "w": -109.754,
+   "n": 38.6443,
+   "e": -109.3685,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 395,
+   "lines": 156,
+   "buildings": 3690,
+   "source": "region-4.osm.pbf",
+   "bytes": 91930,
+   "rawBytes": 372736,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/moab.sqlite.gz"
+  },
+  {
    "city": "modena",
    "name": "Modena",
    "country": "Italy",
@@ -19020,8 +19037,8 @@
    "places": 13100,
    "lines": 5813,
    "buildings": 254918,
-   "source": "region-1.osm.pbf",
-   "bytes": 2232474,
+   "source": "region-4.osm.pbf",
+   "bytes": 2232584,
    "rawBytes": 9068544,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/saltlakecity.sqlite.gz"
   },
