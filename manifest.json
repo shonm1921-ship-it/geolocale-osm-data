@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:33:51.914Z",
+ "generated": "2026-12-06T09:33:55.915Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -15242,12 +15242,12 @@
    "w": -1.3248,
    "n": 53.0486,
    "e": -1.0137,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 10779,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 10793,
    "lines": 4636,
-   "buildings": 312586,
+   "buildings": 312590,
    "source": "region-4.osm.pbf+region-4.osm.pbf+region-4.osm.pbf",
-   "bytes": 1959700,
+   "bytes": 1961770,
    "rawBytes": 7397376,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/nottingham.sqlite.gz"
   },
