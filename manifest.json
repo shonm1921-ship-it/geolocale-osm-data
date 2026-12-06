@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:26:32.523Z",
+ "generated": "2026-12-06T15:26:47.535Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -23164,13 +23164,13 @@
    "w": 39.0414,
    "n": 51.7955,
    "e": 39.382,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 7419,
-   "lines": 2696,
-   "buildings": 84841,
+   "lines": 2704,
+   "buildings": 84878,
    "source": "region-8.osm.pbf",
-   "bytes": 1462172,
-   "rawBytes": 6012928,
+   "bytes": 1475409,
+   "rawBytes": 6115328,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-russia/voronezh.sqlite.gz"
   },
   {
@@ -23742,13 +23742,13 @@
    "w": 39.6942,
    "n": 57.7574,
    "e": 40.0558,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 4170,
-   "lines": 3120,
-   "buildings": 43047,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 4179,
+   "lines": 3138,
+   "buildings": 43070,
    "source": "region-8.osm.pbf",
-   "bytes": 1015072,
-   "rawBytes": 3919872,
+   "bytes": 1019128,
+   "rawBytes": 3936256,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-russia/yaroslavl.sqlite.gz"
   },
   {
