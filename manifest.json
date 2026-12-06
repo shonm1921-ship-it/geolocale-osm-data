@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:41:55.779Z",
+ "generated": "2026-12-06T10:42:07.257Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -13746,12 +13746,12 @@
    "w": 45.2178,
    "n": 2.1324,
    "e": 45.4274,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 532,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 533,
    "lines": 52,
    "buildings": 461775,
    "source": "region-4.osm.pbf",
-   "bytes": 226314,
+   "bytes": 226429,
    "rawBytes": 917504,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/mogadishu.sqlite.gz"
   },
