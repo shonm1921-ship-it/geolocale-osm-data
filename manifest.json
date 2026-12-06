@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T08:46:52.683Z",
+ "generated": "2026-12-06T08:47:05.486Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -15327,12 +15327,12 @@
    "w": -175.2922,
    "n": -21.0606,
    "e": -175.1178,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 612,
    "lines": 125,
    "buildings": 25312,
    "source": "region-5.osm.pbf",
-   "bytes": 126992,
+   "bytes": 126995,
    "rawBytes": 552960,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/nukualofa.sqlite.gz"
   },
