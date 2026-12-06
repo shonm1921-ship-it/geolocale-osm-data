@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:15:18.060Z",
+ "generated": "2026-12-06T19:16:06.097Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -350,12 +350,12 @@
    "w": 148.5958,
    "n": -20.1842,
    "e": 148.8213,
-   "osm_date": "2026-12-05T00:46:51Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 350,
    "lines": 16,
    "buildings": 1393,
-   "source": "region-0.osm.pbf",
-   "bytes": 42777,
+   "source": "region-6.osm.pbf",
+   "bytes": 42831,
    "rawBytes": 192512,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/airliebeach.sqlite.gz"
   },
@@ -3415,7 +3415,7 @@
    "lines": 7980,
    "buildings": 107516,
    "source": "region-6.osm.pbf",
-   "bytes": 2198059,
+   "bytes": 2198066,
    "rawBytes": 8073216,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/brisbane.sqlite.gz"
   },
@@ -3891,7 +3891,7 @@
    "lines": 1252,
    "buildings": 51212,
    "source": "region-6.osm.pbf",
-   "bytes": 408597,
+   "bytes": 408596,
    "rawBytes": 1540096,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/cairns.sqlite.gz"
   },
@@ -15582,12 +15582,12 @@
    "w": 152.9474,
    "n": -26.3229,
    "e": 153.187,
-   "osm_date": "2026-12-05T00:46:51Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 445,
    "lines": 573,
    "buildings": 2075,
-   "source": "region-0.osm.pbf",
-   "bytes": 127480,
+   "source": "region-6.osm.pbf",
+   "bytes": 127455,
    "rawBytes": 524288,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/noosa.sqlite.gz"
   },
@@ -22319,7 +22319,7 @@
    "lines": 1305,
    "buildings": 13141,
    "source": "region-6.osm.pbf",
-   "bytes": 326532,
+   "bytes": 326534,
    "rawBytes": 1277952,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/toowoomba.sqlite.gz"
   },
