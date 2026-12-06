@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:28:30.792Z",
+ "generated": "2026-12-06T19:29:49.692Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2343,8 +2343,8 @@
    "places": 590,
    "lines": 341,
    "buildings": 1686,
-   "source": "region-8.osm.pbf+region-8.osm.pbf",
-   "bytes": 140856,
+   "source": "region-5.osm.pbf+region-5.osm.pbf",
+   "bytes": 140857,
    "rawBytes": 557056,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/belgaum.sqlite.gz"
   },
@@ -2445,8 +2445,8 @@
    "places": 35876,
    "lines": 7155,
    "buildings": 767246,
-   "source": "region-8.osm.pbf",
-   "bytes": 4849197,
+   "source": "region-5.osm.pbf",
+   "bytes": 4849038,
    "rawBytes": 16637952,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/bengaluru.sqlite.gz"
   },
@@ -4536,8 +4536,8 @@
    "places": 10498,
    "lines": 3438,
    "buildings": 330989,
-   "source": "region-8.osm.pbf",
-   "bytes": 1677660,
+   "source": "region-5.osm.pbf",
+   "bytes": 1677612,
    "rawBytes": 5898240,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/chennai.sqlite.gz"
   },
@@ -4893,8 +4893,8 @@
    "places": 2438,
    "lines": 1108,
    "buildings": 165066,
-   "source": "region-8.osm.pbf",
-   "bytes": 552557,
+   "source": "region-5.osm.pbf",
+   "bytes": 552574,
    "rawBytes": 2101248,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/coimbatore.sqlite.gz"
   },
@@ -7919,8 +7919,8 @@
    "places": 858,
    "lines": 691,
    "buildings": 82202,
-   "source": "region-8.osm.pbf",
-   "bytes": 247214,
+   "source": "region-5.osm.pbf",
+   "bytes": 247222,
    "rawBytes": 921600,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/guntur.sqlite.gz"
   },
@@ -8922,8 +8922,8 @@
    "places": 14953,
    "lines": 4296,
    "buildings": 722022,
-   "source": "region-8.osm.pbf",
-   "bytes": 2567393,
+   "source": "region-5.osm.pbf",
+   "bytes": 2567784,
    "rawBytes": 9105408,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/hyderabad.sqlite.gz"
   },
@@ -10911,8 +10911,8 @@
    "places": 10467,
    "lines": 3925,
    "buildings": 127495,
-   "source": "region-8.osm.pbf",
-   "bytes": 1782188,
+   "source": "region-5.osm.pbf",
+   "bytes": 1782190,
    "rawBytes": 6471680,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kochi.sqlite.gz"
   },
@@ -11081,8 +11081,8 @@
    "places": 3424,
    "lines": 1338,
    "buildings": 103881,
-   "source": "region-8.osm.pbf",
-   "bytes": 600068,
+   "source": "region-5.osm.pbf",
+   "bytes": 600099,
    "rawBytes": 2215936,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kollam.sqlite.gz"
   },
@@ -11268,8 +11268,8 @@
    "places": 4130,
    "lines": 993,
    "buildings": 17022,
-   "source": "region-8.osm.pbf",
-   "bytes": 610467,
+   "source": "region-5.osm.pbf",
+   "bytes": 610484,
    "rawBytes": 2281472,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kozhikode.sqlite.gz"
   },
@@ -13036,8 +13036,8 @@
    "places": 1205,
    "lines": 1724,
    "buildings": 35987,
-   "source": "region-8.osm.pbf",
-   "bytes": 431807,
+   "source": "region-5.osm.pbf",
+   "bytes": 431788,
    "rawBytes": 1634304,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/madurai.sqlite.gz"
   },
@@ -13342,8 +13342,8 @@
    "places": 1231,
    "lines": 885,
    "buildings": 42880,
-   "source": "region-8.osm.pbf",
-   "bytes": 331959,
+   "source": "region-5.osm.pbf",
+   "bytes": 331961,
    "rawBytes": 1257472,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/mangalore.sqlite.gz"
   },
@@ -14623,6 +14623,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/munich.sqlite.gz"
   },
   {
+   "city": "munnar",
+   "name": "Munnar",
+   "country": "India",
+   "s": 9.9561,
+   "w": 76.9691,
+   "n": 10.2042,
+   "e": 77.1746,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 761,
+   "lines": 374,
+   "buildings": 2938,
+   "source": "region-5.osm.pbf",
+   "bytes": 210853,
+   "rawBytes": 880640,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/munnar.sqlite.gz"
+  },
+  {
    "city": "munster",
    "name": "Münster",
    "country": "Germany",
@@ -14736,8 +14753,8 @@
    "places": 1848,
    "lines": 878,
    "buildings": 12618,
-   "source": "region-8.osm.pbf",
-   "bytes": 356887,
+   "source": "region-5.osm.pbf",
+   "bytes": 356894,
    "rawBytes": 1302528,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/mysore.sqlite.gz"
   },
@@ -15399,8 +15416,8 @@
    "places": 290,
    "lines": 293,
    "buildings": 54084,
-   "source": "region-8.osm.pbf",
-   "bytes": 128476,
+   "source": "region-5.osm.pbf",
+   "bytes": 128475,
    "rawBytes": 532480,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nellore.sqlite.gz"
   },
@@ -22284,8 +22301,8 @@
    "places": 6779,
    "lines": 1986,
    "buildings": 211974,
-   "source": "region-8.osm.pbf",
-   "bytes": 1140747,
+   "source": "region-5.osm.pbf",
+   "bytes": 1140729,
    "rawBytes": 4571136,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/thiruvananthapuram.sqlite.gz"
   },
@@ -22301,8 +22318,8 @@
    "places": 4301,
    "lines": 2691,
    "buildings": 56301,
-   "source": "region-8.osm.pbf",
-   "bytes": 895934,
+   "source": "region-5.osm.pbf",
+   "bytes": 895949,
    "rawBytes": 3387392,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/thrissur.sqlite.gz"
   },
@@ -22471,8 +22488,8 @@
    "places": 1210,
    "lines": 1415,
    "buildings": 104506,
-   "source": "region-8.osm.pbf",
-   "bytes": 402713,
+   "source": "region-5.osm.pbf",
+   "bytes": 402674,
    "rawBytes": 1679360,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/tiruchirappalli.sqlite.gz"
   },
@@ -22488,7 +22505,7 @@
    "places": 654,
    "lines": 756,
    "buildings": 2682,
-   "source": "region-8.osm.pbf",
+   "source": "region-5.osm.pbf",
    "bytes": 192446,
    "rawBytes": 761856,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/tirupati.sqlite.gz"
@@ -23780,8 +23797,8 @@
    "places": 4040,
    "lines": 1452,
    "buildings": 232595,
-   "source": "region-8.osm.pbf",
-   "bytes": 792642,
+   "source": "region-5.osm.pbf",
+   "bytes": 792613,
    "rawBytes": 2994176,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/vijayawada.sqlite.gz"
   },
@@ -23899,8 +23916,8 @@
    "places": 3392,
    "lines": 1714,
    "buildings": 32020,
-   "source": "region-8.osm.pbf",
-   "bytes": 585657,
+   "source": "region-5.osm.pbf",
+   "bytes": 585614,
    "rawBytes": 2199552,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/visakhapatnam.sqlite.gz"
   },
@@ -24069,8 +24086,8 @@
    "places": 2055,
    "lines": 862,
    "buildings": 130919,
-   "source": "region-8.osm.pbf",
-   "bytes": 457495,
+   "source": "region-5.osm.pbf",
+   "bytes": 457501,
    "rawBytes": 1769472,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/warangal.sqlite.gz"
   },
