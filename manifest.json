@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T08:59:59.694Z",
+ "generated": "2026-12-06T09:00:37.755Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -8391,12 +8391,12 @@
    "w": 147.182,
    "n": -42.7656,
    "e": 147.4315,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 2267,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2268,
    "lines": 1635,
-   "buildings": 98742,
+   "buildings": 98743,
    "source": "region-3.osm.pbf",
-   "bytes": 595541,
+   "bytes": 595448,
    "rawBytes": 2289664,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/hobart.sqlite.gz"
   },
@@ -11553,12 +11553,12 @@
    "w": 147.0126,
    "n": -41.3366,
    "e": 147.2528,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 1362,
-   "lines": 1130,
-   "buildings": 44249,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1368,
+   "lines": 1134,
+   "buildings": 44807,
    "source": "region-3.osm.pbf",
-   "bytes": 414725,
+   "bytes": 415963,
    "rawBytes": 1699840,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/launceston.sqlite.gz"
   },
