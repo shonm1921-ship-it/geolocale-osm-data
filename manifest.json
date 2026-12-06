@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:31:02.693Z",
+ "generated": "2026-12-06T12:31:13.933Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -20189,12 +20189,12 @@
    "w": -52.9048,
    "n": 47.6464,
    "e": -52.5872,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 5823,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 5821,
    "lines": 1272,
-   "buildings": 32031,
+   "buildings": 32032,
    "source": "region-5.osm.pbf",
-   "bytes": 661712,
+   "bytes": 661913,
    "rawBytes": 2650112,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/stjohns.sqlite.gz"
   },
