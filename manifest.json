@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:24:15.094Z",
+ "generated": "2026-12-06T10:24:23.616Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -10550,12 +10550,12 @@
    "w": 13.9618,
    "n": 50.214,
    "e": 14.2263,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 2453,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2454,
    "lines": 873,
    "buildings": 50091,
    "source": "region-5.osm.pbf",
-   "bytes": 398253,
+   "bytes": 398490,
    "rawBytes": 1421312,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/kladno.sqlite.gz"
   },
@@ -17129,13 +17129,13 @@
    "w": 14.2646,
    "n": 50.1738,
    "e": 14.5766,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 42929,
-   "lines": 5903,
-   "buildings": 292519,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 42984,
+   "lines": 5973,
+   "buildings": 292502,
    "source": "region-5.osm.pbf+region-5.osm.pbf",
-   "bytes": 4640209,
-   "rawBytes": 16048128,
+   "bytes": 4653072,
+   "rawBytes": 16068608,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/prague.sqlite.gz"
   },
   {
