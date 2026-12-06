@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T08:48:50.500Z",
+ "generated": "2026-12-06T08:50:31.733Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2067,12 +2067,12 @@
    "w": -91.2652,
    "n": 30.5879,
    "e": -91.0219,
-   "osm_date": "2026-11-27T21:21:21Z",
-   "places": 2520,
-   "lines": 3553,
-   "buildings": 17438,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2519,
+   "lines": 3554,
+   "buildings": 17453,
    "source": "region-4.osm.pbf",
-   "bytes": 688732,
+   "bytes": 688629,
    "rawBytes": 2781184,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/batonrouge.sqlite.gz"
   },
@@ -14970,13 +14970,13 @@
    "w": -90.1848,
    "n": 30.0774,
    "e": -89.9632,
-   "osm_date": "2026-11-27T21:21:21Z",
-   "places": 4571,
-   "lines": 3128,
-   "buildings": 237711,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 4574,
+   "lines": 3130,
+   "buildings": 237718,
    "source": "region-4.osm.pbf",
-   "bytes": 1077709,
-   "rawBytes": 4214784,
+   "bytes": 1079026,
+   "rawBytes": 4218880,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/neworleans.sqlite.gz"
   },
   {
