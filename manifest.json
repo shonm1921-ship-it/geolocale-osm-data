@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:52:02.137Z",
+ "generated": "2026-12-06T17:53:13.752Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11340,6 +11340,23 @@
    "bytes": 936685,
    "rawBytes": 3260416,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/lagosng.sqlite.gz"
+  },
+  {
+   "city": "lahaina",
+   "name": "Lahaina",
+   "country": "USA",
+   "s": 20.7756,
+   "w": -156.762,
+   "n": 21.0683,
+   "e": -156.5767,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 374,
+   "lines": 189,
+   "buildings": 2481,
+   "source": "region-1.osm.pbf",
+   "bytes": 76128,
+   "rawBytes": 344064,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/lahaina.sqlite.gz"
   },
   {
    "city": "lahore",
