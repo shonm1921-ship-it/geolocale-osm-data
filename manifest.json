@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:13:27.295Z",
+ "generated": "2026-12-06T19:15:18.060Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1578,8 +1578,8 @@
    "places": 787,
    "lines": 229,
    "buildings": 73636,
-   "source": "region-9.osm.pbf",
-   "bytes": 192174,
+   "source": "region-1.osm.pbf",
+   "bytes": 192170,
    "rawBytes": 757760,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/bago.sqlite.gz"
   },
@@ -13172,8 +13172,8 @@
    "places": 4299,
    "lines": 1576,
    "buildings": 517707,
-   "source": "region-9.osm.pbf",
-   "bytes": 896242,
+   "source": "region-1.osm.pbf",
+   "bytes": 896199,
    "rawBytes": 3334144,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/mandalay.sqlite.gz"
   },
@@ -14243,8 +14243,8 @@
    "places": 361,
    "lines": 112,
    "buildings": 5522,
-   "source": "region-9.osm.pbf",
-   "bytes": 80756,
+   "source": "region-1.osm.pbf",
+   "bytes": 80754,
    "rawBytes": 344064,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/monywa.sqlite.gz"
   },
@@ -15161,8 +15161,8 @@
    "places": 1060,
    "lines": 1045,
    "buildings": 130843,
-   "source": "region-9.osm.pbf",
-   "bytes": 484970,
+   "source": "region-1.osm.pbf",
+   "bytes": 484937,
    "rawBytes": 2093056,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/naypyidaw.sqlite.gz"
   },
@@ -15777,6 +15777,23 @@
    "bytes": 119489,
    "rawBytes": 454656,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nusapenida.sqlite.gz"
+  },
+  {
+   "city": "nyaungshwe",
+   "name": "Nyaungshwe",
+   "country": "Myanmar",
+   "s": 20.5746,
+   "w": 96.755,
+   "n": 20.8289,
+   "e": 97.0244,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 798,
+   "lines": 242,
+   "buildings": 84212,
+   "source": "region-1.osm.pbf",
+   "bytes": 239393,
+   "rawBytes": 974848,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nyaungshwe.sqlite.gz"
   },
   {
    "city": "nyiregyhaza",
@@ -16759,8 +16776,8 @@
    "places": 230,
    "lines": 374,
    "buildings": 57100,
-   "source": "region-9.osm.pbf",
-   "bytes": 190703,
+   "source": "region-1.osm.pbf",
+   "bytes": 190699,
    "rawBytes": 757760,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/pathein.sqlite.gz"
   },
@@ -21689,8 +21706,8 @@
    "places": 382,
    "lines": 129,
    "buildings": 83482,
-   "source": "region-9.osm.pbf",
-   "bytes": 167327,
+   "source": "region-1.osm.pbf",
+   "bytes": 167319,
    "rawBytes": 692224,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/taunggyi.sqlite.gz"
   },
@@ -21706,8 +21723,8 @@
    "places": 402,
    "lines": 309,
    "buildings": 847,
-   "source": "region-9.osm.pbf",
-   "bytes": 167090,
+   "source": "region-1.osm.pbf",
+   "bytes": 167088,
    "rawBytes": 733184,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/taungoo.sqlite.gz"
   },
@@ -24273,8 +24290,8 @@
    "places": 10430,
    "lines": 4178,
    "buildings": 87005,
-   "source": "region-9.osm.pbf",
-   "bytes": 1549164,
+   "source": "region-1.osm.pbf",
+   "bytes": 1549184,
    "rawBytes": 5234688,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/yangon.sqlite.gz"
   },
