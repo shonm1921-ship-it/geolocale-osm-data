@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:18:18.533Z",
+ "generated": "2026-12-06T19:18:57.092Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -12628,8 +12628,8 @@
    "places": 1178,
    "lines": 203,
    "buildings": 7274,
-   "source": "region-1.osm.pbf",
-   "bytes": 174469,
+   "source": "region-7.osm.pbf",
+   "bytes": 174515,
    "rawBytes": 655360,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/luangprabang.sqlite.gz"
   },
@@ -16572,8 +16572,8 @@
    "places": 704,
    "lines": 452,
    "buildings": 24312,
-   "source": "region-5.osm.pbf",
-   "bytes": 190276,
+   "source": "region-7.osm.pbf",
+   "bytes": 190275,
    "rawBytes": 712704,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/pakse.sqlite.gz"
   },
@@ -23321,9 +23321,9 @@
    "places": 568,
    "lines": 165,
    "buildings": 3767,
-   "source": "region-1.osm.pbf",
-   "bytes": 104526,
-   "rawBytes": 434176,
+   "source": "region-7.osm.pbf",
+   "bytes": 104664,
+   "rawBytes": 438272,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/vangvieng.sqlite.gz"
   },
   {
@@ -23576,8 +23576,8 @@
    "places": 4438,
    "lines": 2217,
    "buildings": 22890,
-   "source": "region-5.osm.pbf+region-5.osm.pbf",
-   "bytes": 746701,
+   "source": "region-7.osm.pbf+region-7.osm.pbf",
+   "bytes": 746699,
    "rawBytes": 2654208,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/vientiane.sqlite.gz"
   },
