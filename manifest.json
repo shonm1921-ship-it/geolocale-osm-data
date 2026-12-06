@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:29:49.692Z",
+ "generated": "2026-12-06T19:30:20.505Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -5573,8 +5573,8 @@
    "places": 34709,
    "lines": 1010,
    "buildings": 873987,
-   "source": "region-9.osm.pbf",
-   "bytes": 3292824,
+   "source": "region-6.osm.pbf",
+   "bytes": 3292703,
    "rawBytes": 12689408,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/daressalaam.sqlite.gz"
   },
@@ -5998,8 +5998,8 @@
    "places": 939,
    "lines": 256,
    "buildings": 167404,
-   "source": "region-9.osm.pbf",
-   "bytes": 366161,
+   "source": "region-6.osm.pbf",
+   "bytes": 366164,
    "rawBytes": 1318912,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/dodoma.sqlite.gz"
   },
@@ -14702,8 +14702,8 @@
    "places": 6595,
    "lines": 189,
    "buildings": 244620,
-   "source": "region-9.osm.pbf",
-   "bytes": 790853,
+   "source": "region-6.osm.pbf",
+   "bytes": 790870,
    "rawBytes": 3534848,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/mwanza.sqlite.gz"
   },
@@ -24957,6 +24957,23 @@
    "bytes": 188357,
    "rawBytes": 671744,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/zanjan.sqlite.gz"
+  },
+  {
+   "city": "zanzibar",
+   "name": "Zanzibar",
+   "country": "Tanzania",
+   "s": -6.2632,
+   "w": 39.1396,
+   "n": -5.8075,
+   "e": 39.5029,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 4530,
+   "lines": 203,
+   "buildings": 319683,
+   "source": "region-6.osm.pbf",
+   "bytes": 760223,
+   "rawBytes": 2985984,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/zanzibar.sqlite.gz"
   },
   {
    "city": "zaporizhzhia",
