@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:43:14.604Z",
+ "generated": "2026-12-06T19:46:02.624Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1374,8 +1374,8 @@
    "places": 24613,
    "lines": 7551,
    "buildings": 422152,
-   "source": "region-5.osm.pbf",
-   "bytes": 3349044,
+   "source": "region-9.osm.pbf",
+   "bytes": 3349059,
    "rawBytes": 11857920,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/auckland.sqlite.gz"
   },
@@ -4859,8 +4859,8 @@
    "places": 11970,
    "lines": 2676,
    "buildings": 234328,
-   "source": "region-5.osm.pbf",
-   "bytes": 1625987,
+   "source": "region-9.osm.pbf",
+   "bytes": 1625983,
    "rawBytes": 6475776,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/christchurch.sqlite.gz"
   },
@@ -6321,8 +6321,8 @@
    "places": 2987,
    "lines": 802,
    "buildings": 76456,
-   "source": "region-5.osm.pbf",
-   "bytes": 493920,
+   "source": "region-9.osm.pbf",
+   "bytes": 493922,
    "rawBytes": 1892352,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/dunedin.sqlite.gz"
   },
@@ -8344,8 +8344,8 @@
    "places": 2515,
    "lines": 1262,
    "buildings": 82852,
-   "source": "region-5.osm.pbf",
-   "bytes": 528988,
+   "source": "region-9.osm.pbf",
+   "bytes": 528991,
    "rawBytes": 2084864,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/hamiltonnz.sqlite.gz"
   },
@@ -18329,6 +18329,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/quebeccity.sqlite.gz"
   },
   {
+   "city": "queenstown",
+   "name": "Queenstown",
+   "country": "New Zealand",
+   "s": -45.1313,
+   "w": 168.5298,
+   "n": -44.9216,
+   "e": 168.8434,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 794,
+   "lines": 321,
+   "buildings": 14494,
+   "source": "region-9.osm.pbf",
+   "bytes": 188364,
+   "rawBytes": 774144,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/queenstown.sqlite.gz"
+  },
+  {
    "city": "queretaro",
    "name": "Querétaro",
    "country": "Mexico",
@@ -19160,6 +19177,23 @@
    "bytes": 1275217,
    "rawBytes": 4800512,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-russia/rostov.sqlite.gz"
+  },
+  {
+   "city": "rotorua",
+   "name": "Rotorua",
+   "country": "New Zealand",
+   "s": -38.2209,
+   "w": 176.127,
+   "n": -38.0134,
+   "e": 176.3565,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1594,
+   "lines": 911,
+   "buildings": 40188,
+   "source": "region-9.osm.pbf",
+   "bytes": 325880,
+   "rawBytes": 1269760,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/rotorua.sqlite.gz"
   },
   {
    "city": "rotterdam",
@@ -22216,8 +22250,8 @@
    "places": 2341,
    "lines": 958,
    "buildings": 52600,
-   "source": "region-5.osm.pbf",
-   "bytes": 432048,
+   "source": "region-9.osm.pbf",
+   "bytes": 432041,
    "rawBytes": 1687552,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/tauranga.sqlite.gz"
   },
@@ -24426,8 +24460,8 @@
    "places": 7366,
    "lines": 1252,
    "buildings": 137950,
-   "source": "region-5.osm.pbf",
-   "bytes": 926991,
+   "source": "region-9.osm.pbf",
+   "bytes": 926990,
    "rawBytes": 3440640,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/wellington.sqlite.gz"
   },
