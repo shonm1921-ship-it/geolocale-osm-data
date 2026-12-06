@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:48:18.426Z",
+ "generated": "2026-12-06T19:07:01.735Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -14498,8 +14498,8 @@
    "places": 503,
    "lines": 158,
    "buildings": 16611,
-   "source": "region-0.osm.pbf",
-   "bytes": 150760,
+   "source": "region-3.osm.pbf",
+   "bytes": 150756,
    "rawBytes": 585728,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/nadi.sqlite.gz"
   },
@@ -20941,8 +20941,8 @@
    "places": 700,
    "lines": 345,
    "buildings": 47662,
-   "source": "region-5.osm.pbf",
-   "bytes": 203466,
+   "source": "region-3.osm.pbf",
+   "bytes": 203476,
    "rawBytes": 770048,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/suva.sqlite.gz"
   },
