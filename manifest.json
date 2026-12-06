@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T14:47:47.583Z",
+ "generated": "2026-12-06T14:48:48.019Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -12318,13 +12318,13 @@
    "w": 22.4133,
    "n": 51.333,
    "e": 22.7076,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 6490,
-   "lines": 2018,
-   "buildings": 88626,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 6523,
+   "lines": 2019,
+   "buildings": 88639,
    "source": "region-6.osm.pbf",
-   "bytes": 1127291,
-   "rawBytes": 4022272,
+   "bytes": 1138889,
+   "rawBytes": 4067328,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/lublin.sqlite.gz"
   },
   {
