@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T11:10:19.865Z",
+ "generated": "2026-12-06T11:11:34.326Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -23351,12 +23351,12 @@
    "w": 16.9827,
    "n": -22.4536,
    "e": 17.1914,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 1468,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1466,
    "lines": 659,
-   "buildings": 129176,
+   "buildings": 129175,
    "source": "region-1.osm.pbf",
-   "bytes": 337317,
+   "bytes": 337126,
    "rawBytes": 1236992,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/windhoek.sqlite.gz"
   },
