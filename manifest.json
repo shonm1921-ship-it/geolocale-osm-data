@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:03:01.113Z",
+ "generated": "2026-12-06T10:03:30.434Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -12267,13 +12267,13 @@
    "w": -85.8758,
    "n": 38.3324,
    "e": -85.6042,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 3883,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 3889,
    "lines": 4485,
-   "buildings": 254016,
+   "buildings": 254032,
    "source": "region-2.osm.pbf+region-2.osm.pbf",
-   "bytes": 1226579,
-   "rawBytes": 4980736,
+   "bytes": 1226528,
+   "rawBytes": 4976640,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/louisville.sqlite.gz"
   },
   {
