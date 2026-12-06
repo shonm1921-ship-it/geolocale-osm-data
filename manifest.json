@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:27:59.378Z",
+ "generated": "2026-12-06T19:28:30.792Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -3567,8 +3567,8 @@
    "places": 29493,
    "lines": 4232,
    "buildings": 52317,
-   "source": "region-7.osm.pbf",
-   "bytes": 3513534,
+   "source": "region-8.osm.pbf",
+   "bytes": 3513593,
    "rawBytes": 13164544,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/buenosaires.sqlite.gz"
   },
@@ -5114,8 +5114,8 @@
    "places": 4910,
    "lines": 2804,
    "buildings": 24084,
-   "source": "region-7.osm.pbf",
-   "bytes": 790967,
+   "source": "region-8.osm.pbf",
+   "bytes": 791014,
    "rawBytes": 2736128,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/cordoba.sqlite.gz"
   },
@@ -6410,6 +6410,23 @@
    "bytes": 427986,
    "rawBytes": 1449984,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/elad.sqlite.gz"
+  },
+  {
+   "city": "elcalafate",
+   "name": "El Calafate",
+   "country": "Argentina",
+   "s": -50.4219,
+   "w": -72.4073,
+   "n": -50.2539,
+   "e": -72.1477,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 394,
+   "lines": 100,
+   "buildings": 10388,
+   "source": "region-8.osm.pbf",
+   "bytes": 84643,
+   "rawBytes": 360448,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/elcalafate.sqlite.gz"
   },
   {
    "city": "elche",
@@ -11795,8 +11812,8 @@
    "places": 3077,
    "lines": 1496,
    "buildings": 15157,
-   "source": "region-7.osm.pbf+region-7.osm.pbf",
-   "bytes": 456579,
+   "source": "region-8.osm.pbf+region-8.osm.pbf",
+   "bytes": 456583,
    "rawBytes": 1617920,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/laplata.sqlite.gz"
   },
@@ -13478,8 +13495,8 @@
    "places": 2716,
    "lines": 760,
    "buildings": 7399,
-   "source": "region-7.osm.pbf",
-   "bytes": 353323,
+   "source": "region-8.osm.pbf",
+   "bytes": 353324,
    "rawBytes": 1232896,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/marplata.sqlite.gz"
   },
@@ -13852,8 +13869,8 @@
    "places": 5182,
    "lines": 1720,
    "buildings": 4684,
-   "source": "region-7.osm.pbf",
-   "bytes": 702968,
+   "source": "region-8.osm.pbf",
+   "bytes": 702965,
    "rawBytes": 2392064,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/mendoza.sqlite.gz"
   },
@@ -18884,8 +18901,8 @@
    "places": 5232,
    "lines": 2486,
    "buildings": 36130,
-   "source": "region-7.osm.pbf",
-   "bytes": 832126,
+   "source": "region-8.osm.pbf",
+   "bytes": 832168,
    "rawBytes": 3059712,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/rosario.sqlite.gz"
   },
@@ -19275,8 +19292,8 @@
    "places": 2440,
    "lines": 858,
    "buildings": 16837,
-   "source": "region-7.osm.pbf",
-   "bytes": 350204,
+   "source": "region-8.osm.pbf",
+   "bytes": 350224,
    "rawBytes": 1228800,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/salta.sqlite.gz"
   },
