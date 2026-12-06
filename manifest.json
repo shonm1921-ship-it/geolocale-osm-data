@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:07:01.735Z",
+ "generated": "2026-12-06T19:07:29.522Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -8633,8 +8633,8 @@
    "places": 7446,
    "lines": 2243,
    "buildings": 67715,
-   "source": "region-7.osm.pbf",
-   "bytes": 1037170,
+   "source": "region-1.osm.pbf",
+   "bytes": 1037139,
    "rawBytes": 4018176,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/honolulu.sqlite.gz"
   },
