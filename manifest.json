@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:27:21.399Z",
+ "generated": "2026-12-06T10:28:19.078Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -4736,12 +4736,12 @@
    "w": 2.9826,
    "n": 45.8786,
    "e": 3.2141,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 5871,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 5880,
    "lines": 2383,
-   "buildings": 131941,
+   "buildings": 131940,
    "source": "region-0.osm.pbf",
-   "bytes": 981382,
+   "bytes": 981921,
    "rawBytes": 3743744,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/clermontferrand.sqlite.gz"
   },
