@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T08:53:28.987Z",
+ "generated": "2026-12-06T08:53:30.911Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -8187,13 +8187,13 @@
    "w": 117.0907,
    "n": 31.9464,
    "e": 117.4093,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 2642,
-   "lines": 5146,
-   "buildings": 15520,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2645,
+   "lines": 5158,
+   "buildings": 15581,
    "source": "region-4.osm.pbf",
-   "bytes": 906706,
-   "rawBytes": 3366912,
+   "bytes": 908360,
+   "rawBytes": 3379200,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/hefei.sqlite.gz"
   },
   {
@@ -23521,12 +23521,12 @@
    "w": 118.1411,
    "n": 31.4674,
    "e": 118.5789,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 570,
    "lines": 2043,
    "buildings": 1498,
    "source": "region-4.osm.pbf",
-   "bytes": 353642,
+   "bytes": 353641,
    "rawBytes": 1396736,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/wuhu.sqlite.gz"
   },
