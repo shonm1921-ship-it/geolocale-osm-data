@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:42:37.643Z",
+ "generated": "2026-12-06T12:43:56.475Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -3546,12 +3546,12 @@
    "w": 29.2855,
    "n": -3.2781,
    "e": 29.4538,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 1080,
    "lines": 220,
-   "buildings": 54347,
+   "buildings": 54351,
    "source": "region-6.osm.pbf",
-   "bytes": 218609,
+   "bytes": 218595,
    "rawBytes": 811008,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/bujumbura.sqlite.gz"
   },
