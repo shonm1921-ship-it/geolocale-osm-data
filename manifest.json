@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:22:17.385Z",
+ "generated": "2026-12-06T13:25:00.496Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -4906,12 +4906,12 @@
    "w": 91.0556,
    "n": 23.5564,
    "e": 91.2681,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 493,
    "lines": 7448,
-   "buildings": 197035,
+   "buildings": 197036,
    "source": "region-7.osm.pbf+region-7.osm.pbf",
-   "bytes": 980229,
+   "bytes": 980232,
    "rawBytes": 4038656,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/comilla.sqlite.gz"
   },
@@ -7728,12 +7728,12 @@
    "w": 91.6149,
    "n": 26.2574,
    "e": 91.8751,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 3936,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 3937,
    "lines": 978,
    "buildings": 2783,
    "source": "region-7.osm.pbf",
-   "bytes": 479655,
+   "bytes": 479868,
    "rawBytes": 1646592,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/guwahati.sqlite.gz"
   },
