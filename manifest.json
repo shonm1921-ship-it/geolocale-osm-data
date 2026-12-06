@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:33:44.112Z",
+ "generated": "2026-12-06T19:36:13.666Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -507,8 +507,8 @@
    "places": 3287,
    "lines": 953,
    "buildings": 26823,
-   "source": "region-7.osm.pbf",
-   "bytes": 493038,
+   "source": "region-9.osm.pbf",
+   "bytes": 493032,
    "rawBytes": 1839104,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/alexandria.sqlite.gz"
   },
@@ -1306,7 +1306,7 @@
    "places": 415,
    "lines": 402,
    "buildings": 8029,
-   "source": "region-7.osm.pbf",
+   "source": "region-9.osm.pbf",
    "bytes": 136847,
    "rawBytes": 528384,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/aswan.sqlite.gz"
@@ -3924,8 +3924,8 @@
    "places": 10284,
    "lines": 3087,
    "buildings": 73448,
-   "source": "region-7.osm.pbf",
-   "bytes": 1593099,
+   "source": "region-9.osm.pbf",
+   "bytes": 1593102,
    "rawBytes": 5476352,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/cairo.sqlite.gz"
   },
@@ -5441,6 +5441,23 @@
    "bytes": 971683,
    "rawBytes": 3600384,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/daejeon.sqlite.gz"
+  },
+  {
+   "city": "dahab",
+   "name": "Dahab",
+   "country": "Egypt",
+   "s": 28.4011,
+   "w": 34.4034,
+   "n": 28.5792,
+   "e": 34.5927,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 485,
+   "lines": 35,
+   "buildings": 1283,
+   "source": "region-9.osm.pbf",
+   "bytes": 69898,
+   "rawBytes": 274432,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/dahab.sqlite.gz"
   },
   {
    "city": "dakar",
@@ -12917,8 +12934,8 @@
    "places": 652,
    "lines": 476,
    "buildings": 4814,
-   "source": "region-7.osm.pbf",
-   "bytes": 161060,
+   "source": "region-9.osm.pbf",
+   "bytes": 161056,
    "rawBytes": 618496,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/luxor.sqlite.gz"
   },
@@ -13427,7 +13444,7 @@
    "places": 389,
    "lines": 326,
    "buildings": 4496,
-   "source": "region-7.osm.pbf",
+   "source": "region-9.osm.pbf",
    "bytes": 131711,
    "rawBytes": 532480,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/mansoura.sqlite.gz"
@@ -17762,8 +17779,8 @@
    "places": 305,
    "lines": 191,
    "buildings": 5967,
-   "source": "region-7.osm.pbf",
-   "bytes": 87862,
+   "source": "region-9.osm.pbf",
+   "bytes": 87864,
    "rawBytes": 376832,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/portsaid.sqlite.gz"
   },
@@ -21162,8 +21179,8 @@
    "places": 229,
    "lines": 317,
    "buildings": 1947,
-   "source": "region-7.osm.pbf",
-   "bytes": 104172,
+   "source": "region-9.osm.pbf",
+   "bytes": 104171,
    "rawBytes": 425984,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/suez.sqlite.gz"
   },
@@ -21774,8 +21791,8 @@
    "places": 92,
    "lines": 368,
    "buildings": 23705,
-   "source": "region-7.osm.pbf",
-   "bytes": 90927,
+   "source": "region-9.osm.pbf",
+   "bytes": 90926,
    "rawBytes": 364544,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/tanta.sqlite.gz"
   },
