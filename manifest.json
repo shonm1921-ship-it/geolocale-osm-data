@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:54:17.214Z",
+ "generated": "2026-12-06T19:59:05.489Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -9030,6 +9030,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/hull.sqlite.gz"
   },
   {
+   "city": "hvar",
+   "name": "Hvar",
+   "country": "Croatia",
+   "s": 42.992,
+   "w": 16.0937,
+   "n": 43.45,
+   "e": 16.6914,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2008,
+   "lines": 306,
+   "buildings": 22071,
+   "source": "region-0.osm.pbf",
+   "bytes": 298430,
+   "rawBytes": 1003520,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/hvar.sqlite.gz"
+  },
+  {
    "city": "hyderabad",
    "name": "Hyderabad",
    "country": "India",
@@ -16590,7 +16607,7 @@
    "lines": 744,
    "buildings": 17059,
    "source": "region-0.osm.pbf",
-   "bytes": 239413,
+   "bytes": 239408,
    "rawBytes": 892928,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/osijek.sqlite.gz"
   },
@@ -18222,7 +18239,7 @@
    "lines": 313,
    "buildings": 20689,
    "source": "region-0.osm.pbf",
-   "bytes": 231317,
+   "bytes": 231304,
    "rawBytes": 786432,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/pula.sqlite.gz"
   },
@@ -19021,7 +19038,7 @@
    "lines": 1208,
    "buildings": 30832,
    "source": "region-0.osm.pbf",
-   "bytes": 412077,
+   "bytes": 412074,
    "rawBytes": 1429504,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/rijeka.sqlite.gz"
   },
@@ -19330,6 +19347,23 @@
    "bytes": 285580,
    "rawBytes": 1110016,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/rovigo.sqlite.gz"
+  },
+  {
+   "city": "rovinj",
+   "name": "Rovinj",
+   "country": "Croatia",
+   "s": 45.0066,
+   "w": 13.5109,
+   "n": 45.2165,
+   "e": 13.8103,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2089,
+   "lines": 339,
+   "buildings": 13767,
+   "source": "region-0.osm.pbf",
+   "bytes": 248032,
+   "rawBytes": 864256,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/rovinj.sqlite.gz"
   },
   {
    "city": "ruse",
@@ -20857,7 +20891,7 @@
    "lines": 448,
    "buildings": 14516,
    "source": "region-0.osm.pbf",
-   "bytes": 192606,
+   "bytes": 192609,
    "rawBytes": 692224,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/sibenik.sqlite.gz"
   },
@@ -21214,7 +21248,7 @@
    "lines": 877,
    "buildings": 31148,
    "source": "region-0.osm.pbf",
-   "bytes": 498133,
+   "bytes": 498155,
    "rawBytes": 1708032,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/split.sqlite.gz"
   },
@@ -25192,7 +25226,7 @@
    "lines": 528,
    "buildings": 22851,
    "source": "region-0.osm.pbf",
-   "bytes": 257360,
+   "bytes": 257359,
    "rawBytes": 888832,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/zadar.sqlite.gz"
   },
@@ -25209,7 +25243,7 @@
    "lines": 1497,
    "buildings": 122109,
    "source": "region-0.osm.pbf",
-   "bytes": 1686244,
+   "bytes": 1686250,
    "rawBytes": 5767168,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/zagreb.sqlite.gz"
   },
