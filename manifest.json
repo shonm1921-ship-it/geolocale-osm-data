@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:24:23.098Z",
+ "generated": "2026-12-06T19:24:51.392Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11234,8 +11234,8 @@
    "places": 2328,
    "lines": 724,
    "buildings": 22045,
-   "source": "region-0.osm.pbf",
-   "bytes": 385848,
+   "source": "region-7.osm.pbf",
+   "bytes": 385804,
    "rawBytes": 1331200,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/kotor.sqlite.gz"
   },
@@ -17490,7 +17490,7 @@
    "places": 1472,
    "lines": 1276,
    "buildings": 50651,
-   "source": "region-9.osm.pbf",
+   "source": "region-7.osm.pbf",
    "bytes": 438794,
    "rawBytes": 1699840,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/podgorica.sqlite.gz"
