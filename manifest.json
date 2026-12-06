@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:27:19.142Z",
+ "generated": "2026-12-06T12:27:58.909Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -724,13 +724,13 @@
    "w": 35.7302,
    "n": 32.0874,
    "e": 36.0494,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 4061,
-   "lines": 1453,
-   "buildings": 82097,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 4065,
+   "lines": 1454,
+   "buildings": 82096,
    "source": "region-7.osm.pbf",
-   "bytes": 748684,
-   "rawBytes": 2560000,
+   "bytes": 748928,
+   "rawBytes": 2555904,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/amman.sqlite.gz"
   },
   {
@@ -2203,13 +2203,13 @@
    "w": 35.4086,
    "n": 32.5689,
    "e": 35.5829,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 593,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 595,
    "lines": 860,
    "buildings": 8679,
    "source": "region-7.osm.pbf+region-7.osm.pbf",
-   "bytes": 187389,
-   "rawBytes": 757760,
+   "bytes": 188003,
+   "rawBytes": 761856,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/beitshean.sqlite.gz"
   },
   {
