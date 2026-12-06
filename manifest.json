@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:29:41.789Z",
+ "generated": "2026-12-06T12:30:04.879Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -7218,13 +7218,13 @@
    "w": -58.2299,
    "n": 6.8903,
    "e": -58.0674,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 1387,
-   "lines": 548,
-   "buildings": 59849,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1388,
+   "lines": 623,
+   "buildings": 59841,
    "source": "region-7.osm.pbf",
-   "bytes": 242464,
-   "rawBytes": 901120,
+   "bytes": 249889,
+   "rawBytes": 925696,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/georgetown.sqlite.gz"
   },
   {
