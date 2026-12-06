@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:28:50.466Z",
+ "generated": "2026-12-06T13:29:50.215Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -13814,12 +13814,12 @@
    "w": -10.8788,
    "n": 6.4074,
    "e": -10.6522,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 1239,
    "lines": 190,
-   "buildings": 196584,
+   "buildings": 196625,
    "source": "region-9.osm.pbf",
-   "bytes": 364990,
+   "bytes": 365066,
    "rawBytes": 1511424,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/monrovia.sqlite.gz"
   },
