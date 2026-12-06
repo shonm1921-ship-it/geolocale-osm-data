@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:16:06.097Z",
+ "generated": "2026-12-06T19:16:26.674Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1000,8 +1000,8 @@
    "places": 484,
    "lines": 829,
    "buildings": 49994,
-   "source": "region-3.osm.pbf",
-   "bytes": 334376,
+   "source": "region-5.osm.pbf",
+   "bytes": 334310,
    "rawBytes": 1445888,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/anuradhapura.sqlite.gz"
   },
@@ -1544,8 +1544,8 @@
    "places": 319,
    "lines": 129,
    "buildings": 50478,
-   "source": "region-3.osm.pbf",
-   "bytes": 228752,
+   "source": "region-5.osm.pbf",
+   "bytes": 228751,
    "rawBytes": 925696,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/badulla.sqlite.gz"
   },
@@ -4944,8 +4944,8 @@
    "places": 6518,
    "lines": 2861,
    "buildings": 220001,
-   "source": "region-3.osm.pbf",
-   "bytes": 1188291,
+   "source": "region-5.osm.pbf",
+   "bytes": 1188274,
    "rawBytes": 4079616,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/colombo.sqlite.gz"
   },
@@ -6395,6 +6395,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/elche.sqlite.gz"
   },
   {
+   "city": "ella",
+   "name": "Ella",
+   "country": "Sri Lanka",
+   "s": 6.7666,
+   "w": 80.9524,
+   "n": 6.9804,
+   "e": 81.1632,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 751,
+   "lines": 292,
+   "buildings": 68772,
+   "source": "region-5.osm.pbf",
+   "bytes": 360513,
+   "rawBytes": 1335296,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/ella.sqlite.gz"
+  },
+  {
    "city": "elpaso",
    "name": "El Paso",
    "country": "USA",
@@ -7052,8 +7069,8 @@
    "places": 1186,
    "lines": 327,
    "buildings": 37670,
-   "source": "region-3.osm.pbf",
-   "bytes": 231356,
+   "source": "region-5.osm.pbf",
+   "bytes": 231360,
    "rawBytes": 802816,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/galle.sqlite.gz"
   },
@@ -8089,7 +8106,7 @@
    "places": 246,
    "lines": 1443,
    "buildings": 10009,
-   "source": "region-3.osm.pbf",
+   "source": "region-5.osm.pbf",
    "bytes": 285970,
    "rawBytes": 1146880,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/hambantota.sqlite.gz"
@@ -9211,8 +9228,8 @@
    "places": 1342,
    "lines": 333,
    "buildings": 50659,
-   "source": "region-3.osm.pbf",
-   "bytes": 295238,
+   "source": "region-5.osm.pbf",
+   "bytes": 295272,
    "rawBytes": 1073152,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/jaffna.sqlite.gz"
   },
@@ -9704,8 +9721,8 @@
    "places": 488,
    "lines": 461,
    "buildings": 135727,
-   "source": "region-3.osm.pbf",
-   "bytes": 328457,
+   "source": "region-5.osm.pbf",
+   "bytes": 328435,
    "rawBytes": 1302528,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kalutara.sqlite.gz"
   },
@@ -9789,8 +9806,8 @@
    "places": 1708,
    "lines": 536,
    "buildings": 47999,
-   "source": "region-3.osm.pbf",
-   "bytes": 422762,
+   "source": "region-5.osm.pbf",
+   "bytes": 422756,
    "rawBytes": 1523712,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kandy.sqlite.gz"
   },
@@ -11370,8 +11387,8 @@
    "places": 364,
    "lines": 323,
    "buildings": 38335,
-   "source": "region-3.osm.pbf",
-   "bytes": 195330,
+   "source": "region-5.osm.pbf",
+   "bytes": 195320,
    "rawBytes": 835584,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kurunegala.sqlite.gz"
   },
@@ -13478,8 +13495,8 @@
    "places": 716,
    "lines": 393,
    "buildings": 55125,
-   "source": "region-3.osm.pbf",
-   "bytes": 230010,
+   "source": "region-5.osm.pbf",
+   "bytes": 230009,
    "rawBytes": 856064,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/matara.sqlite.gz"
   },
@@ -13975,6 +13992,23 @@
    "bytes": 4081317,
    "rawBytes": 15110144,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/minsk.sqlite.gz"
+  },
+  {
+   "city": "mirissa",
+   "name": "Mirissa",
+   "country": "Sri Lanka",
+   "s": 5.8724,
+   "w": 80.3614,
+   "n": 6.0452,
+   "e": 80.5826,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1013,
+   "lines": 488,
+   "buildings": 56120,
+   "source": "region-5.osm.pbf",
+   "bytes": 278830,
+   "rawBytes": 1036288,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/mirissa.sqlite.gz"
   },
   {
    "city": "moab",
@@ -15212,8 +15246,8 @@
    "places": 928,
    "lines": 503,
    "buildings": 89570,
-   "source": "region-3.osm.pbf",
-   "bytes": 337627,
+   "source": "region-5.osm.pbf",
+   "bytes": 337636,
    "rawBytes": 1290240,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/negombo.sqlite.gz"
   },
@@ -18306,8 +18340,8 @@
    "places": 210,
    "lines": 276,
    "buildings": 50640,
-   "source": "region-3.osm.pbf",
-   "bytes": 255856,
+   "source": "region-5.osm.pbf",
+   "bytes": 255831,
    "rawBytes": 1056768,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/ratnapura.sqlite.gz"
   },
@@ -22539,7 +22573,7 @@
    "places": 700,
    "lines": 342,
    "buildings": 39000,
-   "source": "region-3.osm.pbf",
+   "source": "region-5.osm.pbf",
    "bytes": 198165,
    "rawBytes": 806912,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/trincomalee.sqlite.gz"
@@ -23355,8 +23389,8 @@
    "places": 618,
    "lines": 472,
    "buildings": 33942,
-   "source": "region-3.osm.pbf",
-   "bytes": 270831,
+   "source": "region-5.osm.pbf",
+   "bytes": 270806,
    "rawBytes": 1060864,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/vavuniya.sqlite.gz"
   },
