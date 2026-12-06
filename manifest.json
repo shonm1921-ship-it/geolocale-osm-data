@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:59:05.489Z",
+ "generated": "2026-12-06T20:07:48.246Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1018,7 +1018,7 @@
    "lines": 467,
    "buildings": 15480,
    "source": "region-0.osm.pbf",
-   "bytes": 241220,
+   "bytes": 241224,
    "rawBytes": 839680,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/aosta.sqlite.gz"
   },
@@ -1273,7 +1273,7 @@
    "lines": 782,
    "buildings": 22777,
    "source": "region-0.osm.pbf",
-   "bytes": 352174,
+   "bytes": 352178,
    "rawBytes": 1220608,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/asti.sqlite.gz"
   },
@@ -2514,7 +2514,7 @@
    "lines": 2297,
    "buildings": 62247,
    "source": "region-0.osm.pbf",
-   "bytes": 984252,
+   "bytes": 984227,
    "rawBytes": 3457024,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/bergamo.sqlite.gz"
   },
@@ -3398,7 +3398,7 @@
    "lines": 1970,
    "buildings": 61639,
    "source": "region-0.osm.pbf",
-   "bytes": 977668,
+   "bytes": 977654,
    "rawBytes": 3399680,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/brescia.sqlite.gz"
   },
@@ -7478,7 +7478,7 @@
    "lines": 2415,
    "buildings": 52287,
    "source": "region-0.osm.pbf",
-   "bytes": 1110419,
+   "bytes": 1110405,
    "rawBytes": 3588096,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/genoa.sqlite.gz"
   },
@@ -9178,7 +9178,7 @@
    "lines": 670,
    "buildings": 37853,
    "source": "region-0.osm.pbf",
-   "bytes": 429550,
+   "bytes": 429552,
    "rawBytes": 1585152,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/imperia.sqlite.gz"
   },
@@ -14244,7 +14244,7 @@
    "lines": 7595,
    "buildings": 110107,
    "source": "region-0.osm.pbf",
-   "bytes": 3997194,
+   "bytes": 3997211,
    "rawBytes": 13385728,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/milan.sqlite.gz"
   },
@@ -16046,7 +16046,7 @@
    "lines": 3129,
    "buildings": 33931,
    "source": "region-0.osm.pbf",
-   "bytes": 665054,
+   "bytes": 665050,
    "rawBytes": 2416640,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/novara.sqlite.gz"
   },
@@ -20330,7 +20330,7 @@
    "lines": 1380,
    "buildings": 24353,
    "source": "region-0.osm.pbf",
-   "bytes": 440152,
+   "bytes": 440146,
    "rawBytes": 1499136,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/savona.sqlite.gz"
   },
@@ -23288,7 +23288,7 @@
    "lines": 4264,
    "buildings": 74675,
    "source": "region-0.osm.pbf",
-   "bytes": 1899070,
+   "bytes": 1899045,
    "rawBytes": 6213632,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/turin.sqlite.gz"
   },
@@ -24019,7 +24019,7 @@
    "lines": 1229,
    "buildings": 19780,
    "source": "region-0.osm.pbf",
-   "bytes": 481323,
+   "bytes": 481425,
    "rawBytes": 1777664,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/vercelli.sqlite.gz"
   },
