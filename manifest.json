@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:20:22.829Z",
+ "generated": "2026-12-06T10:21:36.326Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -4719,13 +4719,13 @@
    "w": -84.6248,
    "n": 39.2324,
    "e": -84.3439,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 6446,
-   "lines": 5112,
-   "buildings": 270881,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 6452,
+   "lines": 5114,
+   "buildings": 270871,
    "source": "region-2.osm.pbf+region-2.osm.pbf",
-   "bytes": 1634964,
-   "rawBytes": 6303744,
+   "bytes": 1635931,
+   "rawBytes": 6307840,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/cincinnati.sqlite.gz"
   },
   {
@@ -4753,13 +4753,13 @@
    "w": -81.8879,
    "n": 41.5764,
    "e": -81.4471,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 7093,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 7092,
    "lines": 6281,
-   "buildings": 112656,
+   "buildings": 112660,
    "source": "region-2.osm.pbf",
-   "bytes": 1499153,
-   "rawBytes": 5664768,
+   "bytes": 1499096,
+   "rawBytes": 5672960,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/cleveland.sqlite.gz"
   },
   {
@@ -4889,13 +4889,13 @@
    "w": -83.1179,
    "n": 40.1174,
    "e": -82.8271,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 10504,
    "lines": 7265,
-   "buildings": 204440,
+   "buildings": 204704,
    "source": "region-2.osm.pbf",
-   "bytes": 2043696,
-   "rawBytes": 7790592,
+   "bytes": 2043462,
+   "rawBytes": 7794688,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/columbus.sqlite.gz"
   },
   {
