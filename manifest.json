@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:20:14.597Z",
+ "generated": "2026-12-06T19:20:22.064Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -372,7 +372,7 @@
    "lines": 532,
    "buildings": 3513,
    "source": "region-8.osm.pbf",
-   "bytes": 126401,
+   "bytes": 126399,
    "rawBytes": 491520,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/ajmer.sqlite.gz"
   },
@@ -763,7 +763,7 @@
    "lines": 668,
    "buildings": 847,
    "source": "region-8.osm.pbf",
-   "bytes": 150214,
+   "bytes": 150213,
    "rawBytes": 581632,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/amritsar.sqlite.gz"
   },
@@ -2718,7 +2718,7 @@
    "lines": 362,
    "buildings": 4370,
    "source": "region-8.osm.pbf",
-   "bytes": 113703,
+   "bytes": 113705,
    "rawBytes": 458752,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/bikaner.sqlite.gz"
   },
@@ -4316,7 +4316,7 @@
    "lines": 652,
    "buildings": 42023,
    "source": "region-8.osm.pbf",
-   "bytes": 427786,
+   "bytes": 427813,
    "rawBytes": 1581056,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/chandigarh.sqlite.gz"
   },
@@ -9280,7 +9280,7 @@
    "lines": 1216,
    "buildings": 43588,
    "source": "region-8.osm.pbf",
-   "bytes": 503877,
+   "bytes": 503914,
    "rawBytes": 1753088,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/jaipur.sqlite.gz"
   },
@@ -9569,7 +9569,7 @@
    "lines": 466,
    "buildings": 87073,
    "source": "region-8.osm.pbf",
-   "bytes": 286676,
+   "bytes": 286673,
    "rawBytes": 1073152,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/jodhpur.sqlite.gz"
   },
@@ -11150,7 +11150,7 @@
    "lines": 843,
    "buildings": 5622,
    "source": "region-8.osm.pbf",
-   "bytes": 174538,
+   "bytes": 174540,
    "rawBytes": 663552,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kota.sqlite.gz"
   },
@@ -12731,7 +12731,7 @@
    "lines": 628,
    "buildings": 26451,
    "source": "region-8.osm.pbf",
-   "bytes": 323642,
+   "bytes": 323636,
    "rawBytes": 1175552,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/ludhiana.sqlite.gz"
   },
@@ -13176,6 +13176,23 @@
    "bytes": 695824,
    "rawBytes": 2203648,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/managua.sqlite.gz"
+  },
+  {
+   "city": "manali",
+   "name": "Manali",
+   "country": "India",
+   "s": 32.1324,
+   "w": 77.0945,
+   "n": 32.3531,
+   "e": 77.2821,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 562,
+   "lines": 85,
+   "buildings": 2537,
+   "source": "region-8.osm.pbf",
+   "bytes": 88680,
+   "rawBytes": 356352,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/manali.sqlite.gz"
   },
   {
    "city": "manama",
@@ -20789,7 +20806,7 @@
    "lines": 793,
    "buildings": 3130,
    "source": "region-8.osm.pbf",
-   "bytes": 369500,
+   "bytes": 369493,
    "rawBytes": 1314816,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/srinagar.sqlite.gz"
   },
@@ -22931,7 +22948,7 @@
    "lines": 421,
    "buildings": 1636,
    "source": "region-8.osm.pbf",
-   "bytes": 166934,
+   "bytes": 166931,
    "rawBytes": 626688,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/udaipur.sqlite.gz"
   },
