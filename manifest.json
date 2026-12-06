@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:12:18.931Z",
+ "generated": "2026-12-06T19:12:39.431Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1494,7 +1494,7 @@
    "lines": 212,
    "buildings": 344,
    "source": "region-2.osm.pbf",
-   "bytes": 66450,
+   "bytes": 66449,
    "rawBytes": 290816,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/baclieu.sqlite.gz"
   },
@@ -2701,7 +2701,7 @@
    "lines": 2464,
    "buildings": 14749,
    "source": "region-2.osm.pbf",
-   "bytes": 591375,
+   "bytes": 591393,
    "rawBytes": 2441216,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/bienhoa.sqlite.gz"
   },
@@ -3636,7 +3636,7 @@
    "lines": 404,
    "buildings": 1585,
    "source": "region-2.osm.pbf",
-   "bytes": 156653,
+   "bytes": 156665,
    "rawBytes": 638976,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/buonmathuot.sqlite.gz"
   },
@@ -3959,7 +3959,7 @@
    "lines": 398,
    "buildings": 261,
    "source": "region-2.osm.pbf",
-   "bytes": 92453,
+   "bytes": 92454,
    "rawBytes": 376832,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/camau.sqlite.gz"
   },
@@ -4061,7 +4061,7 @@
    "lines": 2846,
    "buildings": 85986,
    "source": "region-2.osm.pbf",
-   "bytes": 1083170,
+   "bytes": 1083191,
    "rawBytes": 4169728,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/cantho.sqlite.gz"
   },
@@ -4078,7 +4078,7 @@
    "lines": 294,
    "buildings": 649,
    "source": "region-2.osm.pbf",
-   "bytes": 112735,
+   "bytes": 112754,
    "rawBytes": 532480,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/caobang.sqlite.gz"
   },
@@ -5438,7 +5438,7 @@
    "lines": 259,
    "buildings": 3729,
    "source": "region-2.osm.pbf",
-   "bytes": 264790,
+   "bytes": 264781,
    "rawBytes": 946176,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/dalat.sqlite.gz"
   },
@@ -5523,7 +5523,7 @@
    "lines": 1871,
    "buildings": 52669,
    "source": "region-2.osm.pbf",
-   "bytes": 761188,
+   "bytes": 761196,
    "rawBytes": 2752512,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/danang.sqlite.gz"
   },
@@ -8005,7 +8005,7 @@
    "lines": 2482,
    "buildings": 9352,
    "source": "region-2.osm.pbf",
-   "bytes": 660496,
+   "bytes": 660517,
    "rawBytes": 2527232,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/haiphong.sqlite.gz"
   },
@@ -8192,7 +8192,7 @@
    "lines": 9811,
    "buildings": 170337,
    "source": "region-2.osm.pbf",
-   "bytes": 2709491,
+   "bytes": 2709826,
    "rawBytes": 10469376,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/hanoi.sqlite.gz"
   },
@@ -8260,7 +8260,7 @@
    "lines": 639,
    "buildings": 30318,
    "source": "region-2.osm.pbf",
-   "bytes": 197592,
+   "bytes": 197576,
    "rawBytes": 835584,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/hatinh.sqlite.gz"
   },
@@ -8532,7 +8532,7 @@
    "lines": 5941,
    "buildings": 86833,
    "source": "region-2.osm.pbf",
-   "bytes": 2402614,
+   "bytes": 2402706,
    "rawBytes": 8777728,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/hochiminh.sqlite.gz"
   },
@@ -8569,6 +8569,23 @@
    "bytes": 264233,
    "rawBytes": 1028096,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/hohhot.sqlite.gz"
+  },
+  {
+   "city": "hoian",
+   "name": "Hoi An",
+   "country": "Vietnam",
+   "s": 15.7765,
+   "w": 108.2245,
+   "n": 15.9914,
+   "e": 108.4362,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2115,
+   "lines": 794,
+   "buildings": 66236,
+   "source": "region-2.osm.pbf",
+   "bytes": 397715,
+   "rawBytes": 1458176,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/hoian.sqlite.gz"
   },
   {
    "city": "holon",
@@ -8736,7 +8753,7 @@
    "lines": 617,
    "buildings": 6688,
    "source": "region-2.osm.pbf",
-   "bytes": 299328,
+   "bytes": 299345,
    "rawBytes": 1077248,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/hue.sqlite.gz"
   },
@@ -12459,7 +12476,7 @@
    "lines": 665,
    "buildings": 5859,
    "source": "region-2.osm.pbf",
-   "bytes": 278727,
+   "bytes": 278733,
    "rawBytes": 1249280,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/longxuyen.sqlite.gz"
   },
@@ -14334,6 +14351,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/mtskheta.sqlite.gz"
   },
   {
+   "city": "muine",
+   "name": "Mui Ne",
+   "country": "Vietnam",
+   "s": 10.8425,
+   "w": 108.1496,
+   "n": 11.0139,
+   "e": 108.3692,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 812,
+   "lines": 36,
+   "buildings": 1991,
+   "source": "region-2.osm.pbf",
+   "bytes": 103077,
+   "rawBytes": 393216,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/muine.sqlite.gz"
+  },
+  {
    "city": "mulheim",
    "name": "Mülheim an der Ruhr",
    "country": "Germany",
@@ -14788,7 +14822,7 @@
    "lines": 382,
    "buildings": 567,
    "source": "region-2.osm.pbf",
-   "bytes": 105159,
+   "bytes": 105164,
    "rawBytes": 462848,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/namdinh.sqlite.gz"
   },
@@ -15349,7 +15383,7 @@
    "lines": 539,
    "buildings": 4158,
    "source": "region-2.osm.pbf",
-   "bytes": 333573,
+   "bytes": 333594,
    "rawBytes": 1167360,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nhatrang.sqlite.gz"
   },
@@ -17071,6 +17105,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/phuket.sqlite.gz"
   },
   {
+   "city": "phuquoc",
+   "name": "Phu Quoc",
+   "country": "Vietnam",
+   "s": 10.1002,
+   "w": 103.8741,
+   "n": 10.3334,
+   "e": 104.0783,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1115,
+   "lines": 499,
+   "buildings": 49723,
+   "source": "region-2.osm.pbf",
+   "bytes": 240107,
+   "rawBytes": 925696,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/phuquoc.sqlite.gz"
+  },
+  {
    "city": "piacenza",
    "name": "Piacenza",
    "country": "Italy",
@@ -17168,7 +17219,7 @@
    "lines": 166,
    "buildings": 259,
    "source": "region-2.osm.pbf",
-   "bytes": 86233,
+   "bytes": 86251,
    "rawBytes": 376832,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/pleiku.sqlite.gz"
   },
@@ -17933,7 +17984,7 @@
    "lines": 486,
    "buildings": 928,
    "source": "region-2.osm.pbf",
-   "bytes": 176512,
+   "bytes": 176516,
    "rawBytes": 720896,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/quinhon.sqlite.gz"
   },
@@ -18001,7 +18052,7 @@
    "lines": 332,
    "buildings": 655,
    "source": "region-2.osm.pbf",
-   "bytes": 102107,
+   "bytes": 102112,
    "rawBytes": 421888,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/rachgia.sqlite.gz"
   },
@@ -19570,6 +19621,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/saotome.sqlite.gz"
   },
   {
+   "city": "sapa",
+   "name": "Sapa",
+   "country": "Vietnam",
+   "s": 22.2353,
+   "w": 103.7297,
+   "n": 22.4647,
+   "e": 103.9629,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 891,
+   "lines": 103,
+   "buildings": 3433,
+   "source": "region-2.osm.pbf",
+   "bytes": 138777,
+   "rawBytes": 524288,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/sapa.sqlite.gz"
+  },
+  {
    "city": "sapporo",
    "name": "Sapporo",
    "country": "Japan",
@@ -20466,7 +20534,7 @@
    "lines": 212,
    "buildings": 517,
    "source": "region-2.osm.pbf",
-   "bytes": 66462,
+   "bytes": 66467,
    "rawBytes": 307200,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/soctrang.sqlite.gz"
   },
@@ -21877,7 +21945,7 @@
    "lines": 414,
    "buildings": 727,
    "source": "region-2.osm.pbf",
-   "bytes": 133618,
+   "bytes": 133619,
    "rawBytes": 569344,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/thainguyen.sqlite.gz"
   },
@@ -22659,7 +22727,7 @@
    "lines": 281,
    "buildings": 324,
    "source": "region-2.osm.pbf",
-   "bytes": 81859,
+   "bytes": 81843,
    "rawBytes": 360448,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/tuyhoa.sqlite.gz"
   },
@@ -23441,7 +23509,7 @@
    "lines": 1899,
    "buildings": 1163,
    "source": "region-2.osm.pbf",
-   "bytes": 263846,
+   "bytes": 263865,
    "rawBytes": 1130496,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/viettri.sqlite.gz"
   },
@@ -23577,7 +23645,7 @@
    "lines": 1085,
    "buildings": 19417,
    "source": "region-2.osm.pbf",
-   "bytes": 235895,
+   "bytes": 235913,
    "rawBytes": 954368,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/vinh.sqlite.gz"
   },
@@ -23713,7 +23781,7 @@
    "lines": 802,
    "buildings": 2483,
    "source": "region-2.osm.pbf",
-   "bytes": 347805,
+   "bytes": 347820,
    "rawBytes": 1396736,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/vungtau.sqlite.gz"
   },
