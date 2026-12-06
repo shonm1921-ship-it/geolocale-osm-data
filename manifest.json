@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:37:19.514Z",
+ "generated": "2026-12-06T19:37:50.301Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1459,8 +1459,8 @@
    "places": 634,
    "lines": 386,
    "buildings": 9710,
-   "source": "region-3.osm.pbf",
-   "bytes": 159290,
+   "source": "region-7.osm.pbf",
+   "bytes": 159282,
    "rawBytes": 626688,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/avellino.sqlite.gz"
   },
@@ -1952,8 +1952,8 @@
    "places": 6481,
    "lines": 1676,
    "buildings": 72955,
-   "source": "region-3.osm.pbf",
-   "bytes": 917514,
+   "source": "region-7.osm.pbf",
+   "bytes": 917524,
    "rawBytes": 3092480,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/bari.sqlite.gz"
   },
@@ -2428,8 +2428,8 @@
    "places": 777,
    "lines": 516,
    "buildings": 8412,
-   "source": "region-3.osm.pbf",
-   "bytes": 201712,
+   "source": "region-7.osm.pbf",
+   "bytes": 201703,
    "rawBytes": 786432,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/benevento.sqlite.gz"
   },
@@ -4117,6 +4117,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/capetown.sqlite.gz"
   },
   {
+   "city": "capri",
+   "name": "Capri",
+   "country": "Italy",
+   "s": 40.4735,
+   "w": 14.1109,
+   "n": 40.625,
+   "e": 14.3492,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 749,
+   "lines": 6,
+   "buildings": 9857,
+   "source": "region-7.osm.pbf",
+   "bytes": 87486,
+   "rawBytes": 319488,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/capri.sqlite.gz"
+  },
+  {
    "city": "caracas",
    "name": "Caracas",
    "country": "Venezuela",
@@ -4672,8 +4689,8 @@
    "places": 2567,
    "lines": 1566,
    "buildings": 20145,
-   "source": "region-3.osm.pbf",
-   "bytes": 500072,
+   "source": "region-7.osm.pbf",
+   "bytes": 500074,
    "rawBytes": 1789952,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/chieti.sqlite.gz"
   },
@@ -5199,8 +5216,8 @@
    "places": 1269,
    "lines": 606,
    "buildings": 12411,
-   "source": "region-3.osm.pbf",
-   "bytes": 230512,
+   "source": "region-7.osm.pbf",
+   "bytes": 230511,
    "rawBytes": 847872,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/cosenza.sqlite.gz"
   },
@@ -5284,8 +5301,8 @@
    "places": 1320,
    "lines": 256,
    "buildings": 8513,
-   "source": "region-3.osm.pbf",
-   "bytes": 175166,
+   "source": "region-7.osm.pbf",
+   "bytes": 175159,
    "rawBytes": 618496,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/crotone.sqlite.gz"
   },
@@ -12033,8 +12050,8 @@
    "places": 2411,
    "lines": 666,
    "buildings": 58821,
-   "source": "region-3.osm.pbf",
-   "bytes": 469718,
+   "source": "region-7.osm.pbf",
+   "bytes": 469712,
    "rawBytes": 1626112,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/lecce.sqlite.gz"
   },
@@ -13699,8 +13716,8 @@
    "places": 1834,
    "lines": 211,
    "buildings": 11269,
-   "source": "region-3.osm.pbf",
-   "bytes": 233632,
+   "source": "region-7.osm.pbf",
+   "bytes": 233628,
    "rawBytes": 815104,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/matera.sqlite.gz"
   },
@@ -13971,8 +13988,8 @@
    "places": 2593,
    "lines": 1919,
    "buildings": 60935,
-   "source": "region-3.osm.pbf+region-3.osm.pbf",
-   "bytes": 521072,
+   "source": "region-7.osm.pbf+region-7.osm.pbf",
+   "bytes": 521066,
    "rawBytes": 1908736,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/messina.sqlite.gz"
   },
@@ -15195,8 +15212,8 @@
    "places": 10346,
    "lines": 2353,
    "buildings": 110684,
-   "source": "region-3.osm.pbf",
-   "bytes": 1395082,
+   "source": "region-7.osm.pbf",
+   "bytes": 1394675,
    "rawBytes": 4640768,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/naples.sqlite.gz"
   },
@@ -17201,8 +17218,8 @@
    "places": 6184,
    "lines": 1889,
    "buildings": 43205,
-   "source": "region-3.osm.pbf",
-   "bytes": 956670,
+   "source": "region-7.osm.pbf",
+   "bytes": 956681,
    "rawBytes": 3383296,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/pescara.sqlite.gz"
   },
@@ -17817,6 +17834,23 @@
    "bytes": 130508,
    "rawBytes": 495616,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/portvila.sqlite.gz"
+  },
+  {
+   "city": "positano",
+   "name": "Positano",
+   "country": "Italy",
+   "s": 40.5592,
+   "w": 14.3083,
+   "n": 40.7617,
+   "e": 14.6099,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 5183,
+   "lines": 835,
+   "buildings": 72762,
+   "source": "region-7.osm.pbf",
+   "bytes": 722644,
+   "rawBytes": 2580480,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/positano.sqlite.gz"
   },
   {
    "city": "poti",
@@ -19326,8 +19360,8 @@
    "places": 2449,
    "lines": 1239,
    "buildings": 22054,
-   "source": "region-3.osm.pbf",
-   "bytes": 434088,
+   "source": "region-7.osm.pbf",
+   "bytes": 434091,
    "rawBytes": 1511424,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/salerno.sqlite.gz"
   },
@@ -20879,6 +20913,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/songkhla.sqlite.gz"
   },
   {
+   "city": "sorrento",
+   "name": "Sorrento",
+   "country": "Italy",
+   "s": 40.5443,
+   "w": 14.2546,
+   "n": 40.7297,
+   "e": 14.5153,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 3126,
+   "lines": 275,
+   "buildings": 42116,
+   "source": "region-7.osm.pbf",
+   "bytes": 388072,
+   "rawBytes": 1396736,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/sorrento.sqlite.gz"
+  },
+  {
    "city": "sosnowiec",
    "name": "Sosnowiec",
    "country": "Poland",
@@ -21842,8 +21893,8 @@
    "places": 1668,
    "lines": 1098,
    "buildings": 58328,
-   "source": "region-3.osm.pbf",
-   "bytes": 416250,
+   "source": "region-7.osm.pbf",
+   "bytes": 416248,
    "rawBytes": 1540096,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/taranto.sqlite.gz"
   },
