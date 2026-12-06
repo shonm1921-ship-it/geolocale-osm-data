@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T08:44:48.425Z",
+ "generated": "2026-12-06T08:46:28.252Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11468,12 +11468,12 @@
    "w": 33.5307,
    "n": 34.9826,
    "e": 33.7192,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 1714,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1713,
    "lines": 791,
    "buildings": 15352,
    "source": "region-1.osm.pbf",
-   "bytes": 278357,
+   "bytes": 278311,
    "rawBytes": 987136,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/larnaca.sqlite.gz"
   },
@@ -11927,13 +11927,13 @@
    "w": 32.8813,
    "n": 34.7939,
    "e": 33.2228,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 3902,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 3927,
    "lines": 1210,
-   "buildings": 39779,
+   "buildings": 39780,
    "source": "region-1.osm.pbf",
-   "bytes": 582212,
-   "rawBytes": 2048000,
+   "bytes": 583956,
+   "rawBytes": 2052096,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/limassol.sqlite.gz"
   },
   {
@@ -15055,12 +15055,12 @@
    "w": 33.2339,
    "n": 35.253,
    "e": 33.4891,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 5528,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 5511,
    "lines": 2157,
    "buildings": 76178,
    "source": "region-1.osm.pbf",
-   "bytes": 869095,
+   "bytes": 869007,
    "rawBytes": 2981888,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/nicosia.sqlite.gz"
   },
