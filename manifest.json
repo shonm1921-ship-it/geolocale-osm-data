@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:18:13.048Z",
+ "generated": "2026-12-06T09:18:15.336Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1829,12 +1829,12 @@
    "w": -16.7843,
    "n": 13.5524,
    "e": -16.5027,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 989,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 990,
    "lines": 227,
    "buildings": 97434,
    "source": "region-2.osm.pbf",
-   "bytes": 265575,
+   "bytes": 265662,
    "rawBytes": 978944,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/banjul.sqlite.gz"
   },
@@ -5331,12 +5331,12 @@
    "w": -17.5872,
    "n": 14.8254,
    "e": -17.3683,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 6877,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 6878,
    "lines": 706,
-   "buildings": 77434,
+   "buildings": 77441,
    "source": "region-2.osm.pbf",
-   "bytes": 741600,
+   "bytes": 741653,
    "rawBytes": 2318336,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/dakar.sqlite.gz"
   },
@@ -21464,13 +21464,13 @@
    "w": -17.0047,
    "n": 14.8724,
    "e": -16.8403,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 464,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 466,
    "lines": 194,
-   "buildings": 8972,
+   "buildings": 8973,
    "source": "region-2.osm.pbf",
-   "bytes": 93820,
-   "rawBytes": 364544,
+   "bytes": 94097,
+   "rawBytes": 368640,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/thies.sqlite.gz"
   },
   {
