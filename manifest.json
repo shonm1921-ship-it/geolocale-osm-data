@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:42:37.062Z",
+ "generated": "2026-12-06T17:42:59.143Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -14247,6 +14247,23 @@
    "bytes": 356887,
    "rawBytes": 1302528,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/mysore.sqlite.gz"
+  },
+  {
+   "city": "nadi",
+   "name": "Nadi",
+   "country": "Fiji",
+   "s": -17.8667,
+   "w": 177.2918,
+   "n": -17.6742,
+   "e": 177.5012,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 503,
+   "lines": 158,
+   "buildings": 16611,
+   "source": "region-0.osm.pbf",
+   "bytes": 150760,
+   "rawBytes": 585728,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/nadi.sqlite.gz"
   },
   {
    "city": "nagasaki",
