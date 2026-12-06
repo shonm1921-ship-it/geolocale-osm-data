@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:49:46.458Z",
+ "generated": "2026-12-06T17:52:02.137Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -24209,6 +24209,23 @@
    "bytes": 1136502,
    "rawBytes": 3858432,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/zaragoza.sqlite.gz"
+  },
+  {
+   "city": "zhangjiajie",
+   "name": "Zhangjiajie",
+   "country": "China",
+   "s": 28.9467,
+   "w": 110.3819,
+   "n": 29.2594,
+   "e": 110.6096,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 176,
+   "lines": 751,
+   "buildings": 1207,
+   "source": "region-0.osm.pbf",
+   "bytes": 134372,
+   "rawBytes": 577536,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/zhangjiajie.sqlite.gz"
   },
   {
    "city": "zhengzhou",
