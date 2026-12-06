@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:00:06.414Z",
+ "generated": "2026-12-06T10:00:10.792Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2628,13 +2628,13 @@
    "w": 23.0259,
    "n": 53.208,
    "e": 23.2864,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 4945,
-   "lines": 2011,
-   "buildings": 70507,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 4980,
+   "lines": 2048,
+   "buildings": 70523,
    "source": "region-3.osm.pbf",
-   "bytes": 943275,
-   "rawBytes": 3735552,
+   "bytes": 949129,
+   "rawBytes": 3747840,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/bialystok.sqlite.gz"
   },
   {
