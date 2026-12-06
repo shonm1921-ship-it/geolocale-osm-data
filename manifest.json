@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:41:55.866Z",
+ "generated": "2026-12-06T19:43:14.604Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -9385,6 +9385,23 @@
    "bytes": 149403,
    "rawBytes": 610304,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/jabalpur.sqlite.gz"
+  },
+  {
+   "city": "jackson",
+   "name": "Jackson",
+   "country": "USA",
+   "s": 43.3586,
+   "w": -110.9676,
+   "n": 43.6554,
+   "e": -110.6689,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 491,
+   "lines": 791,
+   "buildings": 11727,
+   "source": "region-5.osm.pbf",
+   "bytes": 340139,
+   "rawBytes": 1740800,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/jackson.sqlite.gz"
   },
   {
    "city": "jaen",
