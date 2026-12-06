@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:32:56.571Z",
+ "generated": "2026-12-06T09:32:58.350Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -18914,13 +18914,13 @@
    "w": -89.3583,
    "n": 13.7824,
    "e": -89.1217,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 5524,
-   "lines": 1241,
-   "buildings": 33348,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 5528,
+   "lines": 1251,
+   "buildings": 33472,
    "source": "region-4.osm.pbf",
-   "bytes": 787808,
-   "rawBytes": 2854912,
+   "bytes": 790003,
+   "rawBytes": 2863104,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/sansalvador.sqlite.gz"
   },
   {
