@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:36:13.666Z",
+ "generated": "2026-12-06T19:36:37.209Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -966,7 +966,7 @@
    "places": 1357,
    "lines": 1049,
    "buildings": 8560,
-   "source": "region-6.osm.pbf",
+   "source": "region-8.osm.pbf",
    "bytes": 264138,
    "rawBytes": 1036288,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/antofagasta.sqlite.gz"
@@ -5046,8 +5046,8 @@
    "places": 4814,
    "lines": 3062,
    "buildings": 32255,
-   "source": "region-6.osm.pbf",
-   "bytes": 823657,
+   "source": "region-8.osm.pbf",
+   "bytes": 823644,
    "rawBytes": 3104768,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/concepcion.sqlite.gz"
   },
@@ -19672,6 +19672,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/sanmarino.sqlite.gz"
   },
   {
+   "city": "sanpedrodeatacama",
+   "name": "San Pedro de Atacama",
+   "country": "Chile",
+   "s": -23.0136,
+   "w": -68.2871,
+   "n": -22.8291,
+   "e": -68.112,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 362,
+   "lines": 121,
+   "buildings": 1734,
+   "source": "region-8.osm.pbf",
+   "bytes": 68338,
+   "rawBytes": 315392,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/sanpedrodeatacama.sqlite.gz"
+  },
+  {
    "city": "sansalvador",
    "name": "San Salvador",
    "country": "El Salvador",
@@ -19785,8 +19802,8 @@
    "places": 22228,
    "lines": 6477,
    "buildings": 132717,
-   "source": "region-6.osm.pbf",
-   "bytes": 2961406,
+   "source": "region-8.osm.pbf",
+   "bytes": 2961419,
    "rawBytes": 10457088,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/santiago.sqlite.gz"
   },
@@ -23293,6 +23310,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/urumqi.sqlite.gz"
   },
   {
+   "city": "ushuaia",
+   "name": "Ushuaia",
+   "country": "Argentina",
+   "s": -54.8946,
+   "w": -68.461,
+   "n": -54.7309,
+   "e": -68.1619,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 684,
+   "lines": 300,
+   "buildings": 8545,
+   "source": "region-8.osm.pbf+region-8.osm.pbf",
+   "bytes": 141682,
+   "rawBytes": 598016,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/ushuaia.sqlite.gz"
+  },
+  {
    "city": "utrecht",
    "name": "Utrecht",
    "country": "Netherlands",
@@ -23474,8 +23508,8 @@
    "places": 3884,
    "lines": 1145,
    "buildings": 34747,
-   "source": "region-6.osm.pbf",
-   "bytes": 543195,
+   "source": "region-8.osm.pbf",
+   "bytes": 543202,
    "rawBytes": 1970176,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/valparaiso.sqlite.gz"
   },
@@ -23916,8 +23950,8 @@
    "places": 5423,
    "lines": 1705,
    "buildings": 43538,
-   "source": "region-6.osm.pbf",
-   "bytes": 767742,
+   "source": "region-8.osm.pbf",
+   "bytes": 767737,
    "rawBytes": 2768896,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/vinadelmar.sqlite.gz"
   },
