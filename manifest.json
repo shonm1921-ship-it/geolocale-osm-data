@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T14:00:19.080Z",
+ "generated": "2026-12-06T14:00:27.452Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -16109,12 +16109,12 @@
    "w": 2.5021,
    "n": 39.6577,
    "e": 2.8354,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 7057,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 7056,
    "lines": 2365,
-   "buildings": 48330,
+   "buildings": 48920,
    "source": "region-9.osm.pbf",
-   "bytes": 1006794,
+   "bytes": 1007294,
    "rawBytes": 3289088,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/palma.sqlite.gz"
   },
