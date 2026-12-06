@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:22:34.824Z",
+ "generated": "2026-12-06T20:28:09.753Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -4098,6 +4098,23 @@
    "bytes": 1266392,
    "rawBytes": 4317184,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/canggu.sqlite.gz"
+  },
+  {
+   "city": "cannes",
+   "name": "Cannes",
+   "country": "France",
+   "s": 43.4765,
+   "w": 6.8429,
+   "n": 43.6878,
+   "e": 7.1516,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 14889,
+   "lines": 2863,
+   "buildings": 250064,
+   "source": "region-0.osm.pbf",
+   "bytes": 1844614,
+   "rawBytes": 6467584,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/cannes.sqlite.gz"
   },
   {
    "city": "cantho",
@@ -13768,7 +13785,7 @@
    "lines": 2757,
    "buildings": 276021,
    "source": "region-0.osm.pbf",
-   "bytes": 2795957,
+   "bytes": 2795969,
    "rawBytes": 10096640,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/marseille.sqlite.gz"
   },
@@ -15842,7 +15859,7 @@
    "lines": 2250,
    "buildings": 140445,
    "source": "region-0.osm.pbf",
-   "bytes": 1203447,
+   "bytes": 1203470,
    "rawBytes": 4026368,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/nice.sqlite.gz"
   },
@@ -19587,6 +19604,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/saintetienne.sqlite.gz"
   },
   {
+   "city": "sainttropez",
+   "name": "Saint-Tropez",
+   "country": "France",
+   "s": 43.1402,
+   "w": 6.4298,
+   "n": 43.3761,
+   "e": 6.7568,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1643,
+   "lines": 610,
+   "buildings": 107022,
+   "source": "region-0.osm.pbf",
+   "bytes": 411530,
+   "rawBytes": 1626112,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/sainttropez.sqlite.gz"
+  },
+  {
    "city": "sakai",
    "name": "Sakai",
    "country": "Japan",
@@ -23016,7 +23050,7 @@
    "lines": 1798,
    "buildings": 185157,
    "source": "region-0.osm.pbf",
-   "bytes": 814827,
+   "bytes": 814831,
    "rawBytes": 2850816,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/toulon.sqlite.gz"
   },
