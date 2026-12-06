@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T11:19:35.802Z",
+ "generated": "2026-12-06T11:19:44.816Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -18370,13 +18370,13 @@
    "w": 21.876,
    "n": 50.1262,
    "e": 22.1176,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 15551,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 16137,
    "lines": 1695,
-   "buildings": 93807,
+   "buildings": 93814,
    "source": "region-3.osm.pbf",
-   "bytes": 1513915,
-   "rawBytes": 5566464,
+   "bytes": 1547989,
+   "rawBytes": 5685248,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/rzeszow.sqlite.gz"
   },
   {
