@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T08:52:22.292Z",
+ "generated": "2026-12-06T08:52:39.650Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -17146,12 +17146,12 @@
    "w": -23.5964,
    "n": 15.0004,
    "e": -23.4253,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 470,
    "lines": 392,
    "buildings": 20446,
    "source": "region-2.osm.pbf",
-   "bytes": 118322,
+   "bytes": 118313,
    "rawBytes": 442368,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/praia.sqlite.gz"
   },
