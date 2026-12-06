@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:10:46.320Z",
+ "generated": "2026-12-06T12:10:50.317Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -17996,13 +17996,13 @@
    "w": -77.567,
    "n": 37.6355,
    "e": -77.333,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 4565,
-   "lines": 4365,
-   "buildings": 221907,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 4566,
+   "lines": 4367,
+   "buildings": 221909,
    "source": "region-5.osm.pbf",
-   "bytes": 1239634,
-   "rawBytes": 4898816,
+   "bytes": 1239729,
+   "rawBytes": 4902912,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/richmond.sqlite.gz"
   },
   {
@@ -23249,13 +23249,13 @@
    "w": -77.1496,
    "n": 38.9954,
    "e": -76.9096,
-   "osm_date": "2026-11-27T21:21:21Z",
-   "places": 18565,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 18548,
    "lines": 8901,
-   "buildings": 340465,
+   "buildings": 340446,
    "source": "region-5.osm.pbf+region-5.osm.pbf+region-5.osm.pbf",
-   "bytes": 3110592,
-   "rawBytes": 12619776,
+   "bytes": 3104092,
+   "rawBytes": 12615680,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/washingtondc.sqlite.gz"
   },
   {
