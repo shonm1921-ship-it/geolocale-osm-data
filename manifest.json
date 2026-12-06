@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:01:52.400Z",
+ "generated": "2026-12-06T13:01:54.489Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -12760,12 +12760,12 @@
    "w": 73.4104,
    "n": 4.2784,
    "e": 73.6086,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 1392,
    "lines": 41,
-   "buildings": 5361,
+   "buildings": 5363,
    "source": "region-9.osm.pbf",
-   "bytes": 146131,
+   "bytes": 146123,
    "rawBytes": 483328,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/male.sqlite.gz"
   },
