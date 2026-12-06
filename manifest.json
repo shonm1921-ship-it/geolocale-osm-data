@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:10:04.756Z",
+ "generated": "2026-12-06T20:17:29.543Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2582,7 +2582,7 @@
    "lines": 3516,
    "buildings": 76995,
    "source": "region-0.osm.pbf",
-   "bytes": 1423227,
+   "bytes": 1423225,
    "rawBytes": 4923392,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/bern.sqlite.gz"
   },
@@ -5067,6 +5067,23 @@
    "bytes": 980232,
    "rawBytes": 4038656,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/comilla.sqlite.gz"
+  },
+  {
+   "city": "como",
+   "name": "Como",
+   "country": "Italy",
+   "s": 45.6721,
+   "w": 8.9047,
+   "n": 45.9088,
+   "e": 9.2257,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 5997,
+   "lines": 3605,
+   "buildings": 123173,
+   "source": "region-0.osm.pbf+region-0.osm.pbf",
+   "bytes": 1291708,
+   "rawBytes": 4325376,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/como.sqlite.gz"
   },
   {
    "city": "compiegne",
@@ -9285,6 +9302,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/innsbruck.sqlite.gz"
   },
   {
+   "city": "interlaken",
+   "name": "Interlaken",
+   "country": "Switzerland",
+   "s": 46.596,
+   "w": 7.7267,
+   "n": 46.7636,
+   "e": 7.9749,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2092,
+   "lines": 677,
+   "buildings": 21019,
+   "source": "region-0.osm.pbf",
+   "bytes": 337225,
+   "rawBytes": 1298432,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/interlaken.sqlite.gz"
+  },
+  {
    "city": "ioannina",
    "name": "Ioannina",
    "country": "Greece",
@@ -12153,7 +12187,7 @@
    "lines": 2824,
    "buildings": 47314,
    "source": "region-0.osm.pbf",
-   "bytes": 1013832,
+   "bytes": 1013851,
    "rawBytes": 3551232,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/lausanne.sqlite.gz"
   },
@@ -13020,7 +13054,7 @@
    "lines": 878,
    "buildings": 56195,
    "source": "region-0.osm.pbf+region-0.osm.pbf",
-   "bytes": 468907,
+   "bytes": 468919,
    "rawBytes": 1679360,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/lugano.sqlite.gz"
   },
@@ -21333,7 +21367,7 @@
    "lines": 1914,
    "buildings": 49053,
    "source": "region-0.osm.pbf",
-   "bytes": 735648,
+   "bytes": 735641,
    "rawBytes": 2686976,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/stgallen.sqlite.gz"
   },
@@ -24665,7 +24699,7 @@
    "lines": 3906,
    "buildings": 76105,
    "source": "region-0.osm.pbf",
-   "bytes": 1247772,
+   "bytes": 1247773,
    "rawBytes": 4653056,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/winterthur.sqlite.gz"
   },
@@ -25401,6 +25435,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/zaragoza.sqlite.gz"
   },
   {
+   "city": "zermatt",
+   "name": "Zermatt",
+   "country": "Switzerland",
+   "s": 45.9238,
+   "w": 7.5976,
+   "n": 46.1351,
+   "e": 7.874,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 733,
+   "lines": 200,
+   "buildings": 4357,
+   "source": "region-0.osm.pbf+region-0.osm.pbf",
+   "bytes": 122492,
+   "rawBytes": 495616,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/zermatt.sqlite.gz"
+  },
+  {
    "city": "zhangjiajie",
    "name": "Zhangjiajie",
    "country": "China",
@@ -25549,7 +25600,7 @@
    "lines": 6933,
    "buildings": 127384,
    "source": "region-0.osm.pbf",
-   "bytes": 3213570,
+   "bytes": 3213561,
    "rawBytes": 11419648,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/zurich.sqlite.gz"
   },
