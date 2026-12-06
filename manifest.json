@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:47:39.927Z",
+ "generated": "2026-12-06T10:47:57.866Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -10975,13 +10975,13 @@
    "w": 38.8246,
    "n": 45.1474,
    "e": 39.1977,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 8097,
    "lines": 2856,
-   "buildings": 170851,
+   "buildings": 171044,
    "source": "region-3.osm.pbf",
-   "bytes": 1357991,
-   "rawBytes": 5357568,
+   "bytes": 1357914,
+   "rawBytes": 5353472,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-russia/krasnodar.sqlite.gz"
   },
   {
@@ -18234,13 +18234,13 @@
    "w": 39.5208,
    "n": 47.3574,
    "e": 39.9092,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 5766,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 5785,
    "lines": 3165,
-   "buildings": 167938,
+   "buildings": 168128,
    "source": "region-3.osm.pbf",
-   "bytes": 1273213,
-   "rawBytes": 4792320,
+   "bytes": 1275217,
+   "rawBytes": 4800512,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-russia/rostov.sqlite.gz"
   },
   {
@@ -23130,12 +23130,12 @@
    "w": 44.3179,
    "n": 48.8774,
    "e": 44.6921,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 5971,
-   "lines": 2993,
-   "buildings": 116976,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 5973,
+   "lines": 2992,
+   "buildings": 117037,
    "source": "region-3.osm.pbf",
-   "bytes": 1332806,
+   "bytes": 1333182,
    "rawBytes": 5226496,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-russia/volgograd.sqlite.gz"
   },
