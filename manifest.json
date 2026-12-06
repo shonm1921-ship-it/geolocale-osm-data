@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:03:07.898Z",
+ "generated": "2026-12-06T09:03:48.708Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1166,13 +1166,13 @@
    "w": 58.1346,
    "n": 38.0716,
    "e": 58.5154,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 53521,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 53540,
    "lines": 2010,
-   "buildings": 65515,
+   "buildings": 65519,
    "source": "region-4.osm.pbf",
-   "bytes": 3350513,
-   "rawBytes": 13553664,
+   "bytes": 3350498,
+   "rawBytes": 13565952,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/ashgabat.sqlite.gz"
   },
   {
@@ -13117,12 +13117,12 @@
    "w": 61.74,
    "n": 37.7297,
    "e": 62.2773,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 349,
    "lines": 560,
    "buildings": 2600,
    "source": "region-4.osm.pbf",
-   "bytes": 180747,
+   "bytes": 180746,
    "rawBytes": 708608,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/mary.sqlite.gz"
   },
