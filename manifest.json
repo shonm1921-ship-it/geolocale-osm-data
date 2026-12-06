@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:59:00.028Z",
+ "generated": "2026-12-06T10:00:06.414Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -6827,12 +6827,12 @@
    "w": -13.3548,
    "n": 8.5629,
    "e": -13.1212,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 1273,
    "lines": 169,
    "buildings": 265625,
    "source": "region-5.osm.pbf",
-   "bytes": 263307,
+   "bytes": 263308,
    "rawBytes": 978944,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/freetown.sqlite.gz"
   },
