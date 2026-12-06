@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:00:14.771Z",
+ "generated": "2026-12-06T10:00:27.462Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -21991,12 +21991,12 @@
    "w": 12.9428,
    "n": 32.9674,
    "e": 13.4312,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 6901,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 6915,
    "lines": 935,
-   "buildings": 228513,
+   "buildings": 228506,
    "source": "region-4.osm.pbf",
-   "bytes": 1226001,
+   "bytes": 1227680,
    "rawBytes": 4243456,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/tripoli.sqlite.gz"
   },
