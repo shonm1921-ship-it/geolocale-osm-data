@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:29:50.302Z",
+ "generated": "2026-12-06T10:30:22.121Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -10856,13 +10856,13 @@
    "w": 16.0619,
    "n": 54.2732,
    "e": 16.348,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 3061,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 3062,
    "lines": 613,
    "buildings": 29086,
    "source": "region-1.osm.pbf",
-   "bytes": 421088,
-   "rawBytes": 1601536,
+   "bytes": 421107,
+   "rawBytes": 1605632,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/koszalin.sqlite.gz"
   },
   {
@@ -20614,13 +20614,13 @@
    "w": 14.3716,
    "n": 53.5434,
    "e": 14.7731,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 12345,
-   "lines": 3416,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 12373,
+   "lines": 3418,
    "buildings": 92256,
    "source": "region-1.osm.pbf+region-1.osm.pbf",
-   "bytes": 1681499,
-   "rawBytes": 6090752,
+   "bytes": 1684564,
+   "rawBytes": 6098944,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/szczecin.sqlite.gz"
   },
   {
