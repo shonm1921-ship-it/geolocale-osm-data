@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:49:27.606Z",
+ "generated": "2026-12-06T19:52:35.473Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -7137,8 +7137,8 @@
    "places": 3961,
    "lines": 3368,
    "buildings": 82017,
-   "source": "region-8.osm.pbf",
-   "bytes": 955744,
+   "source": "region-5.osm.pbf",
+   "bytes": 955737,
    "rawBytes": 3878912,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/fresno.sqlite.gz"
   },
@@ -15286,6 +15286,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/naogaon.sqlite.gz"
   },
   {
+   "city": "napa",
+   "name": "Napa",
+   "country": "USA",
+   "s": 38.1111,
+   "w": -122.5437,
+   "n": 38.4696,
+   "e": -122.1694,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1991,
+   "lines": 2110,
+   "buildings": 73274,
+   "source": "region-5.osm.pbf",
+   "bytes": 716524,
+   "rawBytes": 2818048,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/napa.sqlite.gz"
+  },
+  {
    "city": "naples",
    "name": "Naples",
    "country": "Italy",
@@ -19377,8 +19394,8 @@
    "places": 7572,
    "lines": 4117,
    "buildings": 214970,
-   "source": "region-8.osm.pbf",
-   "bytes": 1471884,
+   "source": "region-5.osm.pbf",
+   "bytes": 1471907,
    "rawBytes": 5947392,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/sacramento.sqlite.gz"
   },
@@ -19819,8 +19836,8 @@
    "places": 13565,
    "lines": 3118,
    "buildings": 183870,
-   "source": "region-8.osm.pbf",
-   "bytes": 1833647,
+   "source": "region-5.osm.pbf",
+   "bytes": 1833645,
    "rawBytes": 6979584,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/sanfrancisco.sqlite.gz"
   },
