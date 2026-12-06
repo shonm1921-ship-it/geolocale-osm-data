@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:53:20.667Z",
+ "generated": "2026-12-06T17:55:25.891Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -23818,6 +23818,23 @@
    "bytes": 1549164,
    "rawBytes": 5234688,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/yangon.sqlite.gz"
+  },
+  {
+   "city": "yangshuo",
+   "name": "Yangshuo",
+   "country": "China",
+   "s": 24.6454,
+   "w": 110.3831,
+   "n": 24.8875,
+   "e": 110.6281,
+   "osm_date": "2026-11-29T00:41:21Z",
+   "places": 442,
+   "lines": 609,
+   "buildings": 1054,
+   "source": "region-0.osm.pbf",
+   "bytes": 167827,
+   "rawBytes": 688128,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/yangshuo.sqlite.gz"
   },
   {
    "city": "yangzhou",
