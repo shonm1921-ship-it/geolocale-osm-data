@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:24:12.811Z",
+ "generated": "2026-12-06T19:24:23.098Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -524,8 +524,8 @@
    "places": 580,
    "lines": 351,
    "buildings": 575,
-   "source": "region-6.osm.pbf",
-   "bytes": 117756,
+   "source": "region-7.osm.pbf",
+   "bytes": 117753,
    "rawBytes": 536576,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/alexandroupoli.sqlite.gz"
   },
@@ -1323,8 +1323,8 @@
    "places": 36815,
    "lines": 5833,
    "buildings": 396126,
-   "source": "region-6.osm.pbf",
-   "bytes": 4569052,
+   "source": "region-7.osm.pbf",
+   "bytes": 4569196,
    "rawBytes": 15568896,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/athens.sqlite.gz"
   },
@@ -4417,8 +4417,8 @@
    "places": 1789,
    "lines": 340,
    "buildings": 8909,
-   "source": "region-6.osm.pbf",
-   "bytes": 242586,
+   "source": "region-7.osm.pbf",
+   "bytes": 242585,
    "rawBytes": 851968,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/chania.sqlite.gz"
   },
@@ -5148,9 +5148,9 @@
    "places": 2327,
    "lines": 659,
    "buildings": 12173,
-   "source": "region-1.osm.pbf+region-1.osm.pbf",
-   "bytes": 385363,
-   "rawBytes": 1421312,
+   "source": "region-7.osm.pbf+region-7.osm.pbf",
+   "bytes": 385352,
+   "rawBytes": 1417216,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/corfu.sqlite.gz"
   },
   {
@@ -6083,8 +6083,8 @@
    "places": 461,
    "lines": 568,
    "buildings": 1990,
-   "source": "region-6.osm.pbf",
-   "bytes": 114131,
+   "source": "region-7.osm.pbf",
+   "bytes": 114133,
    "rawBytes": 471040,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/drama.sqlite.gz"
   },
@@ -8463,8 +8463,8 @@
    "places": 1564,
    "lines": 590,
    "buildings": 24792,
-   "source": "region-6.osm.pbf",
-   "bytes": 267488,
+   "source": "region-7.osm.pbf",
+   "bytes": 267497,
    "rawBytes": 1036288,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/heraklion.sqlite.gz"
   },
@@ -9126,8 +9126,8 @@
    "places": 928,
    "lines": 631,
    "buildings": 7929,
-   "source": "region-6.osm.pbf",
-   "bytes": 188879,
+   "source": "region-7.osm.pbf",
+   "bytes": 188885,
    "rawBytes": 757760,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/ioannina.sqlite.gz"
   },
@@ -9755,8 +9755,8 @@
    "places": 710,
    "lines": 290,
    "buildings": 891,
-   "source": "region-6.osm.pbf",
-   "bytes": 127274,
+   "source": "region-7.osm.pbf",
+   "bytes": 127281,
    "rawBytes": 548864,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/kalamata.sqlite.gz"
   },
@@ -10112,8 +10112,8 @@
    "places": 1241,
    "lines": 650,
    "buildings": 6702,
-   "source": "region-6.osm.pbf",
-   "bytes": 210218,
+   "source": "region-7.osm.pbf",
+   "bytes": 210212,
    "rawBytes": 876544,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/katerini.sqlite.gz"
   },
@@ -10197,8 +10197,8 @@
    "places": 927,
    "lines": 383,
    "buildings": 3152,
-   "source": "region-6.osm.pbf",
-   "bytes": 141715,
+   "source": "region-7.osm.pbf",
+   "bytes": 141714,
    "rawBytes": 569344,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/kavala.sqlite.gz"
   },
@@ -10316,9 +10316,9 @@
    "places": 1594,
    "lines": 218,
    "buildings": 8408,
-   "source": "region-6.osm.pbf+region-6.osm.pbf",
-   "bytes": 210282,
-   "rawBytes": 765952,
+   "source": "region-7.osm.pbf+region-7.osm.pbf",
+   "bytes": 210338,
+   "rawBytes": 761856,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/kerkyra.sqlite.gz"
   },
   {
@@ -11098,8 +11098,8 @@
    "places": 416,
    "lines": 336,
    "buildings": 559,
-   "source": "region-6.osm.pbf",
-   "bytes": 92767,
+   "source": "region-7.osm.pbf",
+   "bytes": 92773,
    "rawBytes": 389120,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/komotini.sqlite.gz"
   },
@@ -11710,8 +11710,8 @@
    "places": 639,
    "lines": 509,
    "buildings": 957,
-   "source": "region-6.osm.pbf",
-   "bytes": 129728,
+   "source": "region-7.osm.pbf",
+   "bytes": 129731,
    "rawBytes": 548864,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/lamia.sqlite.gz"
   },
@@ -11812,8 +11812,8 @@
    "places": 2127,
    "lines": 1098,
    "buildings": 8783,
-   "source": "region-6.osm.pbf",
-   "bytes": 339569,
+   "source": "region-7.osm.pbf",
+   "bytes": 339584,
    "rawBytes": 1273856,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/larissa.sqlite.gz"
   },
@@ -14685,9 +14685,9 @@
    "places": 1265,
    "lines": 23,
    "buildings": 2523,
-   "source": "region-1.osm.pbf",
-   "bytes": 129672,
-   "rawBytes": 479232,
+   "source": "region-7.osm.pbf",
+   "bytes": 129797,
+   "rawBytes": 483328,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/mykonos.sqlite.gz"
   },
   {
@@ -15297,9 +15297,9 @@
    "places": 2204,
    "lines": 109,
    "buildings": 10859,
-   "source": "region-1.osm.pbf",
-   "bytes": 254673,
-   "rawBytes": 888832,
+   "source": "region-7.osm.pbf",
+   "bytes": 254745,
+   "rawBytes": 892928,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/naxos.sqlite.gz"
   },
   {
@@ -16980,8 +16980,8 @@
    "places": 2136,
    "lines": 977,
    "buildings": 47772,
-   "source": "region-6.osm.pbf",
-   "bytes": 402794,
+   "source": "region-7.osm.pbf",
+   "bytes": 402791,
    "rawBytes": 1470464,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/patras.sqlite.gz"
   },
@@ -19751,8 +19751,8 @@
    "places": 1717,
    "lines": 11,
    "buildings": 4158,
-   "source": "region-1.osm.pbf",
-   "bytes": 190909,
+   "source": "region-7.osm.pbf",
+   "bytes": 190863,
    "rawBytes": 663552,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/santorini.sqlite.gz"
   },
@@ -20159,8 +20159,8 @@
    "places": 571,
    "lines": 309,
    "buildings": 13967,
-   "source": "region-6.osm.pbf",
-   "bytes": 137379,
+   "source": "region-7.osm.pbf",
+   "bytes": 137382,
    "rawBytes": 540672,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/serres.sqlite.gz"
   },
@@ -22199,8 +22199,8 @@
    "places": 9099,
    "lines": 1911,
    "buildings": 128160,
-   "source": "region-6.osm.pbf",
-   "bytes": 1315067,
+   "source": "region-7.osm.pbf",
+   "bytes": 1315052,
    "rawBytes": 4886528,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/thessaloniki.sqlite.gz"
   },
@@ -22709,7 +22709,7 @@
    "places": 396,
    "lines": 704,
    "buildings": 5180,
-   "source": "region-6.osm.pbf",
+   "source": "region-7.osm.pbf",
    "bytes": 162017,
    "rawBytes": 663552,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/trikala.sqlite.gz"
@@ -23950,8 +23950,8 @@
    "places": 1204,
    "lines": 283,
    "buildings": 1604,
-   "source": "region-6.osm.pbf",
-   "bytes": 170076,
+   "source": "region-7.osm.pbf",
+   "bytes": 170082,
    "rawBytes": 634880,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/volos.sqlite.gz"
   },
@@ -24392,7 +24392,7 @@
    "places": 261,
    "lines": 399,
    "buildings": 900,
-   "source": "region-6.osm.pbf",
+   "source": "region-7.osm.pbf",
    "bytes": 86199,
    "rawBytes": 393216,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/xanthi.sqlite.gz"
@@ -24851,9 +24851,9 @@
    "places": 1551,
    "lines": 60,
    "buildings": 8158,
-   "source": "region-1.osm.pbf",
-   "bytes": 189754,
-   "rawBytes": 675840,
+   "source": "region-7.osm.pbf",
+   "bytes": 189850,
+   "rawBytes": 679936,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/zakynthos.sqlite.gz"
   },
   {
