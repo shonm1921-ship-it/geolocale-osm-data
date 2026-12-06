@@ -20186,6 +20186,1222 @@
     "cyprus"
    ],
    "continent": "europe"
+  },
+  {
+   "city": "airliebeach",
+   "name": "Airlie Beach",
+   "country": "Australia",
+   "s": -20.3602,
+   "w": 148.5958,
+   "n": -20.1842,
+   "e": 148.8213,
+   "centres": 11,
+   "regions": [
+    "queensland"
+   ],
+   "continent": "australia-oceania"
+  },
+  {
+   "city": "antiguaguatemala",
+   "name": "Antigua Guatemala",
+   "country": "Guatemala",
+   "s": 14.4266,
+   "w": -90.8508,
+   "n": 14.6607,
+   "e": -90.6051,
+   "centres": 11,
+   "regions": [
+    "guatemala"
+   ],
+   "continent": "central-america"
+  },
+  {
+   "city": "banff",
+   "name": "Banff",
+   "country": "Canada",
+   "s": 51.0822,
+   "w": -115.8133,
+   "n": 51.3154,
+   "e": -115.3858,
+   "centres": 10,
+   "regions": [
+    "kootenay-admreg",
+    "alberta"
+   ],
+   "continent": "north-america"
+  },
+  {
+   "city": "bled",
+   "name": "Bled",
+   "country": "Slovenia",
+   "s": 46.2761,
+   "w": 13.9812,
+   "n": 46.4567,
+   "e": 14.2696,
+   "centres": 11,
+   "regions": [
+    "slovenia",
+    "austria"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "bocasdeltoro",
+   "name": "Bocas del Toro",
+   "country": "Panama",
+   "s": 9.2157,
+   "w": -82.3993,
+   "n": 9.4818,
+   "e": -82.1415,
+   "centres": 11,
+   "regions": [
+    "panama"
+   ],
+   "continent": "central-america"
+  },
+  {
+   "city": "byronbay",
+   "name": "Byron Bay",
+   "country": "Australia",
+   "s": -28.7707,
+   "w": 153.4769,
+   "n": -28.537,
+   "e": 153.7118,
+   "centres": 11,
+   "regions": [
+    "new-south-wales"
+   ],
+   "continent": "australia-oceania"
+  },
+  {
+   "city": "cabosanlucas",
+   "name": "Cabo San Lucas",
+   "country": "Mexico",
+   "s": 22.8148,
+   "w": -110.0389,
+   "n": 23.0101,
+   "e": -109.8135,
+   "centres": 11,
+   "regions": [
+    "mexico"
+   ],
+   "continent": "north-america"
+  },
+  {
+   "city": "canggu",
+   "name": "Canggu",
+   "country": "Indonesia",
+   "s": -8.7283,
+   "w": 115.0581,
+   "n": -8.5518,
+   "e": 115.2642,
+   "centres": 11,
+   "regions": [
+    "nusa-tenggara"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "cannes",
+   "name": "Cannes",
+   "country": "France",
+   "s": 43.4765,
+   "w": 6.8429,
+   "n": 43.6878,
+   "e": 7.1516,
+   "centres": 11,
+   "regions": [
+    "provence-alpes-cote-d-azur"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "capri",
+   "name": "Capri",
+   "country": "Italy",
+   "s": 40.4735,
+   "w": 14.1109,
+   "n": 40.625,
+   "e": 14.3492,
+   "centres": 11,
+   "regions": [
+    "sud"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "chamonix",
+   "name": "Chamonix",
+   "country": "France",
+   "s": 45.8241,
+   "w": 6.6599,
+   "n": 46.0498,
+   "e": 7.0266,
+   "centres": 11,
+   "regions": [
+    "rhone-alpes",
+    "nord-ovest",
+    "switzerland"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "chefchaouen",
+   "name": "Chefchaouen",
+   "country": "Morocco",
+   "s": 35.0575,
+   "w": -5.3609,
+   "n": 35.2789,
+   "e": -5.149,
+   "centres": 11,
+   "regions": [
+    "morocco"
+   ],
+   "continent": "africa"
+  },
+  {
+   "city": "como",
+   "name": "Como",
+   "country": "Italy",
+   "s": 45.6721,
+   "w": 8.9047,
+   "n": 45.9088,
+   "e": 9.2257,
+   "centres": 11,
+   "regions": [
+    "nord-ovest",
+    "switzerland"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "corfu",
+   "name": "Corfu",
+   "country": "Greece",
+   "s": 39.5032,
+   "w": 19.7656,
+   "n": 39.7269,
+   "e": 20.2705,
+   "centres": 11,
+   "regions": [
+    "greece",
+    "albania"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "coron",
+   "name": "Coron",
+   "country": "Philippines",
+   "s": 11.8922,
+   "w": 120.1097,
+   "n": 12.1176,
+   "e": 120.3382,
+   "centres": 11,
+   "regions": [
+    "philippines"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "dahab",
+   "name": "Dahab",
+   "country": "Egypt",
+   "s": 28.4011,
+   "w": 34.4034,
+   "n": 28.5792,
+   "e": 34.5927,
+   "centres": 11,
+   "regions": [
+    "egypt"
+   ],
+   "continent": "africa"
+  },
+  {
+   "city": "dubrovnik",
+   "name": "Dubrovnik",
+   "country": "Croatia",
+   "s": 42.5756,
+   "w": 17.9787,
+   "n": 42.7377,
+   "e": 18.2177,
+   "centres": 11,
+   "regions": [
+    "croatia",
+    "bosnia-herzegovina"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "elcalafate",
+   "name": "El Calafate",
+   "country": "Argentina",
+   "s": -50.4219,
+   "w": -72.4073,
+   "n": -50.2539,
+   "e": -72.1477,
+   "centres": 11,
+   "regions": [
+    "argentina"
+   ],
+   "continent": "south-america"
+  },
+  {
+   "city": "ella",
+   "name": "Ella",
+   "country": "Sri Lanka",
+   "s": 6.7666,
+   "w": 80.9524,
+   "n": 6.9804,
+   "e": 81.1632,
+   "centres": 11,
+   "regions": [
+    "sri-lanka"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "elnido",
+   "name": "El Nido",
+   "country": "Philippines",
+   "s": 11.05,
+   "w": 119.3105,
+   "n": 11.3347,
+   "e": 119.5776,
+   "centres": 11,
+   "regions": [
+    "philippines"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "essaouira",
+   "name": "Essaouira",
+   "country": "Morocco",
+   "s": 31.3824,
+   "w": -9.8509,
+   "n": 31.5806,
+   "e": -9.6203,
+   "centres": 7,
+   "regions": [
+    "morocco"
+   ],
+   "continent": "africa"
+  },
+  {
+   "city": "goa",
+   "name": "Goa",
+   "country": "India",
+   "s": 15.2055,
+   "w": 73.6947,
+   "n": 15.784,
+   "e": 74.0814,
+   "centres": 11,
+   "regions": [
+    "western-zone"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "grandbaie",
+   "name": "Grand Baie",
+   "country": "Mauritius",
+   "s": -20.1314,
+   "w": 57.4487,
+   "n": -19.9321,
+   "e": 57.7242,
+   "centres": 11,
+   "regions": [
+    "mauritius"
+   ],
+   "continent": "africa"
+  },
+  {
+   "city": "gyeongju",
+   "name": "Gyeongju",
+   "country": "South Korea",
+   "s": 35.7712,
+   "w": 129.0201,
+   "n": 35.9712,
+   "e": 129.3544,
+   "centres": 11,
+   "regions": [
+    "south-korea"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "hakone",
+   "name": "Hakone",
+   "country": "Japan",
+   "s": 35.0998,
+   "w": 138.922,
+   "n": 35.3794,
+   "e": 139.1894,
+   "centres": 11,
+   "regions": [
+    "chubu",
+    "kanto"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "hallstatt",
+   "name": "Hallstatt",
+   "country": "Austria",
+   "s": 47.4836,
+   "w": 13.462,
+   "n": 47.6923,
+   "e": 13.8004,
+   "centres": 11,
+   "regions": [
+    "austria"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "hoian",
+   "name": "Hoi An",
+   "country": "Vietnam",
+   "s": 15.7765,
+   "w": 108.2245,
+   "n": 15.9914,
+   "e": 108.4362,
+   "centres": 11,
+   "regions": [
+    "vietnam"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "hvar",
+   "name": "Hvar",
+   "country": "Croatia",
+   "s": 42.992,
+   "w": 16.0937,
+   "n": 43.45,
+   "e": 16.6914,
+   "centres": 11,
+   "regions": [
+    "croatia"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "ibiza",
+   "name": "Ibiza",
+   "country": "Spain",
+   "s": 38.8181,
+   "w": 1.2143,
+   "n": 39.052,
+   "e": 1.621,
+   "centres": 11,
+   "regions": [
+    "islas-baleares"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "interlaken",
+   "name": "Interlaken",
+   "country": "Switzerland",
+   "s": 46.596,
+   "w": 7.7267,
+   "n": 46.7636,
+   "e": 7.9749,
+   "centres": 11,
+   "regions": [
+    "switzerland"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "jackson",
+   "name": "Jackson",
+   "country": "USA",
+   "s": 43.3586,
+   "w": -110.9676,
+   "n": 43.6554,
+   "e": -110.6689,
+   "centres": 5,
+   "regions": [
+    "us/wyoming"
+   ],
+   "continent": "north-america"
+  },
+  {
+   "city": "jeju",
+   "name": "Jeju",
+   "country": "South Korea",
+   "s": 33.1854,
+   "w": 126.1861,
+   "n": 33.584,
+   "e": 126.9622,
+   "centres": 11,
+   "regions": [
+    "south-korea"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "keywest",
+   "name": "Key West",
+   "country": "USA",
+   "s": 24.4818,
+   "w": -81.8807,
+   "n": 24.6347,
+   "e": -81.6649,
+   "centres": 11,
+   "regions": [
+    "us/florida"
+   ],
+   "continent": "north-america"
+  },
+  {
+   "city": "kohchang",
+   "name": "Koh Chang",
+   "country": "Thailand",
+   "s": 11.9224,
+   "w": 102.2087,
+   "n": 12.2393,
+   "e": 102.4628,
+   "centres": 11,
+   "regions": [
+    "thailand"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "kohlipe",
+   "name": "Koh Lipe",
+   "country": "Thailand",
+   "s": 6.4161,
+   "w": 99.2238,
+   "n": 6.5797,
+   "e": 99.3829,
+   "centres": 11,
+   "regions": [
+    "thailand"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "kohsamet",
+   "name": "Koh Samet",
+   "country": "Thailand",
+   "s": 12.4642,
+   "w": 101.3756,
+   "n": 12.644,
+   "e": 101.5348,
+   "centres": 11,
+   "regions": [
+    "thailand"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "kotor",
+   "name": "Kotor",
+   "country": "Montenegro",
+   "s": 42.3222,
+   "w": 18.5629,
+   "n": 42.5824,
+   "e": 19.0159,
+   "centres": 11,
+   "regions": [
+    "montenegro"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "labuanbajo",
+   "name": "Labuan Bajo",
+   "country": "Indonesia",
+   "s": -8.6306,
+   "w": 119.8053,
+   "n": -8.4163,
+   "e": 119.9893,
+   "centres": 11,
+   "regions": [
+    "nusa-tenggara"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "lahaina",
+   "name": "Lahaina",
+   "country": "USA",
+   "s": 20.7756,
+   "w": -156.762,
+   "n": 21.0683,
+   "e": -156.5767,
+   "centres": 11,
+   "regions": [
+    "us/hawaii"
+   ],
+   "continent": "north-america"
+  },
+  {
+   "city": "langkawi",
+   "name": "Langkawi",
+   "country": "Malaysia",
+   "s": 6.2514,
+   "w": 99.669,
+   "n": 6.4716,
+   "e": 99.9279,
+   "centres": 11,
+   "regions": [
+    "malaysia-singapore-brunei",
+    "thailand"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "lijiang",
+   "name": "Lijiang",
+   "country": "China",
+   "s": 26.7591,
+   "w": 100.0714,
+   "n": 26.9852,
+   "e": 100.3282,
+   "centres": 11,
+   "regions": [
+    "yunnan"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "luangprabang",
+   "name": "Luang Prabang",
+   "country": "Laos",
+   "s": 19.8007,
+   "w": 102.049,
+   "n": 19.9707,
+   "e": 102.229,
+   "centres": 11,
+   "regions": [
+    "laos"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "manali",
+   "name": "Manali",
+   "country": "India",
+   "s": 32.1324,
+   "w": 77.0945,
+   "n": 32.3531,
+   "e": 77.2821,
+   "centres": 11,
+   "regions": [
+    "northern-zone"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "mirissa",
+   "name": "Mirissa",
+   "country": "Sri Lanka",
+   "s": 5.8724,
+   "w": 80.3614,
+   "n": 6.0452,
+   "e": 80.5826,
+   "centres": 11,
+   "regions": [
+    "sri-lanka"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "moab",
+   "name": "Moab",
+   "country": "USA",
+   "s": 38.4263,
+   "w": -109.754,
+   "n": 38.6443,
+   "e": -109.3685,
+   "centres": 11,
+   "regions": [
+    "us/utah"
+   ],
+   "continent": "north-america"
+  },
+  {
+   "city": "muine",
+   "name": "Mui Ne",
+   "country": "Vietnam",
+   "s": 10.8425,
+   "w": 108.1496,
+   "n": 11.0139,
+   "e": 108.3692,
+   "centres": 6,
+   "regions": [
+    "vietnam"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "munnar",
+   "name": "Munnar",
+   "country": "India",
+   "s": 9.9561,
+   "w": 76.9691,
+   "n": 10.2042,
+   "e": 77.1746,
+   "centres": 11,
+   "regions": [
+    "southern-zone"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "mykonos",
+   "name": "Mykonos",
+   "country": "Greece",
+   "s": 37.3589,
+   "w": 25.2224,
+   "n": 37.5314,
+   "e": 25.4276,
+   "centres": 11,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "nadi",
+   "name": "Nadi",
+   "country": "Fiji",
+   "s": -17.8667,
+   "w": 177.2918,
+   "n": -17.6742,
+   "e": 177.5012,
+   "centres": 7,
+   "regions": [
+    "fiji"
+   ],
+   "continent": "australia-oceania"
+  },
+  {
+   "city": "napa",
+   "name": "Napa",
+   "country": "USA",
+   "s": 38.1111,
+   "w": -122.5437,
+   "n": 38.4696,
+   "e": -122.1694,
+   "centres": 11,
+   "regions": [
+    "norcal"
+   ],
+   "continent": "north-america"
+  },
+  {
+   "city": "naxos",
+   "name": "Naxos",
+   "country": "Greece",
+   "s": 36.9884,
+   "w": 25.1233,
+   "n": 37.1909,
+   "e": 25.5226,
+   "centres": 11,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "noosa",
+   "name": "Noosa",
+   "country": "Australia",
+   "s": -26.5206,
+   "w": 152.9474,
+   "n": -26.3229,
+   "e": 153.187,
+   "centres": 11,
+   "regions": [
+    "queensland"
+   ],
+   "continent": "australia-oceania"
+  },
+  {
+   "city": "nusapenida",
+   "name": "Nusa Penida",
+   "country": "Indonesia",
+   "s": -8.841,
+   "w": 115.4093,
+   "n": -8.6228,
+   "e": 115.6551,
+   "centres": 11,
+   "regions": [
+    "nusa-tenggara"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "nyaungshwe",
+   "name": "Nyaungshwe",
+   "country": "Myanmar",
+   "s": 20.5746,
+   "w": 96.755,
+   "n": 20.8289,
+   "e": 97.0244,
+   "centres": 11,
+   "regions": [
+    "myanmar"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "pai",
+   "name": "Pai",
+   "country": "Thailand",
+   "s": 19.2208,
+   "w": 98.322,
+   "n": 19.4621,
+   "e": 98.5379,
+   "centres": 11,
+   "regions": [
+    "thailand"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "panajachel",
+   "name": "Panajachel",
+   "country": "Guatemala",
+   "s": 14.5658,
+   "w": -91.3422,
+   "n": 14.8396,
+   "e": -91.0692,
+   "centres": 11,
+   "regions": [
+    "guatemala"
+   ],
+   "continent": "central-america"
+  },
+  {
+   "city": "panglao",
+   "name": "Panglao",
+   "country": "Philippines",
+   "s": 9.4817,
+   "w": 123.6654,
+   "n": 9.6765,
+   "e": 123.8428,
+   "centres": 11,
+   "regions": [
+    "philippines"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "paro",
+   "name": "Paro",
+   "country": "Bhutan",
+   "s": 27.3225,
+   "w": 89.2706,
+   "n": 27.5618,
+   "e": 89.583,
+   "centres": 11,
+   "regions": [
+    "bhutan"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "phuquoc",
+   "name": "Phu Quoc",
+   "country": "Vietnam",
+   "s": 10.1002,
+   "w": 103.8741,
+   "n": 10.3334,
+   "e": 104.0783,
+   "centres": 11,
+   "regions": [
+    "vietnam"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "playadelcarmen",
+   "name": "Playa del Carmen",
+   "country": "Mexico",
+   "s": 20.5651,
+   "w": -87.1586,
+   "n": 20.7312,
+   "e": -86.9931,
+   "centres": 11,
+   "regions": [
+    "mexico"
+   ],
+   "continent": "north-america"
+  },
+  {
+   "city": "positano",
+   "name": "Positano",
+   "country": "Italy",
+   "s": 40.5592,
+   "w": 14.3083,
+   "n": 40.7617,
+   "e": 14.6099,
+   "centres": 11,
+   "regions": [
+    "sud"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "puertoayora",
+   "name": "Puerto Ayora",
+   "country": "Ecuador",
+   "s": -0.8311,
+   "w": -90.4027,
+   "n": -0.6015,
+   "e": -90.1543,
+   "centres": 11,
+   "regions": [
+    "ecuador"
+   ],
+   "continent": "south-america"
+  },
+  {
+   "city": "puertovallarta",
+   "name": "Puerto Vallarta",
+   "country": "Mexico",
+   "s": 20.5733,
+   "w": -105.3662,
+   "n": 20.832,
+   "e": -105.1347,
+   "centres": 11,
+   "regions": [
+    "mexico"
+   ],
+   "continent": "north-america"
+  },
+  {
+   "city": "puntadeleste",
+   "name": "Punta del Este",
+   "country": "Uruguay",
+   "s": -35.0306,
+   "w": -55.1223,
+   "n": -34.7941,
+   "e": -54.7792,
+   "centres": 11,
+   "regions": [
+    "uruguay"
+   ],
+   "continent": "south-america"
+  },
+  {
+   "city": "queenstown",
+   "name": "Queenstown",
+   "country": "New Zealand",
+   "s": -45.1313,
+   "w": 168.5298,
+   "n": -44.9216,
+   "e": 168.8434,
+   "centres": 11,
+   "regions": [
+    "new-zealand"
+   ],
+   "continent": "australia-oceania"
+  },
+  {
+   "city": "rhodes",
+   "name": "Rhodes",
+   "country": "Greece",
+   "s": 36.1481,
+   "w": 27.7543,
+   "n": 36.6807,
+   "e": 28.3111,
+   "centres": 11,
+   "regions": [
+    "greece",
+    "turkey"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "rotorua",
+   "name": "Rotorua",
+   "country": "New Zealand",
+   "s": -38.2209,
+   "w": 176.127,
+   "n": -38.0134,
+   "e": 176.3565,
+   "centres": 11,
+   "regions": [
+    "new-zealand"
+   ],
+   "continent": "australia-oceania"
+  },
+  {
+   "city": "rovinj",
+   "name": "Rovinj",
+   "country": "Croatia",
+   "s": 45.0066,
+   "w": 13.5109,
+   "n": 45.2165,
+   "e": 13.8103,
+   "centres": 11,
+   "regions": [
+    "croatia"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "sainttropez",
+   "name": "Saint-Tropez",
+   "country": "France",
+   "s": 43.1402,
+   "w": 6.4298,
+   "n": 43.3761,
+   "e": 6.7568,
+   "centres": 11,
+   "regions": [
+    "provence-alpes-cote-d-azur"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "sanmigueldeallende",
+   "name": "San Miguel de Allende",
+   "country": "Mexico",
+   "s": 20.837,
+   "w": -100.8259,
+   "n": 20.9911,
+   "e": -100.6596,
+   "centres": 11,
+   "regions": [
+    "mexico"
+   ],
+   "continent": "north-america"
+  },
+  {
+   "city": "sanpedrodeatacama",
+   "name": "San Pedro de Atacama",
+   "country": "Chile",
+   "s": -23.0136,
+   "w": -68.2871,
+   "n": -22.8291,
+   "e": -68.112,
+   "centres": 11,
+   "regions": [
+    "chile"
+   ],
+   "continent": "south-america"
+  },
+  {
+   "city": "santorini",
+   "name": "Santorini",
+   "country": "Greece",
+   "s": 36.3088,
+   "w": 25.3446,
+   "n": 36.5026,
+   "e": 25.569,
+   "centres": 11,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "sapa",
+   "name": "Sapa",
+   "country": "Vietnam",
+   "s": 22.2353,
+   "w": 103.7297,
+   "n": 22.4647,
+   "e": 103.9629,
+   "centres": 11,
+   "regions": [
+    "vietnam"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "sedona",
+   "name": "Sedona",
+   "country": "USA",
+   "s": 34.7121,
+   "w": -111.9845,
+   "n": 35.013,
+   "e": -111.5581,
+   "centres": 11,
+   "regions": [
+    "us/arizona"
+   ],
+   "continent": "north-america"
+  },
+  {
+   "city": "sorrento",
+   "name": "Sorrento",
+   "country": "Italy",
+   "s": 40.5443,
+   "w": 14.2546,
+   "n": 40.7297,
+   "e": 14.5153,
+   "centres": 11,
+   "regions": [
+    "sud"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "taormina",
+   "name": "Taormina",
+   "country": "Italy",
+   "s": 37.7521,
+   "w": 15.1612,
+   "n": 37.9477,
+   "e": 15.3917,
+   "centres": 11,
+   "regions": [
+    "isole"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "ubud",
+   "name": "Ubud",
+   "country": "Indonesia",
+   "s": -8.651,
+   "w": 115.1637,
+   "n": -8.4341,
+   "e": 115.3847,
+   "centres": 11,
+   "regions": [
+    "nusa-tenggara"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "uluwatu",
+   "name": "Uluwatu",
+   "country": "Indonesia",
+   "s": -8.9136,
+   "w": 115.0198,
+   "n": -8.7322,
+   "e": 115.2253,
+   "centres": 11,
+   "regions": [
+    "nusa-tenggara"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "ushuaia",
+   "name": "Ushuaia",
+   "country": "Argentina",
+   "s": -54.8946,
+   "w": -68.461,
+   "n": -54.7309,
+   "e": -68.1619,
+   "centres": 11,
+   "regions": [
+    "argentina",
+    "chile"
+   ],
+   "continent": "south-america"
+  },
+  {
+   "city": "vangvieng",
+   "name": "Vang Vieng",
+   "country": "Laos",
+   "s": 18.8103,
+   "w": 102.3365,
+   "n": 19.0268,
+   "e": 102.5513,
+   "centres": 11,
+   "regions": [
+    "laos"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "wadirum",
+   "name": "Wadi Rum",
+   "country": "Jordan",
+   "s": 29.3993,
+   "w": 35.2392,
+   "n": 29.7505,
+   "e": 35.5918,
+   "centres": 11,
+   "regions": [
+    "jordan"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "yangshuo",
+   "name": "Yangshuo",
+   "country": "China",
+   "s": 24.6454,
+   "w": 110.3831,
+   "n": 24.8875,
+   "e": 110.6281,
+   "centres": 11,
+   "regions": [
+    "guangxi"
+   ],
+   "continent": "asia"
+  },
+  {
+   "city": "zakynthos",
+   "name": "Zakynthos",
+   "country": "Greece",
+   "s": 37.6736,
+   "w": 20.746,
+   "n": 37.883,
+   "e": 21.0325,
+   "centres": 11,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "zanzibar",
+   "name": "Zanzibar",
+   "country": "Tanzania",
+   "s": -6.2632,
+   "w": 39.1396,
+   "n": -5.8075,
+   "e": 39.5029,
+   "centres": 11,
+   "regions": [
+    "tanzania"
+   ],
+   "continent": "africa"
+  },
+  {
+   "city": "zermatt",
+   "name": "Zermatt",
+   "country": "Switzerland",
+   "s": 45.9238,
+   "w": 7.5976,
+   "n": 46.1351,
+   "e": 7.874,
+   "centres": 11,
+   "regions": [
+    "nord-ovest",
+    "switzerland"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "zhangjiajie",
+   "name": "Zhangjiajie",
+   "country": "China",
+   "s": 28.9467,
+   "w": 110.3819,
+   "n": 29.2594,
+   "e": 110.6096,
+   "centres": 11,
+   "regions": [
+    "hunan"
+   ],
+   "continent": "asia"
   }
  ],
  "unplaced": [
@@ -20221,7 +21437,8 @@
     "kawasaki",
     "chiba",
     "sagamihara",
-    "yokohama"
+    "yokohama",
+    "hakone"
    ],
    "bytes": 520510030
   },
@@ -20280,7 +21497,8 @@
     "canberra",
     "newcastleau",
     "wollongong",
-    "goldcoast"
+    "goldcoast",
+    "byronbay"
    ],
    "bytes": 269567991
   },
@@ -20304,7 +21522,9 @@
     "cheongju",
     "jeonju",
     "changwon",
-    "busan"
+    "busan",
+    "gyeongju",
+    "jeju"
    ],
    "bytes": 289705086
   },
@@ -20345,7 +21565,11 @@
     "saltillo",
     "morelia",
     "veracruz",
-    "elpaso"
+    "elpaso",
+    "cabosanlucas",
+    "playadelcarmen",
+    "puertovallarta",
+    "sanmigueldeallende"
    ],
    "bytes": 647294299
   },
@@ -20410,7 +21634,9 @@
     "salzburg",
     "innsbruck",
     "klagenfurt",
-    "villach"
+    "villach",
+    "bled",
+    "hallstatt"
    ],
    "bytes": 813201137
   },
@@ -20456,7 +21682,13 @@
     "xanthi",
     "drama",
     "trikala",
-    "kerkyra"
+    "kerkyra",
+    "corfu",
+    "mykonos",
+    "naxos",
+    "rhodes",
+    "santorini",
+    "zakynthos"
    ],
    "bytes": 342206731
   },
@@ -20488,7 +21720,9 @@
     "mendoza",
     "laplata",
     "marplata",
-    "salta"
+    "salta",
+    "elcalafate",
+    "ushuaia"
    ],
    "bytes": 433595014
   },
@@ -20566,7 +21800,10 @@
     "vercelli",
     "imperia",
     "massa",
-    "aosta"
+    "aosta",
+    "chamonix",
+    "como",
+    "zermatt"
    ],
    "bytes": 593453668
   },
@@ -20594,7 +21831,11 @@
     "bern",
     "winterthur",
     "lugano",
-    "stgallen"
+    "stgallen",
+    "chamonix",
+    "como",
+    "interlaken",
+    "zermatt"
    ],
    "bytes": 548888071
   },
@@ -20641,7 +21882,9 @@
     "valparaiso",
     "vinadelmar",
     "concepcion",
-    "antofagasta"
+    "antofagasta",
+    "sanpedrodeatacama",
+    "ushuaia"
    ],
    "bytes": 349986111
   },
@@ -20670,7 +21913,9 @@
     "tangier",
     "meknes",
     "oujda",
-    "rabat"
+    "rabat",
+    "chefchaouen",
+    "essaouira"
    ],
    "bytes": 243929095
   },
@@ -20810,7 +22055,8 @@
     "mansoura",
     "tanta",
     "aswan",
-    "luxor"
+    "luxor",
+    "dahab"
    ],
    "bytes": 178855811
   },
@@ -20833,7 +22079,8 @@
    "cities": [
     "sanfrancisco",
     "sacramento",
-    "fresno"
+    "fresno",
+    "napa"
    ],
    "bytes": 654430134
   },
@@ -20976,7 +22223,10 @@
     "benevento",
     "avellino",
     "crotone",
-    "chieti"
+    "chieti",
+    "capri",
+    "positano",
+    "sorrento"
    ],
    "bytes": 420507746
   },
@@ -20990,7 +22240,8 @@
     "grenoble",
     "saintetienne",
     "valence",
-    "chambery"
+    "chambery",
+    "chamonix"
    ],
    "bytes": 531340372
   },
@@ -21002,7 +22253,9 @@
     "nice",
     "marseille",
     "monaco",
-    "toulon"
+    "toulon",
+    "cannes",
+    "sainttropez"
    ],
    "bytes": 390820151
   },
@@ -21184,7 +22437,8 @@
    "cities": [
     "quito",
     "guayaquil",
-    "cuenca"
+    "cuenca",
+    "puertoayora"
    ],
    "bytes": 125770393
   },
@@ -21193,7 +22447,8 @@
    "pbf": "https://download.geofabrik.de/central-america/panama-latest.osm.pbf",
    "continent": "central-america",
    "cities": [
-    "panamacity"
+    "panamacity",
+    "bocasdeltoro"
    ],
    "bytes": 36387813
   },
@@ -21229,7 +22484,8 @@
    "continent": "north-america",
    "cities": [
     "calgary",
-    "edmonton"
+    "edmonton",
+    "banff"
    ],
    "bytes": 351662155
   },
@@ -21248,7 +22504,8 @@
    "continent": "north-america",
    "cities": [
     "phoenix",
-    "tucson"
+    "tucson",
+    "sedona"
    ],
    "bytes": 303801125
   },
@@ -21340,7 +22597,8 @@
    "continent": "south-america",
    "cities": [
     "montevideo",
-    "laplata"
+    "laplata",
+    "puntadeleste"
    ],
    "bytes": 56172968
   },
@@ -21362,7 +22620,8 @@
    "cities": [
     "daressalaam",
     "mwanza",
-    "dodoma"
+    "dodoma",
+    "zanzibar"
    ],
    "bytes": 706772676
   },
@@ -21448,7 +22707,10 @@
     "zadar",
     "pula",
     "varazdin",
-    "sibenik"
+    "sibenik",
+    "dubrovnik",
+    "hvar",
+    "rovinj"
    ],
    "bytes": 200900293
   },
@@ -21461,7 +22723,8 @@
     "trieste",
     "maribor",
     "celje",
-    "varazdin"
+    "varazdin",
+    "bled"
    ],
    "bytes": 313836589
   },
@@ -21506,7 +22769,8 @@
    "pbf": "https://download.geofabrik.de/europe/spain/islas-baleares-latest.osm.pbf",
    "continent": "europe",
    "cities": [
-    "palma"
+    "palma",
+    "ibiza"
    ],
    "bytes": 46800297
   },
@@ -21749,7 +23013,8 @@
    "cities": [
     "tampa",
     "orlando",
-    "miami"
+    "miami",
+    "keywest"
    ],
    "bytes": 659215255
   },
@@ -21758,7 +23023,8 @@
    "pbf": "https://download.geofabrik.de/north-america/us/hawaii-latest.osm.pbf",
    "continent": "north-america",
    "cities": [
-    "honolulu"
+    "honolulu",
+    "lahaina"
    ],
    "bytes": 27355874
   },
@@ -21854,7 +23120,8 @@
    "cities": [
     "eilat",
     "beitshean",
-    "amman"
+    "amman",
+    "wadirum"
    ],
    "bytes": 31041495
   },
@@ -21895,7 +23162,12 @@
     "phuket",
     "pattaya",
     "vientiane",
-    "pakkret"
+    "pakkret",
+    "kohchang",
+    "kohlipe",
+    "kohsamet",
+    "langkawi",
+    "pai"
    ],
    "bytes": 329048640
   },
@@ -21944,7 +23216,9 @@
    "pbf": "https://download.geofabrik.de/central-america/guatemala-latest.osm.pbf",
    "continent": "central-america",
    "cities": [
-    "guatemalacity"
+    "guatemalacity",
+    "antiguaguatemala",
+    "panajachel"
    ],
    "bytes": 131378084
   },
@@ -22092,7 +23366,8 @@
     "belgaum",
     "kolhapur",
     "mumbai",
-    "pune"
+    "pune",
+    "goa"
    ],
    "bytes": 221449126
   },
@@ -22115,7 +23390,8 @@
     "bikaner",
     "ajmer",
     "kasur",
-    "delhi"
+    "delhi",
+    "manali"
    ],
    "bytes": 224091116
   },
@@ -22181,7 +23457,10 @@
     "puertoprincesa",
     "butuan",
     "manila",
-    "cebu"
+    "cebu",
+    "coron",
+    "elnido",
+    "panglao"
    ],
    "bytes": 610963420
   },
@@ -22200,7 +23479,8 @@
     "seremban",
     "singapore",
     "kualalumpur",
-    "bandarseribegawan"
+    "bandarseribegawan",
+    "langkawi"
    ],
    "bytes": 252178342
   },
@@ -22328,7 +23608,8 @@
    "pbf": "https://download.geofabrik.de/north-america/us/utah-latest.osm.pbf",
    "continent": "north-america",
    "cities": [
-    "saltlakecity"
+    "saltlakecity",
+    "moab"
    ],
    "bytes": 170516466
   },
@@ -22388,7 +23669,8 @@
     "sarajevo",
     "banjaluka",
     "mostar",
-    "tuzla"
+    "tuzla",
+    "dubrovnik"
    ],
    "bytes": 161984667
   },
@@ -22409,7 +23691,8 @@
    "cities": [
     "tirana",
     "kerkyra",
-    "durres"
+    "durres",
+    "corfu"
    ],
    "bytes": 54328286
   },
@@ -22438,7 +23721,8 @@
     "monywa",
     "pathein",
     "taungoo",
-    "yangon"
+    "yangon",
+    "nyaungshwe"
    ],
    "bytes": 285872868
   },
@@ -22471,7 +23755,11 @@
     "caobang",
     "hochiminh",
     "hanoi",
-    "danang"
+    "danang",
+    "hoian",
+    "muine",
+    "phuquoc",
+    "sapa"
    ],
    "bytes": 331032986
   },
@@ -22540,7 +23828,9 @@
     "townsville",
     "toowoomba",
     "brisbane",
-    "goldcoast"
+    "goldcoast",
+    "airliebeach",
+    "noosa"
    ],
    "bytes": 198943781
   },
@@ -22733,7 +24023,8 @@
    "pbf": "https://download.geofabrik.de/africa/mauritius-latest.osm.pbf",
    "continent": "africa",
    "cities": [
-    "portlouis"
+    "portlouis",
+    "grandbaie"
    ],
    "bytes": 9425057
   },
@@ -23062,7 +24353,8 @@
    "pbf": "https://download.geofabrik.de/europe/montenegro-latest.osm.pbf",
    "continent": "europe",
    "cities": [
-    "podgorica"
+    "podgorica",
+    "kotor"
    ],
    "bytes": 34576247
   },
@@ -23306,7 +24598,8 @@
     "tirupati",
     "bengaluru",
     "chennai",
-    "hyderabad"
+    "hyderabad",
+    "munnar"
    ],
    "bytes": 558498689
   },
@@ -23354,7 +24647,8 @@
    "pbf": "https://download.geofabrik.de/asia/china/hunan-latest.osm.pbf",
    "continent": "asia",
    "cities": [
-    "changsha"
+    "changsha",
+    "zhangjiajie"
    ],
    "bytes": 51012195
   },
@@ -23405,7 +24699,8 @@
     "erzurum",
     "istanbul",
     "batumi",
-    "gyumri"
+    "gyumri",
+    "rhodes"
    ],
    "bytes": 651173145
   },
@@ -23585,7 +24880,8 @@
     "ragusa",
     "agrigento",
     "marsala",
-    "gela"
+    "gela",
+    "taormina"
    ],
    "bytes": 215493966
   },
@@ -23692,7 +24988,8 @@
    "pbf": "https://download.geofabrik.de/asia/china/yunnan-latest.osm.pbf",
    "continent": "asia",
    "cities": [
-    "kunming"
+    "kunming",
+    "lijiang"
    ],
    "bytes": 93787123
   },
@@ -23782,7 +25079,12 @@
     "mataram",
     "denpasar",
     "kupang",
-    "bali"
+    "bali",
+    "canggu",
+    "labuanbajo",
+    "nusapenida",
+    "ubud",
+    "uluwatu"
    ],
    "bytes": 176503290
   },
@@ -23866,7 +25168,8 @@
     "shizuoka",
     "hamamatsu",
     "niigata",
-    "nagoya"
+    "nagoya",
+    "hakone"
    ],
    "bytes": 513462471
   },
@@ -24307,7 +25610,9 @@
     "dunedin",
     "auckland",
     "christchurch",
-    "wellington"
+    "wellington",
+    "queenstown",
+    "rotorua"
    ],
    "bytes": 405259369
   },
@@ -24523,7 +25828,8 @@
    "pbf": "https://download.geofabrik.de/asia/china/guangxi-latest.osm.pbf",
    "continent": "asia",
    "cities": [
-    "nanning"
+    "nanning",
+    "yangshuo"
    ],
    "bytes": 54898307
   },
@@ -24666,7 +25972,9 @@
     "kalutara",
     "hambantota",
     "vavuniya",
-    "colombo"
+    "colombo",
+    "ella",
+    "mirissa"
    ],
    "bytes": 144477939
   },
@@ -24709,7 +26017,9 @@
    "continent": "asia",
    "cities": [
     "pakse",
-    "vientiane"
+    "vientiane",
+    "luangprabang",
+    "vangvieng"
    ],
    "bytes": 53963307
   },
@@ -24892,7 +26202,8 @@
    "pbf": "https://download.geofabrik.de/asia/bhutan-latest.osm.pbf",
    "continent": "asia",
    "cities": [
-    "thimphu"
+    "thimphu",
+    "paro"
    ],
    "bytes": 23618881
   },
@@ -24901,7 +26212,8 @@
    "pbf": "https://download.geofabrik.de/australia-oceania/fiji-latest.osm.pbf",
    "continent": "australia-oceania",
    "cities": [
-    "suva"
+    "suva",
+    "nadi"
    ],
    "bytes": 17251399
   },
@@ -25150,6 +26462,24 @@
     "reutlingen"
    ],
    "bytes": 127753882
+  },
+  {
+   "region": "kootenay-admreg",
+   "pbf": "https://download.geofabrik.de/north-america/canada/british-columbia/kootenay-admreg/kootenay-admreg-latest.osm.pbf",
+   "continent": "north-america",
+   "cities": [
+    "banff"
+   ],
+   "bytes": 63790180
+  },
+  {
+   "region": "us/wyoming",
+   "pbf": "https://download.geofabrik.de/north-america/us/wyoming/wyoming-latest.osm.pbf",
+   "continent": "north-america",
+   "cities": [
+    "jackson"
+   ],
+   "bytes": 96260400
   }
  ]
 }
