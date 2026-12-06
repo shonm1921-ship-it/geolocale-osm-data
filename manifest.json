@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:18:05.636Z",
+ "generated": "2026-12-06T19:18:18.533Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -3794,6 +3794,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/bydgoszcz.sqlite.gz"
   },
   {
+   "city": "byronbay",
+   "name": "Byron Bay",
+   "country": "Australia",
+   "s": -28.7707,
+   "w": 153.4769,
+   "n": -28.537,
+   "e": 153.7118,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 502,
+   "lines": 308,
+   "buildings": 2992,
+   "source": "region-6.osm.pbf",
+   "bytes": 103381,
+   "rawBytes": 446464,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/byronbay.sqlite.gz"
+  },
+  {
    "city": "caceres",
    "name": "Cáceres",
    "country": "Spain",
@@ -7495,7 +7512,7 @@
    "lines": 3945,
    "buildings": 28784,
    "source": "region-6.osm.pbf+region-6.osm.pbf",
-   "bytes": 1261052,
+   "bytes": 1261077,
    "rawBytes": 4915200,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/goldcoast.sqlite.gz"
   },
@@ -15383,7 +15400,7 @@
    "lines": 3210,
    "buildings": 30436,
    "source": "region-6.osm.pbf",
-   "bytes": 603938,
+   "bytes": 603951,
    "rawBytes": 2330624,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/newcastleau.sqlite.gz"
   },
@@ -21197,7 +21214,7 @@
    "lines": 8592,
    "buildings": 112753,
    "source": "region-6.osm.pbf",
-   "bytes": 2969744,
+   "bytes": 2969697,
    "rawBytes": 10088448,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/sydney.sqlite.gz"
   },
@@ -24138,7 +24155,7 @@
    "lines": 1979,
    "buildings": 13680,
    "source": "region-6.osm.pbf",
-   "bytes": 394218,
+   "bytes": 394217,
    "rawBytes": 1568768,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/wollongong.sqlite.gz"
   },
