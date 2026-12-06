@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:07:52.253Z",
+ "generated": "2026-12-06T19:08:24.159Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -8855,7 +8855,7 @@
    "lines": 2097,
    "buildings": 40388,
    "source": "region-1.osm.pbf",
-   "bytes": 656851,
+   "bytes": 656759,
    "rawBytes": 2265088,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/ibiza.sqlite.gz"
   },
@@ -16453,8 +16453,8 @@
    "places": 7056,
    "lines": 2365,
    "buildings": 48920,
-   "source": "region-9.osm.pbf",
-   "bytes": 1007294,
+   "source": "region-1.osm.pbf",
+   "bytes": 1007299,
    "rawBytes": 3289088,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/palma.sqlite.gz"
   },
