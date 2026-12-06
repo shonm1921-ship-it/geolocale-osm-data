@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:58:16.088Z",
+ "generated": "2026-12-06T09:58:52.756Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -4277,13 +4277,13 @@
    "w": 112.8086,
    "n": 28.3274,
    "e": 113.2964,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 3710,
-   "lines": 7514,
-   "buildings": 38275,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 3716,
+   "lines": 7503,
+   "buildings": 38457,
    "source": "region-4.osm.pbf",
-   "bytes": 1316027,
-   "rawBytes": 5095424,
+   "bytes": 1315869,
+   "rawBytes": 5070848,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/changsha.sqlite.gz"
   },
   {
