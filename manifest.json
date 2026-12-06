@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:10:00.279Z",
+ "generated": "2026-12-06T18:11:57.631Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -341,6 +341,23 @@
    "bytes": 296623,
    "rawBytes": 1036288,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/ahvaz.sqlite.gz"
+  },
+  {
+   "city": "airliebeach",
+   "name": "Airlie Beach",
+   "country": "Australia",
+   "s": -20.3602,
+   "w": 148.5958,
+   "n": -20.1842,
+   "e": 148.8213,
+   "osm_date": "2026-12-05T00:46:51Z",
+   "places": 350,
+   "lines": 16,
+   "buildings": 1393,
+   "source": "region-0.osm.pbf",
+   "bytes": 42777,
+   "rawBytes": 192512,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/airliebeach.sqlite.gz"
   },
   {
    "city": "ajmer",
@@ -15420,6 +15437,23 @@
    "bytes": 1127820,
    "rawBytes": 4284416,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nonthaburi.sqlite.gz"
+  },
+  {
+   "city": "noosa",
+   "name": "Noosa",
+   "country": "Australia",
+   "s": -26.5206,
+   "w": 152.9474,
+   "n": -26.3229,
+   "e": 153.187,
+   "osm_date": "2026-12-05T00:46:51Z",
+   "places": 445,
+   "lines": 573,
+   "buildings": 2075,
+   "source": "region-0.osm.pbf",
+   "bytes": 127480,
+   "rawBytes": 524288,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/noosa.sqlite.gz"
   },
   {
    "city": "norrkoping",
