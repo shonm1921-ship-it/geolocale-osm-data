@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:22:03.018Z",
+ "generated": "2026-12-06T19:24:12.811Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1510,8 +1510,8 @@
    "places": 1613,
    "lines": 589,
    "buildings": 62112,
-   "source": "region-6.osm.pbf",
-   "bytes": 380664,
+   "source": "region-2.osm.pbf",
+   "bytes": 380659,
    "rawBytes": 1429504,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/bacolod.sqlite.gz"
   },
@@ -1595,8 +1595,8 @@
    "places": 4347,
    "lines": 863,
    "buildings": 121518,
-   "source": "region-6.osm.pbf",
-   "bytes": 735539,
+   "source": "region-2.osm.pbf",
+   "bytes": 735546,
    "rawBytes": 2662400,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/baguio.sqlite.gz"
   },
@@ -3737,8 +3737,8 @@
    "places": 794,
    "lines": 2022,
    "buildings": 64087,
-   "source": "region-6.osm.pbf",
-   "bytes": 384689,
+   "source": "region-2.osm.pbf",
+   "bytes": 384670,
    "rawBytes": 1548288,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/butuan.sqlite.gz"
   },
@@ -3873,8 +3873,8 @@
    "places": 1671,
    "lines": 507,
    "buildings": 182313,
-   "source": "region-6.osm.pbf",
-   "bytes": 441472,
+   "source": "region-2.osm.pbf",
+   "bytes": 441474,
    "rawBytes": 1835008,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/cagayandeoro.sqlite.gz"
   },
@@ -4247,8 +4247,8 @@
    "places": 6455,
    "lines": 1648,
    "buildings": 86411,
-   "source": "region-6.osm.pbf",
-   "bytes": 934738,
+   "source": "region-2.osm.pbf",
+   "bytes": 934728,
    "rawBytes": 3100672,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/cebu.sqlite.gz"
   },
@@ -5171,6 +5171,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/cork.sqlite.gz"
   },
   {
+   "city": "coron",
+   "name": "Coron",
+   "country": "Philippines",
+   "s": 11.8922,
+   "w": 120.1097,
+   "n": 12.1176,
+   "e": 120.3382,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 454,
+   "lines": 73,
+   "buildings": 7673,
+   "source": "region-2.osm.pbf",
+   "bytes": 94556,
+   "rawBytes": 352256,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/coron.sqlite.gz"
+  },
+  {
    "city": "cosenza",
    "name": "Cosenza",
    "country": "Italy",
@@ -5607,8 +5624,8 @@
    "places": 7449,
    "lines": 1314,
    "buildings": 82702,
-   "source": "region-6.osm.pbf",
-   "bytes": 1120649,
+   "source": "region-2.osm.pbf",
+   "bytes": 1120661,
    "rawBytes": 4075520,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/davao.sqlite.gz"
   },
@@ -6427,6 +6444,23 @@
    "bytes": 360513,
    "rawBytes": 1335296,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/ella.sqlite.gz"
+  },
+  {
+   "city": "elnido",
+   "name": "El Nido",
+   "country": "Philippines",
+   "s": 11.05,
+   "w": 119.3105,
+   "n": 11.3347,
+   "e": 119.5776,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 577,
+   "lines": 63,
+   "buildings": 8437,
+   "source": "region-2.osm.pbf",
+   "bytes": 109804,
+   "rawBytes": 417792,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/elnido.sqlite.gz"
   },
   {
    "city": "elpaso",
@@ -7290,8 +7324,8 @@
    "places": 1074,
    "lines": 398,
    "buildings": 153184,
-   "source": "region-6.osm.pbf",
-   "bytes": 386765,
+   "source": "region-2.osm.pbf",
+   "bytes": 386757,
    "rawBytes": 1642496,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/generalsantos.sqlite.gz"
   },
@@ -8973,8 +9007,8 @@
    "places": 3797,
    "lines": 1418,
    "buildings": 47451,
-   "source": "region-6.osm.pbf",
-   "bytes": 607420,
+   "source": "region-2.osm.pbf",
+   "bytes": 607444,
    "rawBytes": 2179072,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/iloilo.sqlite.gz"
   },
@@ -11982,8 +12016,8 @@
    "places": 1071,
    "lines": 347,
    "buildings": 55856,
-   "source": "region-6.osm.pbf",
-   "bytes": 241442,
+   "source": "region-2.osm.pbf",
+   "bytes": 241441,
    "rawBytes": 913408,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/legazpi.sqlite.gz"
   },
@@ -13308,8 +13342,8 @@
    "places": 47001,
    "lines": 9194,
    "buildings": 1459547,
-   "source": "region-6.osm.pbf",
-   "bytes": 6525046,
+   "source": "region-2.osm.pbf",
+   "bytes": 6525083,
    "rawBytes": 22097920,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/manila.sqlite.gz"
   },
@@ -16782,6 +16816,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/panevezys.sqlite.gz"
   },
   {
+   "city": "panglao",
+   "name": "Panglao",
+   "country": "Philippines",
+   "s": 9.4817,
+   "w": 123.6654,
+   "n": 9.6765,
+   "e": 123.8428,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 972,
+   "lines": 10,
+   "buildings": 8600,
+   "source": "region-2.osm.pbf",
+   "bytes": 118910,
+   "rawBytes": 466944,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/panglao.sqlite.gz"
+  },
+  {
    "city": "paramaribo",
    "name": "Paramaribo",
    "country": "Suriname",
@@ -17898,8 +17949,8 @@
    "places": 1040,
    "lines": 270,
    "buildings": 54500,
-   "source": "region-6.osm.pbf",
-   "bytes": 280441,
+   "source": "region-2.osm.pbf",
+   "bytes": 280458,
    "rawBytes": 1171456,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/puertoprincesa.sqlite.gz"
   },
@@ -21400,8 +21451,8 @@
    "places": 1883,
    "lines": 684,
    "buildings": 75649,
-   "source": "region-6.osm.pbf",
-   "bytes": 382651,
+   "source": "region-2.osm.pbf",
+   "bytes": 382648,
    "rawBytes": 1495040,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/tacloban.sqlite.gz"
   },
@@ -24817,8 +24868,8 @@
    "places": 1703,
    "lines": 662,
    "buildings": 8217,
-   "source": "region-6.osm.pbf",
-   "bytes": 331833,
+   "source": "region-2.osm.pbf",
+   "bytes": 331816,
    "rawBytes": 1413120,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/zamboanga.sqlite.gz"
   },
