@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:15:06.535Z",
+ "generated": "2026-12-06T12:15:42.534Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -16211,12 +16211,12 @@
    "w": -55.2715,
    "n": 5.9194,
    "e": -55.0873,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 2044,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2046,
    "lines": 2137,
-   "buildings": 143494,
+   "buildings": 143496,
    "source": "region-6.osm.pbf",
-   "bytes": 600006,
+   "bytes": 600310,
    "rawBytes": 2379776,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/paramaribo.sqlite.gz"
   },
