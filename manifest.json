@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:52:35.473Z",
+ "generated": "2026-12-06T19:54:17.214Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -8214,6 +8214,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/haiphong.sqlite.gz"
   },
   {
+   "city": "hakone",
+   "name": "Hakone",
+   "country": "Japan",
+   "s": 35.0998,
+   "w": 138.922,
+   "n": 35.3794,
+   "e": 139.1894,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 3377,
+   "lines": 3107,
+   "buildings": 116358,
+   "source": "region-9.osm.pbf+region-9.osm.pbf",
+   "bytes": 925235,
+   "rawBytes": 3624960,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/hakone.sqlite.gz"
+  },
+  {
    "city": "halifax",
    "name": "Halifax",
    "country": "Canada",
@@ -8277,7 +8294,7 @@
    "lines": 7867,
    "buildings": 428459,
    "source": "region-9.osm.pbf",
-   "bytes": 2825312,
+   "bytes": 2825255,
    "rawBytes": 10620928,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/hamamatsu.sqlite.gz"
   },
@@ -9977,7 +9994,7 @@
    "lines": 1843,
    "buildings": 50718,
    "source": "region-9.osm.pbf",
-   "bytes": 795369,
+   "bytes": 795348,
    "rawBytes": 3039232,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kanazawa.sqlite.gz"
   },
@@ -14941,7 +14958,7 @@
    "lines": 7541,
    "buildings": 951332,
    "source": "region-9.osm.pbf",
-   "bytes": 3695259,
+   "bytes": 3695198,
    "rawBytes": 13615104,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nagoya.sqlite.gz"
   },
@@ -15791,7 +15808,7 @@
    "lines": 4568,
    "buildings": 264350,
    "source": "region-9.osm.pbf",
-   "bytes": 1291955,
+   "bytes": 1291957,
    "rawBytes": 4685824,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/niigata.sqlite.gz"
   },
@@ -19446,7 +19463,7 @@
    "lines": 8293,
    "buildings": 690512,
    "source": "region-9.osm.pbf+region-9.osm.pbf",
-   "bytes": 4395976,
+   "bytes": 4395704,
    "rawBytes": 16490496,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/sagamihara.sqlite.gz"
   },
@@ -20772,7 +20789,7 @@
    "lines": 4228,
    "buildings": 392557,
    "source": "region-9.osm.pbf",
-   "bytes": 1252362,
+   "bytes": 1252354,
    "rawBytes": 4980736,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/shizuoka.sqlite.gz"
   },
