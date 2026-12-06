@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:36:55.070Z",
+ "generated": "2026-12-06T09:37:49.542Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -8816,13 +8816,13 @@
    "w": -86.3387,
    "n": 40.0454,
    "e": -85.9873,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 11172,
-   "lines": 10454,
-   "buildings": 319921,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 11167,
+   "lines": 10455,
+   "buildings": 319920,
    "source": "region-2.osm.pbf",
-   "bytes": 3108609,
-   "rawBytes": 13025280,
+   "bytes": 3108399,
+   "rawBytes": 13029376,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/indianapolis.sqlite.gz"
   },
   {
