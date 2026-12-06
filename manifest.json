@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:05:38.284Z",
+ "generated": "2026-12-06T09:05:45.279Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1489,12 +1489,12 @@
    "w": -7.076,
    "n": 38.9456,
    "e": -6.8678,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 1935,
-   "lines": 860,
+   "lines": 865,
    "buildings": 13097,
    "source": "region-2.osm.pbf+region-2.osm.pbf",
-   "bytes": 293579,
+   "bytes": 293309,
    "rawBytes": 1060864,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/badajoz.sqlite.gz"
   },
@@ -3750,12 +3750,12 @@
    "w": -6.477,
    "n": 39.5603,
    "e": -6.2741,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 1196,
    "lines": 1335,
    "buildings": 7873,
    "source": "region-2.osm.pbf",
-   "bytes": 280508,
+   "bytes": 280514,
    "rawBytes": 1048576,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/caceres.sqlite.gz"
   },
@@ -13440,12 +13440,12 @@
    "w": -6.4466,
    "n": 38.9904,
    "e": -6.2488,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 664,
-   "lines": 635,
+   "lines": 636,
    "buildings": 8769,
    "source": "region-2.osm.pbf",
-   "bytes": 155222,
+   "bytes": 155538,
    "rawBytes": 598016,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/merida.sqlite.gz"
   },
