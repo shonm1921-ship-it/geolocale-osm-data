@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:42:01.115Z",
+ "generated": "2026-12-06T17:42:37.062Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -7515,6 +7515,23 @@
    "bytes": 1422229,
    "rawBytes": 4829184,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/granada.sqlite.gz"
+  },
+  {
+   "city": "grandbaie",
+   "name": "Grand Baie",
+   "country": "Mauritius",
+   "s": -20.1314,
+   "w": 57.4487,
+   "n": -19.9321,
+   "e": 57.7242,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 913,
+   "lines": 473,
+   "buildings": 3785,
+   "source": "region-1.osm.pbf",
+   "bytes": 164308,
+   "rawBytes": 602112,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/grandbaie.sqlite.gz"
   },
   {
    "city": "grandrapids",
