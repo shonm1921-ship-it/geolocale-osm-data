@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:15:09.359Z",
+ "generated": "2026-12-06T09:16:02.011Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -12420,12 +12420,12 @@
    "w": 112.3181,
    "n": 34.9674,
    "e": 112.6719,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 1731,
-   "lines": 4134,
+   "lines": 4135,
    "buildings": 24782,
    "source": "region-2.osm.pbf",
-   "bytes": 642869,
+   "bytes": 642930,
    "rawBytes": 2543616,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/luoyang.sqlite.gz"
   },
@@ -24099,12 +24099,12 @@
    "w": 113.448,
    "n": 34.8874,
    "e": 113.822,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 2542,
-   "lines": 3849,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2544,
+   "lines": 3854,
    "buildings": 20042,
    "source": "region-2.osm.pbf",
-   "bytes": 738530,
+   "bytes": 739096,
    "rawBytes": 3002368,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/zhengzhou.sqlite.gz"
   },
