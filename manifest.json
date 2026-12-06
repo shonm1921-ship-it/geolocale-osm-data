@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:08:24.159Z",
+ "generated": "2026-12-06T19:09:29.663Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -7613,8 +7613,8 @@
    "places": 913,
    "lines": 473,
    "buildings": 3785,
-   "source": "region-1.osm.pbf",
-   "bytes": 164308,
+   "source": "region-6.osm.pbf",
+   "bytes": 164344,
    "rawBytes": 602112,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/grandbaie.sqlite.gz"
   },
@@ -17354,8 +17354,8 @@
    "places": 1925,
    "lines": 986,
    "buildings": 24438,
-   "source": "region-3.osm.pbf",
-   "bytes": 331207,
+   "source": "region-6.osm.pbf",
+   "bytes": 331209,
    "rawBytes": 1187840,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/portlouis.sqlite.gz"
   },
