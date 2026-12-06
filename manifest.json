@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:20:09.709Z",
+ "generated": "2026-12-06T09:20:42.853Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -18778,12 +18778,12 @@
    "w": 44.1211,
    "n": 15.4474,
    "e": 44.2949,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 5537,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 5538,
    "lines": 647,
    "buildings": 74045,
    "source": "region-2.osm.pbf",
-   "bytes": 685052,
+   "bytes": 685145,
    "rawBytes": 2326528,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/sanaa.sqlite.gz"
   },
