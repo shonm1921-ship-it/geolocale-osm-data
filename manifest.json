@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:32:40.047Z",
+ "generated": "2026-12-06T19:33:11.045Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -4622,7 +4622,7 @@
    "lines": 3561,
    "buildings": 181938,
    "source": "region-9.osm.pbf",
-   "bytes": 1812942,
+   "bytes": 1812825,
    "rawBytes": 6791168,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/chiba.sqlite.gz"
   },
@@ -10232,7 +10232,7 @@
    "lines": 16167,
    "buildings": 1529933,
    "source": "region-9.osm.pbf",
-   "bytes": 9417416,
+   "bytes": 9416560,
    "rawBytes": 34938880,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kawasaki.sqlite.gz"
   },
@@ -22540,7 +22540,7 @@
    "lines": 15387,
    "buildings": 1785074,
    "source": "region-9.osm.pbf",
-   "bytes": 12685813,
+   "bytes": 12683750,
    "rawBytes": 45694976,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/tokyo.sqlite.gz"
   },
@@ -23305,7 +23305,7 @@
    "lines": 2608,
    "buildings": 42901,
    "source": "region-9.osm.pbf",
-   "bytes": 736557,
+   "bytes": 736539,
    "rawBytes": 2871296,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/utsunomiya.sqlite.gz"
   },
@@ -24818,7 +24818,7 @@
    "lines": 12031,
    "buildings": 1476580,
    "source": "region-9.osm.pbf",
-   "bytes": 6806434,
+   "bytes": 6805797,
    "rawBytes": 25120768,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/yokohama.sqlite.gz"
   },
