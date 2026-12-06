@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:39:32.865Z",
+ "generated": "2026-12-06T20:46:22.042Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -4384,9 +4384,26 @@
    "lines": 1642,
    "buildings": 64766,
    "source": "region-0.osm.pbf",
-   "bytes": 611879,
+   "bytes": 611897,
    "rawBytes": 2179072,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/chambery.sqlite.gz"
+  },
+  {
+   "city": "chamonix",
+   "name": "Chamonix",
+   "country": "France",
+   "s": 45.8241,
+   "w": 6.6599,
+   "n": 46.0498,
+   "e": 7.0266,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1379,
+   "lines": 925,
+   "buildings": 36609,
+   "source": "region-0.osm.pbf+region-0.osm.pbf+region-0.osm.pbf",
+   "bytes": 369524,
+   "rawBytes": 1437696,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/chamonix.sqlite.gz"
   },
   {
    "city": "chandigarh",
@@ -7529,7 +7546,7 @@
    "lines": 4663,
    "buildings": 120620,
    "source": "region-0.osm.pbf+region-0.osm.pbf",
-   "bytes": 2303454,
+   "bytes": 2303465,
    "rawBytes": 8118272,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/genevach.sqlite.gz"
   },
@@ -7937,7 +7954,7 @@
    "lines": 1794,
    "buildings": 116590,
    "source": "region-0.osm.pbf",
-   "bytes": 2544155,
+   "bytes": 2544167,
    "rawBytes": 9142272,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/grenoble.sqlite.gz"
   },
@@ -13207,7 +13224,7 @@
    "lines": 6299,
    "buildings": 255384,
    "source": "region-0.osm.pbf",
-   "bytes": 4731898,
+   "bytes": 4731924,
    "rawBytes": 16023552,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/lyon.sqlite.gz"
   },
@@ -23849,7 +23866,7 @@
    "lines": 2270,
    "buildings": 82387,
    "source": "region-0.osm.pbf",
-   "bytes": 749154,
+   "bytes": 749160,
    "rawBytes": 2719744,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/valence.sqlite.gz"
   },
