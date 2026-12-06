@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:13:11.326Z",
+ "generated": "2026-12-06T19:13:27.295Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1663,8 +1663,8 @@
    "places": 16105,
    "lines": 1616,
    "buildings": 805555,
-   "source": "region-5.osm.pbf",
-   "bytes": 2269313,
+   "source": "region-6.osm.pbf",
+   "bytes": 2269305,
    "rawBytes": 7229440,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/bali.sqlite.gz"
   },
@@ -4043,9 +4043,9 @@
    "places": 10109,
    "lines": 771,
    "buildings": 465857,
-   "source": "region-1.osm.pbf",
-   "bytes": 1265380,
-   "rawBytes": 4296704,
+   "source": "region-6.osm.pbf",
+   "bytes": 1266392,
+   "rawBytes": 4317184,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/canggu.sqlite.gz"
   },
   {
@@ -5658,8 +5658,8 @@
    "places": 11937,
    "lines": 1163,
    "buildings": 481356,
-   "source": "region-5.osm.pbf",
-   "bytes": 1509883,
+   "source": "region-6.osm.pbf",
+   "bytes": 1509914,
    "rawBytes": 5251072,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/denpasar.sqlite.gz"
   },
@@ -11353,8 +11353,8 @@
    "places": 1153,
    "lines": 314,
    "buildings": 127749,
-   "source": "region-5.osm.pbf",
-   "bytes": 268614,
+   "source": "region-6.osm.pbf",
+   "bytes": 268610,
    "rawBytes": 1015808,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kupang.sqlite.gz"
   },
@@ -11506,8 +11506,8 @@
    "places": 373,
    "lines": 89,
    "buildings": 3280,
-   "source": "region-1.osm.pbf",
-   "bytes": 80131,
+   "source": "region-6.osm.pbf",
+   "bytes": 80126,
    "rawBytes": 348160,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/labuanbajo.sqlite.gz"
   },
@@ -13495,8 +13495,8 @@
    "places": 4833,
    "lines": 434,
    "buildings": 273552,
-   "source": "region-5.osm.pbf",
-   "bytes": 618854,
+   "source": "region-6.osm.pbf",
+   "bytes": 618844,
    "rawBytes": 2244608,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/mataram.sqlite.gz"
   },
@@ -15773,8 +15773,8 @@
    "places": 847,
    "lines": 13,
    "buildings": 20161,
-   "source": "region-1.osm.pbf",
-   "bytes": 119503,
+   "source": "region-6.osm.pbf",
+   "bytes": 119489,
    "rawBytes": 454656,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nusapenida.sqlite.gz"
   },
@@ -22811,9 +22811,9 @@
    "places": 4027,
    "lines": 805,
    "buildings": 368188,
-   "source": "region-1.osm.pbf",
-   "bytes": 708355,
-   "rawBytes": 2404352,
+   "source": "region-6.osm.pbf",
+   "bytes": 708153,
+   "rawBytes": 2408448,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/ubud.sqlite.gz"
   },
   {
@@ -22913,9 +22913,9 @@
    "places": 2556,
    "lines": 301,
    "buildings": 77463,
-   "source": "region-1.osm.pbf",
-   "bytes": 362741,
-   "rawBytes": 1273856,
+   "source": "region-6.osm.pbf",
+   "bytes": 362875,
+   "rawBytes": 1277952,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/uluwatu.sqlite.gz"
   },
   {
