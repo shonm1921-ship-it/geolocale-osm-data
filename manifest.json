@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:35:09.491Z",
+ "generated": "2026-12-06T09:35:27.597Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -19662,13 +19662,13 @@
    "w": 114.2244,
    "n": 38.4074,
    "e": 114.7756,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 1165,
-   "lines": 4866,
-   "buildings": 6613,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1241,
+   "lines": 4897,
+   "buildings": 6662,
    "source": "region-3.osm.pbf",
-   "bytes": 639646,
-   "rawBytes": 2568192,
+   "bytes": 646348,
+   "rawBytes": 2584576,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/shijiazhuang.sqlite.gz"
   },
   {
@@ -20954,12 +20954,12 @@
    "w": 117.9975,
    "n": 40.0664,
    "e": 118.7885,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 3613,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 3616,
    "lines": 15905,
-   "buildings": 27629,
+   "buildings": 27631,
    "source": "region-3.osm.pbf+region-3.osm.pbf",
-   "bytes": 2064098,
+   "bytes": 2064335,
    "rawBytes": 8060928,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/tangshan.sqlite.gz"
   },
