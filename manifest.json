@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:59:58.187Z",
+ "generated": "2026-12-06T11:03:45.423Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -8102,12 +8102,12 @@
    "w": 30.9642,
    "n": -17.6899,
    "e": 31.1789,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 1532,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1533,
    "lines": 1103,
-   "buildings": 240161,
+   "buildings": 240160,
    "source": "region-4.osm.pbf",
-   "bytes": 600201,
+   "bytes": 600146,
    "rawBytes": 2129920,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/harare.sqlite.gz"
   },
