@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:07:48.246Z",
+ "generated": "2026-12-06T20:10:04.756Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1867,8 +1867,8 @@
    "places": 2735,
    "lines": 441,
    "buildings": 56153,
-   "source": "region-9.osm.pbf",
-   "bytes": 460581,
+   "source": "region-0.osm.pbf",
+   "bytes": 460539,
    "rawBytes": 1740800,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/banjaluka.sqlite.gz"
   },
@@ -6257,6 +6257,23 @@
    "bytes": 5104802,
    "rawBytes": 18481152,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/dublin.sqlite.gz"
+  },
+  {
+   "city": "dubrovnik",
+   "name": "Dubrovnik",
+   "country": "Croatia",
+   "s": 42.5756,
+   "w": 17.9787,
+   "n": 42.7377,
+   "e": 18.2177,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1491,
+   "lines": 223,
+   "buildings": 8876,
+   "source": "region-0.osm.pbf+region-0.osm.pbf",
+   "bytes": 196514,
+   "rawBytes": 708608,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/dubrovnik.sqlite.gz"
   },
   {
    "city": "duhok",
@@ -14634,8 +14651,8 @@
    "places": 2582,
    "lines": 478,
    "buildings": 19562,
-   "source": "region-9.osm.pbf",
-   "bytes": 336014,
+   "source": "region-0.osm.pbf",
+   "bytes": 336003,
    "rawBytes": 1191936,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/mostar.sqlite.gz"
   },
@@ -20227,8 +20244,8 @@
    "places": 3678,
    "lines": 772,
    "buildings": 85094,
-   "source": "region-9.osm.pbf",
-   "bytes": 655812,
+   "source": "region-0.osm.pbf",
+   "bytes": 655807,
    "rawBytes": 2318336,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/sarajevo.sqlite.gz"
   },
@@ -23355,8 +23372,8 @@
    "places": 796,
    "lines": 464,
    "buildings": 23572,
-   "source": "region-9.osm.pbf",
-   "bytes": 228790,
+   "source": "region-0.osm.pbf",
+   "bytes": 228781,
    "rawBytes": 860160,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/tuzla.sqlite.gz"
   },
