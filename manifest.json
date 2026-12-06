@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:28:09.753Z",
+ "generated": "2026-12-06T20:39:32.865Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2891,6 +2891,23 @@
    "bytes": 551410,
    "rawBytes": 2142208,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/blackpool.sqlite.gz"
+  },
+  {
+   "city": "bled",
+   "name": "Bled",
+   "country": "Slovenia",
+   "s": 46.2761,
+   "w": 13.9812,
+   "n": 46.4567,
+   "e": 14.2696,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1179,
+   "lines": 715,
+   "buildings": 25887,
+   "source": "region-0.osm.pbf+region-0.osm.pbf",
+   "bytes": 306639,
+   "rawBytes": 1122304,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/bled.sqlite.gz"
   },
   {
    "city": "blida",
@@ -7903,7 +7920,7 @@
    "lines": 4404,
    "buildings": 99139,
    "source": "region-0.osm.pbf",
-   "bytes": 1639720,
+   "bytes": 1639695,
    "rawBytes": 5967872,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/graz.sqlite.gz"
   },
@@ -8314,6 +8331,23 @@
    "bytes": 1147665,
    "rawBytes": 4128768,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/halle.sqlite.gz"
+  },
+  {
+   "city": "hallstatt",
+   "name": "Hallstatt",
+   "country": "Austria",
+   "s": 47.4836,
+   "w": 13.462,
+   "n": 47.6923,
+   "e": 13.8004,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1002,
+   "lines": 808,
+   "buildings": 18814,
+   "source": "region-0.osm.pbf",
+   "bytes": 279488,
+   "rawBytes": 1114112,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/hallstatt.sqlite.gz"
   },
   {
    "city": "hamadan",
@@ -9314,7 +9348,7 @@
    "lines": 2515,
    "buildings": 46370,
    "source": "region-0.osm.pbf",
-   "bytes": 1002393,
+   "bytes": 1002405,
    "rawBytes": 3764224,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/innsbruck.sqlite.gz"
   },
@@ -11082,7 +11116,7 @@
    "lines": 1984,
    "buildings": 59420,
    "source": "region-0.osm.pbf",
-   "bytes": 668670,
+   "bytes": 668668,
    "rawBytes": 2560000,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/klagenfurt.sqlite.gz"
   },
@@ -12629,7 +12663,7 @@
    "lines": 5711,
    "buildings": 109835,
    "source": "region-0.osm.pbf",
-   "bytes": 1603023,
+   "bytes": 1603029,
    "rawBytes": 5640192,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/linz.sqlite.gz"
   },
@@ -24189,7 +24223,7 @@
    "lines": 12358,
    "buildings": 261484,
    "source": "region-0.osm.pbf",
-   "bytes": 5669363,
+   "bytes": 5669351,
    "rawBytes": 20152320,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/vienna.sqlite.gz"
   },
@@ -24308,7 +24342,7 @@
    "lines": 2262,
    "buildings": 37570,
    "source": "region-0.osm.pbf",
-   "bytes": 529416,
+   "bytes": 529426,
    "rawBytes": 2023424,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/villach.sqlite.gz"
   },
