@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:05:56.820Z",
+ "generated": "2026-12-06T10:07:33.825Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -12811,12 +12811,12 @@
    "w": -86.3589,
    "n": 12.2224,
    "e": -86.1596,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 5922,
-   "lines": 1049,
-   "buildings": 26693,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 5923,
+   "lines": 1050,
+   "buildings": 28006,
    "source": "region-0.osm.pbf",
-   "bytes": 695210,
+   "bytes": 695824,
    "rawBytes": 2203648,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/managua.sqlite.gz"
   },
