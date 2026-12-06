@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:28:19.078Z",
+ "generated": "2026-12-06T10:29:26.584Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -9666,13 +9666,13 @@
    "w": -94.7568,
    "n": 39.1764,
    "e": -94.4772,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 70879,
-   "lines": 7108,
-   "buildings": 191554,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 70947,
+   "lines": 7117,
+   "buildings": 191625,
    "source": "region-2.osm.pbf+region-2.osm.pbf",
-   "bytes": 5292258,
-   "rawBytes": 21450752,
+   "bytes": 5302096,
+   "rawBytes": 21479424,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/kansascity.sqlite.gz"
   },
   {
