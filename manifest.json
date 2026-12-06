@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:38:12.801Z",
+ "generated": "2026-12-06T17:42:01.115Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -23189,6 +23189,23 @@
    "bytes": 347805,
    "rawBytes": 1396736,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/vungtau.sqlite.gz"
+  },
+  {
+   "city": "wadirum",
+   "name": "Wadi Rum",
+   "country": "Jordan",
+   "s": 29.3993,
+   "w": 35.2392,
+   "n": 29.7505,
+   "e": 35.5918,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 114,
+   "lines": 17,
+   "buildings": 942,
+   "source": "region-0.osm.pbf",
+   "bytes": 26859,
+   "rawBytes": 139264,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/wadirum.sqlite.gz"
   },
   {
    "city": "wakefield",
