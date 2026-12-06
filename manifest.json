@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:56:04.305Z",
+ "generated": "2026-12-06T17:56:52.976Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11935,6 +11935,23 @@
    "bytes": 326887,
    "rawBytes": 1273856,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/liepaja.sqlite.gz"
+  },
+  {
+   "city": "lijiang",
+   "name": "Lijiang",
+   "country": "China",
+   "s": 26.7591,
+   "w": 100.0714,
+   "n": 26.9852,
+   "e": 100.3282,
+   "osm_date": "2026-12-05T00:36:49Z",
+   "places": 687,
+   "lines": 784,
+   "buildings": 18533,
+   "source": "region-0.osm.pbf",
+   "bytes": 241457,
+   "rawBytes": 1015808,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/lijiang.sqlite.gz"
   },
   {
    "city": "lille",
