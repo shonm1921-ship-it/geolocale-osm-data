@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:52:36.566Z",
+ "generated": "2026-12-06T09:53:26.312Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -6844,12 +6844,12 @@
    "w": 7.7229,
    "n": 48.0752,
    "e": 7.9634,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 7524,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 7530,
    "lines": 2538,
-   "buildings": 99334,
+   "buildings": 99338,
    "source": "region-0.osm.pbf",
-   "bytes": 1137182,
+   "bytes": 1139129,
    "rawBytes": 4075520,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/freiburg.sqlite.gz"
   },
@@ -20291,13 +20291,13 @@
    "w": 7.6143,
    "n": 48.6788,
    "e": 7.8899,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 16809,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 16848,
    "lines": 4349,
-   "buildings": 170517,
+   "buildings": 170528,
    "source": "region-0.osm.pbf+region-0.osm.pbf",
-   "bytes": 2152193,
-   "rawBytes": 7872512,
+   "bytes": 2156492,
+   "rawBytes": 7892992,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/strasbourg.sqlite.gz"
   },
   {
