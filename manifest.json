@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:17:29.543Z",
+ "generated": "2026-12-06T20:22:34.824Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -12697,7 +12697,7 @@
    "lines": 2876,
    "buildings": 72478,
    "source": "region-0.osm.pbf",
-   "bytes": 1203478,
+   "bytes": 1203454,
    "rawBytes": 4411392,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/ljubljana.sqlite.gz"
   },
@@ -13700,7 +13700,7 @@
    "lines": 1153,
    "buildings": 42651,
    "source": "region-0.osm.pbf",
-   "bytes": 449659,
+   "bytes": 449662,
    "rawBytes": 1650688,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/maribor.sqlite.gz"
   },
@@ -23951,7 +23951,7 @@
    "lines": 616,
    "buildings": 22194,
    "source": "region-0.osm.pbf+region-0.osm.pbf",
-   "bytes": 213843,
+   "bytes": 213837,
    "rawBytes": 827392,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/varazdin.sqlite.gz"
   },
