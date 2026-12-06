@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:25:20.877Z",
+ "generated": "2026-12-06T12:25:36.680Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -5841,12 +5841,12 @@
    "w": 43.0512,
    "n": 11.6674,
    "e": 43.2338,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 602,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 603,
    "lines": 304,
-   "buildings": 129770,
+   "buildings": 129769,
    "source": "region-7.osm.pbf",
-   "bytes": 158648,
+   "bytes": 158681,
    "rawBytes": 618496,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/djibouti.sqlite.gz"
   },
