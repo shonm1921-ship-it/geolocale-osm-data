@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:11:28.360Z",
+ "generated": "2026-12-06T13:11:31.081Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -14545,12 +14545,12 @@
    "w": 108.2154,
    "n": 22.9029,
    "e": 108.5631,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 2890,
-   "lines": 3787,
-   "buildings": 6869,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2902,
+   "lines": 3789,
+   "buildings": 6900,
    "source": "region-6.osm.pbf",
-   "bytes": 682677,
+   "bytes": 683912,
    "rawBytes": 2576384,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/nanning.sqlite.gz"
   },
