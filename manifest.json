@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:47:57.866Z",
+ "generated": "2026-12-06T10:48:45.389Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -6266,13 +6266,13 @@
    "w": 5.3011,
    "n": 51.5324,
    "e": 5.6248,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 6204,
-   "lines": 4397,
-   "buildings": 347319,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 6206,
+   "lines": 4399,
+   "buildings": 347355,
    "source": "region-1.osm.pbf",
-   "bytes": 1505393,
-   "rawBytes": 5922816,
+   "bytes": 1506733,
+   "rawBytes": 5926912,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/eindhoven.sqlite.gz"
   },
   {
@@ -21600,13 +21600,13 @@
    "w": 4.8916,
    "n": 51.6474,
    "e": 5.2584,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 5051,
-   "lines": 5166,
-   "buildings": 251027,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 5054,
+   "lines": 5165,
+   "buildings": 251020,
    "source": "region-1.osm.pbf",
-   "bytes": 1481058,
-   "rawBytes": 5914624,
+   "bytes": 1481459,
+   "rawBytes": 5922816,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/tilburg.sqlite.gz"
   },
   {
