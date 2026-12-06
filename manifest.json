@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:29:35.819Z",
+ "generated": "2026-12-06T15:31:08.302Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -13576,13 +13576,13 @@
    "w": -80.3338,
    "n": 26.0234,
    "e": -80.0584,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 14770,
-   "lines": 11590,
-   "buildings": 378724,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 14783,
+   "lines": 11595,
+   "buildings": 378719,
    "source": "region-6.osm.pbf",
-   "bytes": 3062482,
-   "rawBytes": 11231232,
+   "bytes": 3065443,
+   "rawBytes": 11243520,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/miami.sqlite.gz"
   },
   {
@@ -15701,13 +15701,13 @@
    "w": -81.5687,
    "n": 28.6674,
    "e": -81.1983,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 21087,
-   "lines": 14853,
-   "buildings": 363079,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 21213,
+   "lines": 14856,
+   "buildings": 363116,
    "source": "region-6.osm.pbf",
-   "bytes": 4347054,
-   "rawBytes": 16699392,
+   "bytes": 4358526,
+   "rawBytes": 16740352,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/orlando.sqlite.gz"
   },
   {
@@ -20852,13 +20852,13 @@
    "w": -82.6003,
    "n": 28.1844,
    "e": -82.2757,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 6274,
-   "lines": 11543,
-   "buildings": 294624,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 6287,
+   "lines": 11542,
+   "buildings": 294626,
    "source": "region-6.osm.pbf",
-   "bytes": 2725929,
-   "rawBytes": 10756096,
+   "bytes": 2726302,
+   "rawBytes": 10764288,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/tampa.sqlite.gz"
   },
   {
