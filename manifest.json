@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:51:30.789Z",
+ "generated": "2026-12-06T13:54:13.275Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -23606,13 +23606,13 @@
    "w": 108.7975,
    "n": 34.4434,
    "e": 109.1215,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 6675,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 6689,
    "lines": 4079,
-   "buildings": 136797,
+   "buildings": 136809,
    "source": "region-7.osm.pbf",
-   "bytes": 1370180,
-   "rawBytes": 5603328,
+   "bytes": 1372872,
+   "rawBytes": 5615616,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/xian.sqlite.gz"
   },
   {
