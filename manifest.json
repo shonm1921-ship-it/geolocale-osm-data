@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:41:45.466Z",
+ "generated": "2026-12-06T19:41:55.866Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1803,6 +1803,23 @@
    "bytes": 1648034,
    "rawBytes": 6168576,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/bandungid.sqlite.gz"
+  },
+  {
+   "city": "banff",
+   "name": "Banff",
+   "country": "Canada",
+   "s": 51.0822,
+   "w": -115.8133,
+   "n": 51.3154,
+   "e": -115.3858,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 877,
+   "lines": 365,
+   "buildings": 2290,
+   "source": "region-8.osm.pbf+region-8.osm.pbf",
+   "bytes": 166637,
+   "rawBytes": 692224,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/banff.sqlite.gz"
   },
   {
    "city": "bangkok",
@@ -3959,7 +3976,7 @@
    "lines": 2954,
    "buildings": 268829,
    "source": "region-8.osm.pbf",
-   "bytes": 2789998,
+   "bytes": 2789899,
    "rawBytes": 10592256,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/calgary.sqlite.gz"
   },
@@ -6424,7 +6441,7 @@
    "lines": 4335,
    "buildings": 378204,
    "source": "region-8.osm.pbf",
-   "bytes": 3555175,
+   "bytes": 3555085,
    "rawBytes": 13639680,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/edmonton.sqlite.gz"
   },
