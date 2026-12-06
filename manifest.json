@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:19:23.517Z",
+ "generated": "2026-12-06T13:19:46.296Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11825,13 +11825,13 @@
    "w": 9.3769,
    "n": 0.4945,
    "e": 9.5674,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 1833,
-   "lines": 573,
-   "buildings": 120138,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1839,
+   "lines": 570,
+   "buildings": 125945,
    "source": "region-8.osm.pbf",
-   "bytes": 462947,
-   "rawBytes": 1773568,
+   "bytes": 467585,
+   "rawBytes": 1794048,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/libreville.sqlite.gz"
   },
   {
