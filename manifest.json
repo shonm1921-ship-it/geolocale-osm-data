@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:23:21.076Z",
+ "generated": "2026-12-06T09:23:31.808Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -14936,12 +14936,12 @@
    "w": -1.7735,
    "n": 55.0724,
    "e": -1.4576,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 9768,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 9773,
    "lines": 4199,
-   "buildings": 196197,
+   "buildings": 196198,
    "source": "region-4.osm.pbf+region-4.osm.pbf+region-4.osm.pbf",
-   "bytes": 1683938,
+   "bytes": 1684228,
    "rawBytes": 6246400,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/newcastle.sqlite.gz"
   },
