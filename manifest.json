@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:38:28.136Z",
+ "generated": "2026-12-06T15:47:10.986Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -5450,12 +5450,12 @@
    "w": 39.1405,
    "n": -6.6426,
    "e": 39.3748,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 34704,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 34709,
    "lines": 1010,
-   "buildings": 873981,
+   "buildings": 873987,
    "source": "region-9.osm.pbf",
-   "bytes": 3291881,
+   "bytes": 3292824,
    "rawBytes": 12689408,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/daressalaam.sqlite.gz"
   },
@@ -5875,13 +5875,13 @@
    "w": 35.6424,
    "n": -5.9656,
    "e": 36.0108,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 950,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 939,
    "lines": 256,
-   "buildings": 166991,
+   "buildings": 167404,
    "source": "region-9.osm.pbf",
-   "bytes": 365852,
-   "rawBytes": 1310720,
+   "bytes": 366161,
+   "rawBytes": 1318912,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/dodoma.sqlite.gz"
   },
   {
@@ -14188,13 +14188,13 @@
    "w": 32.8276,
    "n": -2.3926,
    "e": 33.0374,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 6596,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 6595,
    "lines": 189,
-   "buildings": 244641,
+   "buildings": 244620,
    "source": "region-9.osm.pbf",
-   "bytes": 790253,
-   "rawBytes": 3530752,
+   "bytes": 790853,
+   "rawBytes": 3534848,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/mwanza.sqlite.gz"
   },
   {
