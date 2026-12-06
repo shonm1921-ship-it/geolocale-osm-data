@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:08:28.667Z",
+ "generated": "2026-12-06T12:10:19.004Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -6164,12 +6164,12 @@
    "w": 19.3451,
    "n": 41.3807,
    "e": 19.5973,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 1829,
    "lines": 375,
-   "buildings": 50459,
+   "buildings": 50460,
    "source": "region-6.osm.pbf",
-   "bytes": 299602,
+   "bytes": 299614,
    "rawBytes": 1085440,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/durres.sqlite.gz"
   },
@@ -10057,12 +10057,12 @@
    "w": 19.8192,
    "n": 39.6932,
    "e": 20.0077,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 1594,
    "lines": 218,
    "buildings": 8408,
    "source": "region-6.osm.pbf+region-6.osm.pbf",
-   "bytes": 210279,
+   "bytes": 210282,
    "rawBytes": 765952,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/kerkyra.sqlite.gz"
   },
@@ -21651,13 +21651,13 @@
    "w": 19.673,
    "n": 41.3974,
    "e": 19.9397,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 7965,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 7969,
    "lines": 1593,
-   "buildings": 66971,
+   "buildings": 67081,
    "source": "region-6.osm.pbf",
-   "bytes": 1059446,
-   "rawBytes": 3715072,
+   "bytes": 1060178,
+   "rawBytes": 3719168,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/tirana.sqlite.gz"
   },
   {
