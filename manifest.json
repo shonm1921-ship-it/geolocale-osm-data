@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:20:58.094Z",
+ "generated": "2026-12-06T19:21:19.513Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -14311,8 +14311,8 @@
    "places": 6776,
    "lines": 1125,
    "buildings": 13767,
-   "source": "region-7.osm.pbf",
-   "bytes": 852143,
+   "source": "region-8.osm.pbf",
+   "bytes": 852104,
    "rawBytes": 3121152,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/montevideo.sqlite.gz"
   },
@@ -17949,9 +17949,9 @@
    "places": 1407,
    "lines": 227,
    "buildings": 3886,
-   "source": "region-1.osm.pbf",
-   "bytes": 190289,
-   "rawBytes": 712704,
+   "source": "region-8.osm.pbf",
+   "bytes": 190448,
+   "rawBytes": 716800,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/puntadeleste.sqlite.gz"
   },
   {
