@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:25:36.680Z",
+ "generated": "2026-12-06T12:25:43.346Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -4549,13 +4549,13 @@
    "w": -87.7973,
    "n": 42.0116,
    "e": -87.4995,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 24664,
-   "lines": 9585,
-   "buildings": 1486183,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 24701,
+   "lines": 9616,
+   "buildings": 1486245,
    "source": "region-2.osm.pbf+region-2.osm.pbf+region-2.osm.pbf",
-   "bytes": 3824971,
-   "rawBytes": 15745024,
+   "bytes": 3829864,
+   "rawBytes": 15761408,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/chicago.sqlite.gz"
   },
   {
