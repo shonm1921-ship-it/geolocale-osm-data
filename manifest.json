@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:28:47.672Z",
+ "generated": "2026-12-06T09:29:38.211Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -20767,13 +20767,13 @@
    "w": 112.3947,
    "n": 38.0074,
    "e": 112.6553,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 1243,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 1260,
    "lines": 3598,
-   "buildings": 8934,
+   "buildings": 8968,
    "source": "region-1.osm.pbf",
-   "bytes": 496027,
-   "rawBytes": 1875968,
+   "bytes": 497656,
+   "rawBytes": 1892352,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/taiyuan.sqlite.gz"
   },
   {
