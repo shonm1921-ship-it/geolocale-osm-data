@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:42:14.022Z",
+ "generated": "2026-12-06T13:42:52.457Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -4413,13 +4413,13 @@
    "w": 12.7973,
    "n": 50.9051,
    "e": 13.0511,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 6878,
-   "lines": 3222,
-   "buildings": 62148,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 6884,
+   "lines": 3224,
+   "buildings": 62071,
    "source": "region-7.osm.pbf",
-   "bytes": 1119687,
-   "rawBytes": 4096000,
+   "bytes": 1120848,
+   "rawBytes": 4104192,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/chemnitz.sqlite.gz"
   },
   {
@@ -5994,13 +5994,13 @@
    "w": 13.6026,
    "n": 51.1505,
    "e": 13.9272,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 21371,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 21379,
    "lines": 5069,
-   "buildings": 146213,
+   "buildings": 146214,
    "source": "region-7.osm.pbf",
-   "bytes": 2762163,
-   "rawBytes": 9756672,
+   "bytes": 2763134,
+   "rawBytes": 9760768,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/dresden.sqlite.gz"
   },
   {
@@ -11723,13 +11723,13 @@
    "w": 12.2251,
    "n": 51.4345,
    "e": 12.5073,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 19151,
-   "lines": 6059,
-   "buildings": 135475,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 19157,
+   "lines": 6067,
+   "buildings": 135481,
    "source": "region-7.osm.pbf",
-   "bytes": 2595600,
-   "rawBytes": 9383936,
+   "bytes": 2596757,
+   "rawBytes": 9396224,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/leipzig.sqlite.gz"
   },
   {
@@ -24235,13 +24235,13 @@
    "w": 12.3467,
    "n": 50.8106,
    "e": 12.6003,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 2426,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2429,
    "lines": 2348,
    "buildings": 49374,
    "source": "region-7.osm.pbf",
-   "bytes": 664021,
-   "rawBytes": 2478080,
+   "bytes": 664744,
+   "rawBytes": 2482176,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/zwickau.sqlite.gz"
   },
   {
