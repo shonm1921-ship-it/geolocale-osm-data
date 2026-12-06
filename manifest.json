@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T08:56:34.777Z",
+ "generated": "2026-12-06T08:57:31.785Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -20257,13 +20257,13 @@
    "w": -2.322,
    "n": 53.1244,
    "e": -1.9951,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 4158,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 4163,
    "lines": 4188,
-   "buildings": 73197,
+   "buildings": 73207,
    "source": "region-4.osm.pbf+region-4.osm.pbf",
-   "bytes": 1153977,
-   "rawBytes": 4390912,
+   "bytes": 1157474,
+   "rawBytes": 4407296,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/stoke.sqlite.gz"
   },
   {
