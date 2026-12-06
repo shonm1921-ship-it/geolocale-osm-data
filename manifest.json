@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:32:20.896Z",
+ "generated": "2026-12-06T10:32:27.056Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -7626,13 +7626,13 @@
    "w": -90.6176,
    "n": 14.7094,
    "e": -90.4074,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 8504,
-   "lines": 1837,
-   "buildings": 62460,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 8507,
+   "lines": 1858,
+   "buildings": 62464,
    "source": "region-2.osm.pbf",
-   "bytes": 1077322,
-   "rawBytes": 3866624,
+   "bytes": 1080850,
+   "rawBytes": 3878912,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/guatemalacity.sqlite.gz"
   },
   {
