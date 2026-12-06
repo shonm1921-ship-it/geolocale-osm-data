@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:31:08.302Z",
+ "generated": "2026-12-06T15:38:28.136Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -9547,12 +9547,12 @@
    "w": 32.4955,
    "n": 0.4234,
    "e": 32.6894,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 10542,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 10544,
    "lines": 1909,
-   "buildings": 722302,
+   "buildings": 722323,
    "source": "region-6.osm.pbf",
-   "bytes": 1449564,
+   "bytes": 1449374,
    "rawBytes": 5136384,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/kampala.sqlite.gz"
   },
