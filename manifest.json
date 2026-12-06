@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T14:45:53.840Z",
+ "generated": "2026-12-06T14:46:30.108Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11519,13 +11519,13 @@
    "w": -115.4094,
    "n": 36.3734,
    "e": -114.8436,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 18409,
-   "lines": 14198,
-   "buildings": 349034,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 19717,
+   "lines": 14194,
+   "buildings": 349053,
    "source": "region-6.osm.pbf",
-   "bytes": 3519498,
-   "rawBytes": 13643776,
+   "bytes": 3594825,
+   "rawBytes": 13938688,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/lasvegas.sqlite.gz"
   },
   {
