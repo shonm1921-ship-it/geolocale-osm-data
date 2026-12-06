@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:55:41.639Z",
+ "generated": "2026-12-06T12:56:27.984Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -20274,13 +20274,13 @@
    "w": 30.1155,
    "n": 60.0504,
    "e": 30.4954,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 51133,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 51124,
    "lines": 8238,
-   "buildings": 76299,
+   "buildings": 76305,
    "source": "region-4.osm.pbf",
-   "bytes": 6603577,
-   "rawBytes": 25227264,
+   "bytes": 6604103,
+   "rawBytes": 25239552,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-russia/stpetersburg.sqlite.gz"
   },
   {
