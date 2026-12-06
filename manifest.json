@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:53:13.752Z",
+ "generated": "2026-12-06T17:53:20.667Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -16389,6 +16389,23 @@
    "bytes": 428636,
    "rawBytes": 1613824,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/parnu.sqlite.gz"
+  },
+  {
+   "city": "paro",
+   "name": "Paro",
+   "country": "Bhutan",
+   "s": 27.3225,
+   "w": 89.2706,
+   "n": 27.5618,
+   "e": 89.583,
+   "osm_date": "2026-12-05T00:37:51Z",
+   "places": 530,
+   "lines": 90,
+   "buildings": 15664,
+   "source": "region-0.osm.pbf",
+   "bytes": 168330,
+   "rawBytes": 638976,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/paro.sqlite.gz"
   },
   {
    "city": "pathein",
