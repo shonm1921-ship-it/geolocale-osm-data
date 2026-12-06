@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:31:26.474Z",
+ "generated": "2026-12-06T19:32:40.047Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1765,8 +1765,8 @@
    "places": 2936,
    "lines": 1627,
    "buildings": 44429,
-   "source": "region-5.osm.pbf",
-   "bytes": 629149,
+   "source": "region-7.osm.pbf",
+   "bytes": 629159,
    "rawBytes": 2514944,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/bandarseribegawan.sqlite.gz"
   },
@@ -9160,8 +9160,8 @@
    "places": 2620,
    "lines": 2595,
    "buildings": 44937,
-   "source": "region-5.osm.pbf",
-   "bytes": 614958,
+   "source": "region-7.osm.pbf",
+   "bytes": 614969,
    "rawBytes": 2195456,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/ipoh.sqlite.gz"
   },
@@ -9653,8 +9653,8 @@
    "places": 8778,
    "lines": 10804,
    "buildings": 165125,
-   "source": "region-5.osm.pbf",
-   "bytes": 2013113,
+   "source": "region-7.osm.pbf",
+   "bytes": 2013150,
    "rawBytes": 7438336,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/johorbahru.sqlite.gz"
   },
@@ -11234,8 +11234,8 @@
    "places": 3397,
    "lines": 2269,
    "buildings": 21117,
-   "source": "region-5.osm.pbf",
-   "bytes": 594068,
+   "source": "region-7.osm.pbf",
+   "bytes": 594098,
    "rawBytes": 2322432,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kotakinabalu.sqlite.gz"
   },
@@ -11370,8 +11370,8 @@
    "places": 20368,
    "lines": 7662,
    "buildings": 388132,
-   "source": "region-5.osm.pbf",
-   "bytes": 3270970,
+   "source": "region-7.osm.pbf",
+   "bytes": 3271015,
    "rawBytes": 11988992,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kualalumpur.sqlite.gz"
   },
@@ -11387,8 +11387,8 @@
    "places": 2577,
    "lines": 1271,
    "buildings": 22751,
-   "source": "region-5.osm.pbf",
-   "bytes": 484776,
+   "source": "region-7.osm.pbf",
+   "bytes": 484796,
    "rawBytes": 1732608,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kuching.sqlite.gz"
   },
@@ -11748,6 +11748,23 @@
    "bytes": 324479,
    "rawBytes": 1236992,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/lampang.sqlite.gz"
+  },
+  {
+   "city": "langkawi",
+   "name": "Langkawi",
+   "country": "Malaysia",
+   "s": 6.2514,
+   "w": 99.669,
+   "n": 6.4716,
+   "e": 99.9279,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 901,
+   "lines": 371,
+   "buildings": 7132,
+   "source": "region-7.osm.pbf+region-7.osm.pbf",
+   "bytes": 179469,
+   "rawBytes": 655360,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/langkawi.sqlite.gz"
   },
   {
    "city": "lankaran",
@@ -13138,8 +13155,8 @@
    "places": 2218,
    "lines": 1624,
    "buildings": 9825,
-   "source": "region-5.osm.pbf",
-   "bytes": 441315,
+   "source": "region-7.osm.pbf",
+   "bytes": 441318,
    "rawBytes": 1597440,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/malacca.sqlite.gz"
   },
@@ -17065,8 +17082,8 @@
    "places": 5301,
    "lines": 3529,
    "buildings": 34099,
-   "source": "region-5.osm.pbf",
-   "bytes": 960156,
+   "source": "region-7.osm.pbf",
+   "bytes": 960173,
    "rawBytes": 3330048,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/penang.sqlite.gz"
   },
@@ -20176,8 +20193,8 @@
    "places": 960,
    "lines": 1503,
    "buildings": 6007,
-   "source": "region-5.osm.pbf",
-   "bytes": 296798,
+   "source": "region-7.osm.pbf",
+   "bytes": 296810,
    "rawBytes": 1187840,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/seremban.sqlite.gz"
   },
