@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T11:59:39.829Z",
+ "generated": "2026-12-06T12:02:10.602Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -15854,12 +15854,12 @@
    "w": 18.0677,
    "n": 49.9242,
    "e": 18.3993,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 6966,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 6965,
    "lines": 5120,
-   "buildings": 124406,
+   "buildings": 124415,
    "source": "region-1.osm.pbf",
-   "bytes": 1512942,
+   "bytes": 1513847,
    "rawBytes": 5505024,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/ostrava.sqlite.gz"
   },
