@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:15:42.534Z",
+ "generated": "2026-12-06T12:16:59.529Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -21481,12 +21481,12 @@
    "w": 89.5421,
    "n": 27.5827,
    "e": 89.7476,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 2479,
    "lines": 119,
    "buildings": 18548,
    "source": "region-6.osm.pbf",
-   "bytes": 303122,
+   "bytes": 303108,
    "rawBytes": 1048576,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/thimphu.sqlite.gz"
   },
