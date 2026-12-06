@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:26:58.900Z",
+ "generated": "2026-12-06T12:27:19.142Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -8119,12 +8119,12 @@
    "w": 126.4374,
    "n": 46.0474,
    "e": 126.7666,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 2929,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2924,
    "lines": 5206,
    "buildings": 23836,
    "source": "region-6.osm.pbf",
-   "bytes": 982877,
+   "bytes": 981875,
    "rawBytes": 3588096,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/harbin.sqlite.gz"
   },
