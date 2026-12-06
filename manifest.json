@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:22:53.024Z",
+ "generated": "2026-12-06T09:23:10.633Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -16908,13 +16908,13 @@
    "w": -72.4691,
    "n": 18.6618,
    "e": -72.2133,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 6989,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 6992,
    "lines": 441,
-   "buildings": 195187,
+   "buildings": 195217,
    "source": "region-2.osm.pbf",
-   "bytes": 925632,
-   "rawBytes": 3612672,
+   "bytes": 925822,
+   "rawBytes": 3616768,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/portauprince.sqlite.gz"
   },
   {
@@ -19033,13 +19033,13 @@
    "w": -70.0407,
    "n": 18.5704,
    "e": -69.813,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 8200,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 8207,
    "lines": 930,
-   "buildings": 38633,
+   "buildings": 38662,
    "source": "region-2.osm.pbf",
-   "bytes": 997489,
-   "rawBytes": 3448832,
+   "bytes": 999467,
+   "rawBytes": 3452928,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/santodomingo.sqlite.gz"
   },
   {
