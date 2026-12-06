@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:45:13.671Z",
+ "generated": "2026-12-06T17:48:25.505Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -10915,6 +10915,23 @@
    "bytes": 594068,
    "rawBytes": 2322432,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kotakinabalu.sqlite.gz"
+  },
+  {
+   "city": "kotor",
+   "name": "Kotor",
+   "country": "Montenegro",
+   "s": 42.3222,
+   "w": 18.5629,
+   "n": 42.5824,
+   "e": 19.0159,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 2328,
+   "lines": 724,
+   "buildings": 22045,
+   "source": "region-0.osm.pbf",
+   "bytes": 385848,
+   "rawBytes": 1331200,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/kotor.sqlite.gz"
   },
   {
    "city": "kozhikode",
