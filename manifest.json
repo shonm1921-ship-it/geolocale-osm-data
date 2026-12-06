@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:09:32.174Z",
+ "generated": "2026-12-06T19:09:40.314Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -5284,8 +5284,8 @@
    "places": 7406,
    "lines": 553,
    "buildings": 47030,
-   "source": "region-7.osm.pbf",
-   "bytes": 886375,
+   "source": "region-3.osm.pbf",
+   "bytes": 886304,
    "rawBytes": 2854912,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/cuenca.sqlite.gz"
   },
@@ -7749,8 +7749,8 @@
    "places": 10241,
    "lines": 1909,
    "buildings": 26661,
-   "source": "region-7.osm.pbf",
-   "bytes": 1202843,
+   "source": "region-3.osm.pbf",
+   "bytes": 1202788,
    "rawBytes": 4038656,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/guayaquil.sqlite.gz"
   },
@@ -17660,8 +17660,8 @@
    "places": 556,
    "lines": 53,
    "buildings": 4571,
-   "source": "region-0.osm.pbf",
-   "bytes": 74763,
+   "source": "region-3.osm.pbf",
+   "bytes": 74828,
    "rawBytes": 299008,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/puertoayora.sqlite.gz"
   },
@@ -17915,8 +17915,8 @@
    "places": 14964,
    "lines": 2290,
    "buildings": 108333,
-   "source": "region-7.osm.pbf",
-   "bytes": 1688069,
+   "source": "region-3.osm.pbf",
+   "bytes": 1688012,
    "rawBytes": 5304320,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/quito.sqlite.gz"
   },
