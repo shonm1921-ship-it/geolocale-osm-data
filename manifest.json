@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:20:22.064Z",
+ "generated": "2026-12-06T19:20:58.094Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -10322,6 +10322,23 @@
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kermanshah.sqlite.gz"
   },
   {
+   "city": "keywest",
+   "name": "Key West",
+   "country": "USA",
+   "s": 24.4818,
+   "w": -81.8807,
+   "n": 24.6347,
+   "e": -81.6649,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 793,
+   "lines": 299,
+   "buildings": 12658,
+   "source": "region-3.osm.pbf",
+   "bytes": 143820,
+   "rawBytes": 557056,
+   "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/keywest.sqlite.gz"
+  },
+  {
    "city": "kfarsaba",
    "name": "Kfar Saba",
    "country": "Israel",
@@ -13954,8 +13971,8 @@
    "places": 14783,
    "lines": 11595,
    "buildings": 378719,
-   "source": "region-6.osm.pbf",
-   "bytes": 3065443,
+   "source": "region-3.osm.pbf",
+   "bytes": 3065430,
    "rawBytes": 11243520,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/miami.sqlite.gz"
   },
@@ -16232,8 +16249,8 @@
    "places": 21213,
    "lines": 14856,
    "buildings": 363116,
-   "source": "region-6.osm.pbf",
-   "bytes": 4358526,
+   "source": "region-3.osm.pbf",
+   "bytes": 4358524,
    "rawBytes": 16740352,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/orlando.sqlite.gz"
   },
@@ -21519,8 +21536,8 @@
    "places": 6287,
    "lines": 11542,
    "buildings": 294626,
-   "source": "region-6.osm.pbf",
-   "bytes": 2726302,
+   "source": "region-3.osm.pbf",
+   "bytes": 2726291,
    "rawBytes": 10764288,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/tampa.sqlite.gz"
   },
