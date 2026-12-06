@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T08:58:52.702Z",
+ "generated": "2026-12-06T08:59:20.111Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -16058,12 +16058,12 @@
    "w": 105.71,
    "n": 15.2134,
    "e": 105.9048,
-   "osm_date": "2026-11-28T21:20:38Z",
-   "places": 703,
+   "osm_date": "2026-12-05T21:22:02Z",
+   "places": 704,
    "lines": 452,
    "buildings": 24312,
    "source": "region-5.osm.pbf",
-   "bytes": 190220,
+   "bytes": 190276,
    "rawBytes": 712704,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/pakse.sqlite.gz"
   },
@@ -22892,12 +22892,12 @@
    "w": 102.4942,
    "n": 18.0554,
    "e": 102.7508,
-   "osm_date": "2026-11-28T21:20:38Z",
+   "osm_date": "2026-12-05T21:22:02Z",
    "places": 4438,
    "lines": 2217,
-   "buildings": 22680,
+   "buildings": 22890,
    "source": "region-5.osm.pbf+region-5.osm.pbf",
-   "bytes": 745961,
+   "bytes": 746701,
    "rawBytes": 2654208,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/vientiane.sqlite.gz"
   },
