@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:09:36.698Z",
+ "generated": "2026-12-13T16:09:52.066Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -6249,13 +6249,13 @@
    "w": 9.9614,
    "n": 59.862,
    "e": 10.3398,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 2205,
    "lines": 1470,
-   "buildings": 54134,
-   "source": "region-7.osm.pbf",
-   "bytes": 568819,
-   "rawBytes": 2088960,
+   "buildings": 54135,
+   "source": "region-3.osm.pbf",
+   "bytes": 569485,
+   "rawBytes": 2093056,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/drammen.sqlite.gz"
   },
   {
@@ -7167,12 +7167,12 @@
    "w": 10.7365,
    "n": 59.2705,
    "e": 11.085,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 2274,
    "lines": 877,
    "buildings": 57491,
-   "source": "region-7.osm.pbf",
-   "bytes": 434770,
+   "source": "region-3.osm.pbf",
+   "bytes": 434772,
    "rawBytes": 1695744,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/fredrikstad.sqlite.gz"
   },
@@ -16738,13 +16738,13 @@
    "w": 10.5471,
    "n": 60.0164,
    "e": 10.8994,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 13920,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 13967,
    "lines": 4088,
-   "buildings": 147372,
-   "source": "region-7.osm.pbf",
-   "bytes": 2040657,
-   "rawBytes": 6844416,
+   "buildings": 147388,
+   "source": "region-3.osm.pbf",
+   "bytes": 2043859,
+   "rawBytes": 6860800,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/oslo.sqlite.gz"
   },
   {
