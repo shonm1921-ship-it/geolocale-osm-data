@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T15:29:31.508Z",
+ "generated": "2026-12-13T15:29:54.472Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -25000,12 +25000,12 @@
    "w": 101.4861,
    "n": 36.7174,
    "e": 101.9839,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 515,
    "lines": 1736,
    "buildings": 3903,
    "source": "region-0.osm.pbf",
-   "bytes": 256513,
+   "bytes": 256515,
    "rawBytes": 999424,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/xining.sqlite.gz"
   },
