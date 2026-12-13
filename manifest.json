@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T15:00:22.271Z",
+ "generated": "2026-12-13T15:01:37.943Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2832,13 +2832,13 @@
    "w": 74.4581,
    "n": 43.004,
    "e": 74.7239,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 6095,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 6089,
    "lines": 1398,
-   "buildings": 146836,
-   "source": "region-3.osm.pbf",
-   "bytes": 1020710,
-   "rawBytes": 3731456,
+   "buildings": 146939,
+   "source": "region-5.osm.pbf",
+   "bytes": 1020853,
+   "rawBytes": 3727360,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/bishkek.sqlite.gz"
   },
   {
@@ -9632,11 +9632,11 @@
    "w": 72.8628,
    "n": 41.0344,
    "e": 73.0902,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 686,
    "lines": 187,
    "buildings": 13400,
-   "source": "region-3.osm.pbf",
+   "source": "region-5.osm.pbf",
    "bytes": 135846,
    "rawBytes": 540672,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/jalalabad.sqlite.gz"
@@ -16704,12 +16704,12 @@
    "w": 72.6965,
    "n": 40.6117,
    "e": 72.8965,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 1015,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 1014,
    "lines": 345,
-   "buildings": 9924,
-   "source": "region-3.osm.pbf+region-3.osm.pbf",
-   "bytes": 191267,
+   "buildings": 9932,
+   "source": "region-5.osm.pbf+region-5.osm.pbf",
+   "bytes": 191289,
    "rawBytes": 684032,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/osh.sqlite.gz"
   },
