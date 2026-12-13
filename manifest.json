@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T15:21:52.089Z",
+ "generated": "2026-12-13T15:23:10.452Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -9122,13 +9122,13 @@
    "w": -0.4802,
    "n": 53.8424,
    "e": -0.2011,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 2352,
-   "lines": 1734,
-   "buildings": 110520,
-   "source": "region-1.osm.pbf+region-1.osm.pbf",
-   "bytes": 634102,
-   "rawBytes": 2416640,
+   "lines": 1737,
+   "buildings": 111296,
+   "source": "region-4.osm.pbf+region-4.osm.pbf",
+   "bytes": 636304,
+   "rawBytes": 2428928,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/hull.sqlite.gz"
   },
   {
