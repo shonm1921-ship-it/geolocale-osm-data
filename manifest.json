@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T14:49:39.036Z",
+ "generated": "2026-12-13T14:49:59.157Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -4991,13 +4991,13 @@
    "w": -66.3506,
    "n": -17.2976,
    "e": -65.9694,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 9659,
-   "lines": 5038,
-   "buildings": 129984,
-   "source": "region-9.osm.pbf",
-   "bytes": 1627811,
-   "rawBytes": 6135808,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 9662,
+   "lines": 5040,
+   "buildings": 129985,
+   "source": "region-3.osm.pbf",
+   "bytes": 1628589,
+   "rawBytes": 6139904,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/cochabamba.sqlite.gz"
   },
   {
@@ -12080,13 +12080,13 @@
    "w": -68.2333,
    "n": -16.4223,
    "e": -68.0016,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 13245,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 13276,
    "lines": 2001,
-   "buildings": 34711,
-   "source": "region-9.osm.pbf",
-   "bytes": 1455323,
-   "rawBytes": 4837376,
+   "buildings": 34721,
+   "source": "region-3.osm.pbf",
+   "bytes": 1457143,
+   "rawBytes": 4849664,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/lapaz.sqlite.gz"
   },
   {
@@ -20155,13 +20155,13 @@
    "w": -63.3108,
    "n": -17.6826,
    "e": -63.0592,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 7799,
-   "lines": 1706,
-   "buildings": 21875,
-   "source": "region-9.osm.pbf",
-   "bytes": 958134,
-   "rawBytes": 3334144,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 7813,
+   "lines": 1717,
+   "buildings": 21877,
+   "source": "region-3.osm.pbf",
+   "bytes": 958907,
+   "rawBytes": 3342336,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/santacruz.sqlite.gz"
   },
   {
