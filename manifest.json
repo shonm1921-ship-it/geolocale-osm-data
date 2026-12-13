@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T15:29:54.472Z",
+ "generated": "2026-12-13T15:30:15.244Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -3461,13 +3461,13 @@
    "w": -2.7291,
    "n": 51.5444,
    "e": -2.4749,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 13679,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 13684,
    "lines": 4245,
-   "buildings": 304535,
+   "buildings": 304550,
    "source": "region-4.osm.pbf+region-4.osm.pbf+region-4.osm.pbf+region-4.osm.pbf",
-   "bytes": 1956792,
-   "rawBytes": 7102464,
+   "bytes": 1956097,
+   "rawBytes": 7098368,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/bristol.sqlite.gz"
   },
   {
