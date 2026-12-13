@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T19:02:39.469Z",
+ "generated": "2026-12-13T19:02:47.209Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11519,13 +11519,13 @@
    "w": 18.5629,
    "n": 42.5824,
    "e": 19.0159,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 2328,
-   "lines": 724,
-   "buildings": 22045,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 2330,
+   "lines": 725,
+   "buildings": 22069,
    "source": "region-7.osm.pbf",
-   "bytes": 385804,
-   "rawBytes": 1331200,
+   "bytes": 385770,
+   "rawBytes": 1327104,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/kotor.sqlite.gz"
   },
   {
@@ -17843,13 +17843,13 @@
    "w": 19.1326,
    "n": 42.5234,
    "e": 19.3727,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 1472,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 1484,
    "lines": 1276,
-   "buildings": 50651,
+   "buildings": 50663,
    "source": "region-7.osm.pbf",
-   "bytes": 438794,
-   "rawBytes": 1699840,
+   "bytes": 439963,
+   "rawBytes": 1708032,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/podgorica.sqlite.gz"
   },
   {
