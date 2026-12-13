@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T14:25:29.044Z",
+ "generated": "2026-12-13T14:25:32.984Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11366,12 +11366,12 @@
    "w": 158.0921,
    "n": 7.0574,
    "e": 158.3779,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 186,
    "lines": 40,
    "buildings": 9845,
-   "source": "region-9.osm.pbf",
-   "bytes": 76046,
+   "source": "region-5.osm.pbf",
+   "bytes": 76044,
    "rawBytes": 323584,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/kolonia.sqlite.gz"
   },
