@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T18:28:48.967Z",
+ "generated": "2026-12-13T18:29:14.894Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -20597,13 +20597,13 @@
    "w": 140.7642,
    "n": 38.3924,
    "e": 141.0425,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 15532,
-   "lines": 3543,
-   "buildings": 389375,
-   "source": "region-7.osm.pbf",
-   "bytes": 2496552,
-   "rawBytes": 9273344,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 15533,
+   "lines": 3559,
+   "buildings": 389866,
+   "source": "region-0.osm.pbf",
+   "bytes": 2499673,
+   "rawBytes": 9285632,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/sendai.sqlite.gz"
   },
   {
