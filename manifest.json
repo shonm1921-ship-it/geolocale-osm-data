@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:12:47.648Z",
+ "generated": "2026-12-13T16:16:09.130Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11587,13 +11587,13 @@
    "w": 19.8081,
    "n": 50.1463,
    "e": 20.1201,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 43633,
-   "lines": 4990,
-   "buildings": 166138,
-   "source": "region-9.osm.pbf",
-   "bytes": 4228089,
-   "rawBytes": 14798848,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 43788,
+   "lines": 5000,
+   "buildings": 166159,
+   "source": "region-4.osm.pbf",
+   "bytes": 4244767,
+   "rawBytes": 14852096,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/krakow.sqlite.gz"
   },
   {
@@ -22365,12 +22365,12 @@
    "w": 20.8173,
    "n": 50.0934,
    "e": 21.1061,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 2535,
    "lines": 1372,
    "buildings": 64608,
-   "source": "region-9.osm.pbf",
-   "bytes": 600361,
+   "source": "region-4.osm.pbf",
+   "bytes": 600374,
    "rawBytes": 2248704,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/tarnow.sqlite.gz"
   },
