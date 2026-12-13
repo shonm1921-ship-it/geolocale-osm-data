@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:41:08.071Z",
+ "generated": "2026-12-13T16:44:06.353Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -23300,12 +23300,12 @@
    "w": 10.2068,
    "n": 63.5134,
    "e": 10.5966,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 8535,
-   "lines": 1078,
-   "buildings": 70557,
-   "source": "region-1.osm.pbf",
-   "bytes": 927276,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 8546,
+   "lines": 1079,
+   "buildings": 70581,
+   "source": "region-4.osm.pbf",
+   "bytes": 927530,
    "rawBytes": 3321856,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/trondheim.sqlite.gz"
   },
