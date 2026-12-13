@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T18:09:56.000Z",
+ "generated": "2026-12-13T18:10:17.019Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -5161,12 +5161,12 @@
    "w": -13.7803,
    "n": 9.7086,
    "e": -13.5101,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 2526,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 2528,
    "lines": 364,
    "buildings": 289380,
-   "source": "region-4.osm.pbf",
-   "bytes": 405767,
+   "source": "region-1.osm.pbf",
+   "bytes": 405897,
    "rawBytes": 1396736,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/conakry.sqlite.gz"
   },
