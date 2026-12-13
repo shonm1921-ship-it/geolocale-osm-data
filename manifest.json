@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T15:53:33.285Z",
+ "generated": "2026-12-13T15:53:41.162Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -78,12 +78,12 @@
    "w": -4.1446,
    "n": 5.4497,
    "e": -3.8223,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 18910,
-   "lines": 1119,
-   "buildings": 335932,
-   "source": "region-8.osm.pbf",
-   "bytes": 1990026,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 18913,
+   "lines": 1117,
+   "buildings": 335722,
+   "source": "region-0.osm.pbf",
+   "bytes": 1990446,
    "rawBytes": 6393856,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/abidjan.sqlite.gz"
   },
@@ -3189,12 +3189,12 @@
    "w": -5.118,
    "n": 7.7887,
    "e": -4.9442,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 2532,
    "lines": 141,
    "buildings": 140019,
-   "source": "region-8.osm.pbf",
-   "bytes": 365329,
+   "source": "region-0.osm.pbf",
+   "bytes": 365295,
    "rawBytes": 1318912,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/bouake.sqlite.gz"
   },
