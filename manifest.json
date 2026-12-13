@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T18:46:39.975Z",
+ "generated": "2026-12-13T18:46:56.097Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -13151,12 +13151,12 @@
    "w": 28.1981,
    "n": -15.3028,
    "e": 28.4389,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 5541,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 5543,
    "lines": 664,
-   "buildings": 425183,
-   "source": "region-0.osm.pbf",
-   "bytes": 921769,
+   "buildings": 425185,
+   "source": "region-6.osm.pbf",
+   "bytes": 922480,
    "rawBytes": 3358720,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/lusaka.sqlite.gz"
   },
