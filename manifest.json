@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:29:55.344Z",
+ "generated": "2026-12-13T16:30:38.802Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -12811,13 +12811,13 @@
    "w": 19.2957,
    "n": 51.869,
    "e": 19.6289,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 13265,
-   "lines": 4544,
-   "buildings": 185577,
-   "source": "region-1.osm.pbf",
-   "bytes": 2112412,
-   "rawBytes": 7122944,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 13344,
+   "lines": 4552,
+   "buildings": 185569,
+   "source": "region-5.osm.pbf",
+   "bytes": 2117238,
+   "rawBytes": 7139328,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/lodz.sqlite.gz"
   },
   {
