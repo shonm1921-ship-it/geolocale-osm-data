@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T22:31:13.936Z",
+ "generated": "2026-12-13T22:31:24.948Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -14375,13 +14375,13 @@
    "w": -88.0992,
    "n": 43.1374,
    "e": -87.7947,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 9395,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 9396,
    "lines": 5612,
-   "buildings": 384934,
-   "source": "region-2.osm.pbf",
-   "bytes": 1884018,
-   "rawBytes": 7450624,
+   "buildings": 384930,
+   "source": "region-9.osm.pbf",
+   "bytes": 1883618,
+   "rawBytes": 7454720,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/milwaukee.sqlite.gz"
   },
   {
