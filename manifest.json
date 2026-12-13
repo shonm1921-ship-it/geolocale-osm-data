@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T14:43:40.093Z",
+ "generated": "2026-12-13T14:44:01.774Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -5892,13 +5892,13 @@
    "w": -1.6552,
    "n": 52.9994,
    "e": -1.3159,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 4039,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 4045,
    "lines": 2991,
-   "buildings": 101598,
+   "buildings": 101612,
    "source": "region-4.osm.pbf+region-4.osm.pbf+region-4.osm.pbf",
-   "bytes": 1068572,
-   "rawBytes": 3989504,
+   "bytes": 1069218,
+   "rawBytes": 3993600,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/derby.sqlite.gz"
   },
   {
@@ -20818,12 +20818,12 @@
    "w": -1.6212,
    "n": 53.4824,
    "e": -1.3,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 9159,
-   "lines": 4383,
-   "buildings": 197672,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 9161,
+   "lines": 4384,
+   "buildings": 197762,
    "source": "region-4.osm.pbf+region-4.osm.pbf",
-   "bytes": 1641187,
+   "bytes": 1641352,
    "rawBytes": 6070272,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/sheffield.sqlite.gz"
   },
