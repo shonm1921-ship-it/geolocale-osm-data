@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T15:24:58.058Z",
+ "generated": "2026-12-13T15:26:33.040Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -16466,13 +16466,13 @@
    "w": -96.2296,
    "n": 41.3491,
    "e": -95.8384,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 27232,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 27245,
    "lines": 5045,
-   "buildings": 218083,
-   "source": "region-6.osm.pbf+region-6.osm.pbf",
-   "bytes": 2793297,
-   "rawBytes": 10539008,
+   "buildings": 220024,
+   "source": "region-3.osm.pbf+region-3.osm.pbf",
+   "bytes": 2802762,
+   "rawBytes": 10563584,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/omaha.sqlite.gz"
   },
   {
