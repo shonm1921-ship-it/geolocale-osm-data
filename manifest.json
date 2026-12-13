@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T19:01:40.662Z",
+ "generated": "2026-12-13T19:02:39.469Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -8952,13 +8952,13 @@
    "w": 114.0562,
    "n": 22.4044,
    "e": 114.2888,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 15075,
-   "lines": 7984,
-   "buildings": 56209,
-   "source": "region-9.osm.pbf",
-   "bytes": 2667194,
-   "rawBytes": 10051584,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 15088,
+   "lines": 8002,
+   "buildings": 56271,
+   "source": "region-8.osm.pbf",
+   "bytes": 2671519,
+   "rawBytes": 10088448,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/hongkong.sqlite.gz"
   },
   {
