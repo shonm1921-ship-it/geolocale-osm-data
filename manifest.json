@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T14:23:47.882Z",
+ "generated": "2026-12-13T14:23:58.554Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -12828,13 +12828,13 @@
    "w": -2.573,
    "n": 42.5386,
    "e": -2.3195,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 4987,
-   "lines": 1292,
-   "buildings": 10752,
-   "source": "region-2.osm.pbf+region-2.osm.pbf+region-2.osm.pbf",
-   "bytes": 562279,
-   "rawBytes": 1929216,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 4980,
+   "lines": 1296,
+   "buildings": 10751,
+   "source": "region-3.osm.pbf+region-3.osm.pbf+region-3.osm.pbf",
+   "bytes": 560771,
+   "rawBytes": 1925120,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/logrono.sqlite.gz"
   },
   {
@@ -17078,12 +17078,12 @@
    "w": -1.7509,
    "n": 42.8956,
    "e": -1.5396,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 9285,
    "lines": 1043,
    "buildings": 16195,
-   "source": "region-2.osm.pbf",
-   "bytes": 897838,
+   "source": "region-3.osm.pbf",
+   "bytes": 898080,
    "rawBytes": 3207168,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/pamplona.sqlite.gz"
   },
