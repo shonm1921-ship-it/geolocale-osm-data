@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T15:44:30.144Z",
+ "generated": "2026-12-13T15:45:15.404Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -17248,7 +17248,7 @@
    "w": 24.3563,
    "n": 58.4682,
    "e": 24.6311,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 3941,
    "lines": 724,
    "buildings": 23246,
@@ -22093,13 +22093,13 @@
    "w": 24.555,
    "n": 59.5354,
    "e": 24.9705,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 31502,
-   "lines": 2741,
-   "buildings": 91203,
+   "lines": 2747,
+   "buildings": 91207,
    "source": "region-5.osm.pbf",
-   "bytes": 2766820,
-   "rawBytes": 10211328,
+   "bytes": 2769316,
+   "rawBytes": 10227712,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/tallinn.sqlite.gz"
   },
   {
@@ -22399,12 +22399,12 @@
    "w": 26.5563,
    "n": 58.4634,
    "e": 26.8894,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 2351,
    "lines": 1600,
-   "buildings": 39997,
+   "buildings": 40019,
    "source": "region-5.osm.pbf",
-   "bytes": 537951,
+   "bytes": 537975,
    "rawBytes": 1961984,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/tartu.sqlite.gz"
   },
