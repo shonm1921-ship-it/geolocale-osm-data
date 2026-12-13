@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T14:25:23.846Z",
+ "generated": "2026-12-13T14:25:29.044Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -4464,13 +4464,13 @@
    "w": 112.8086,
    "n": 28.3274,
    "e": 113.2964,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 3716,
-   "lines": 7503,
-   "buildings": 38457,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 3747,
+   "lines": 7516,
+   "buildings": 38521,
    "source": "region-3.osm.pbf",
-   "bytes": 1315757,
-   "rawBytes": 5070848,
+   "bytes": 1322056,
+   "rawBytes": 5091328,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/changsha.sqlite.gz"
   },
   {
@@ -25544,12 +25544,12 @@
    "w": 110.3819,
    "n": 29.2594,
    "e": 110.6096,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 176,
    "lines": 751,
    "buildings": 1207,
    "source": "region-3.osm.pbf",
-   "bytes": 134352,
+   "bytes": 134350,
    "rawBytes": 577536,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/zhangjiajie.sqlite.gz"
   },
