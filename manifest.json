@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T19:19:08.240Z",
+ "generated": "2026-12-13T19:20:27.833Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -6470,13 +6470,13 @@
    "w": 68.6538,
    "n": 38.6774,
    "e": 68.9112,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 3834,
-   "lines": 882,
-   "buildings": 70929,
-   "source": "region-4.osm.pbf",
-   "bytes": 582879,
-   "rawBytes": 2105344,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 3829,
+   "lines": 910,
+   "buildings": 70915,
+   "source": "region-7.osm.pbf",
+   "bytes": 584451,
+   "rawBytes": 2113536,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/dushanbe.sqlite.gz"
   },
   {
@@ -10771,12 +10771,12 @@
    "w": 69.5181,
    "n": 40.3624,
    "e": 69.7533,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 848,
    "lines": 560,
-   "buildings": 28468,
-   "source": "region-4.osm.pbf",
-   "bytes": 215774,
+   "buildings": 28469,
+   "source": "region-7.osm.pbf",
+   "bytes": 215776,
    "rawBytes": 811008,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/khujand.sqlite.gz"
   },
