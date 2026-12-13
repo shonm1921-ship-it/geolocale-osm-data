@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T14:28:36.879Z",
+ "generated": "2026-12-13T14:29:05.562Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -22824,13 +22824,13 @@
    "w": 116.9232,
    "n": 39.2254,
    "e": 117.7938,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 4781,
-   "lines": 12967,
-   "buildings": 45987,
-   "source": "region-3.osm.pbf",
-   "bytes": 2060239,
-   "rawBytes": 7831552,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 4783,
+   "lines": 12978,
+   "buildings": 46007,
+   "source": "region-4.osm.pbf",
+   "bytes": 2062620,
+   "rawBytes": 7852032,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/tianjin.sqlite.gz"
   },
   {
