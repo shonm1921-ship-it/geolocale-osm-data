@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T17:16:54.302Z",
+ "generated": "2026-12-13T17:19:34.838Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -3614,13 +3614,13 @@
    "w": -78.9751,
    "n": 43.019,
    "e": -78.7335,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 6581,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 6614,
    "lines": 3622,
-   "buildings": 95141,
+   "buildings": 95195,
    "source": "region-3.osm.pbf+region-3.osm.pbf",
-   "bytes": 1113546,
-   "rawBytes": 4182016,
+   "bytes": 1118564,
+   "rawBytes": 4202496,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/buffalo.sqlite.gz"
   },
   {
@@ -15854,13 +15854,13 @@
    "w": -74.1002,
    "n": 40.8753,
    "e": -73.8414,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 59485,
-   "lines": 14210,
-   "buildings": 659221,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 59523,
+   "lines": 14222,
+   "buildings": 659212,
    "source": "region-3.osm.pbf+region-3.osm.pbf",
-   "bytes": 8113012,
-   "rawBytes": 29835264,
+   "bytes": 8117184,
+   "rawBytes": 29851648,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/newyork.sqlite.gz"
   },
   {
@@ -19254,13 +19254,13 @@
    "w": -77.7204,
    "n": 43.3174,
    "e": -77.4896,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 3161,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 3163,
    "lines": 3075,
-   "buildings": 25903,
+   "buildings": 26034,
    "source": "region-3.osm.pbf",
-   "bytes": 795036,
-   "rawBytes": 3133440,
+   "bytes": 795505,
+   "rawBytes": 3145728,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/rochester.sqlite.gz"
   },
   {
