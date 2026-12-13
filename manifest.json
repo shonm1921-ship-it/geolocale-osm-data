@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T17:04:58.752Z",
+ "generated": "2026-12-13T17:06:54.265Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -8425,13 +8425,13 @@
    "w": 9.6976,
    "n": 53.6614,
    "e": 10.1254,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 44986,
-   "lines": 10568,
-   "buildings": 269243,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 45002,
+   "lines": 10574,
+   "buildings": 269506,
    "source": "region-1.osm.pbf+region-1.osm.pbf+region-1.osm.pbf",
-   "bytes": 5803785,
-   "rawBytes": 20496384,
+   "bytes": 5812593,
+   "rawBytes": 20529152,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/hamburg.sqlite.gz"
   },
   {
