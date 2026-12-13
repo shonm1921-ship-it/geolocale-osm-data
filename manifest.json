@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:00:04.452Z",
+ "generated": "2026-12-13T16:01:12.130Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -14443,12 +14443,12 @@
    "w": -109.754,
    "n": 38.6443,
    "e": -109.3685,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 395,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 396,
    "lines": 156,
    "buildings": 3690,
    "source": "region-4.osm.pbf",
-   "bytes": 91930,
+   "bytes": 92018,
    "rawBytes": 372736,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/moab.sqlite.gz"
   },
@@ -19781,13 +19781,13 @@
    "w": -111.9879,
    "n": 40.8464,
    "e": -111.7211,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 13100,
-   "lines": 5813,
-   "buildings": 254918,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 13133,
+   "lines": 5820,
+   "buildings": 255375,
    "source": "region-4.osm.pbf",
-   "bytes": 2232584,
-   "rawBytes": 9068544,
+   "bytes": 2236666,
+   "rawBytes": 9080832,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/saltlakecity.sqlite.gz"
   },
   {
