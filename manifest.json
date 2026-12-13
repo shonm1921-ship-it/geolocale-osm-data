@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T19:18:56.789Z",
+ "generated": "2026-12-13T19:19:08.240Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -7286,12 +7286,12 @@
    "w": 119.055,
    "n": 26.2174,
    "e": 119.598,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 2608,
    "lines": 6168,
    "buildings": 11378,
-   "source": "region-1.osm.pbf",
-   "bytes": 1099904,
+   "source": "region-8.osm.pbf",
+   "bytes": 1099893,
    "rawBytes": 4251648,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/fuzhou.sqlite.gz"
   },
