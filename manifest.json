@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T17:48:03.535Z",
+ "generated": "2026-12-13T17:48:18.044Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -20342,13 +20342,13 @@
    "w": 141.1838,
    "n": 43.1554,
    "e": 141.5652,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 14598,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 14788,
    "lines": 3459,
-   "buildings": 533669,
-   "source": "region-7.osm.pbf",
-   "bytes": 2651945,
-   "rawBytes": 11456512,
+   "buildings": 533675,
+   "source": "region-5.osm.pbf",
+   "bytes": 2667305,
+   "rawBytes": 11534336,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/sapporo.sqlite.gz"
   },
   {
