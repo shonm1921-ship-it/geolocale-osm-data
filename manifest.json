@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T15:01:37.943Z",
+ "generated": "2026-12-13T15:03:49.626Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -5909,13 +5909,13 @@
    "w": -93.8011,
    "n": 41.6962,
    "e": -93.519,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 10454,
-   "lines": 2485,
-   "buildings": 35358,
-   "source": "region-6.osm.pbf",
-   "bytes": 1253879,
-   "rawBytes": 4907008,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 10457,
+   "lines": 2488,
+   "buildings": 35359,
+   "source": "region-3.osm.pbf",
+   "bytes": 1255056,
+   "rawBytes": 4915200,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/desmoines.sqlite.gz"
   },
   {
