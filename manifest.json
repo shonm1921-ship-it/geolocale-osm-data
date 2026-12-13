@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T14:21:14.346Z",
+ "generated": "2026-12-13T14:22:19.733Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2747,13 +2747,13 @@
    "w": -3.1065,
    "n": 43.3904,
    "e": -2.8211,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 14657,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 14679,
    "lines": 3066,
-   "buildings": 43155,
-   "source": "region-2.osm.pbf",
-   "bytes": 1803428,
-   "rawBytes": 6082560,
+   "buildings": 43165,
+   "source": "region-3.osm.pbf",
+   "bytes": 1806712,
+   "rawBytes": 6090752,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/bilbao.sqlite.gz"
   },
   {
@@ -20138,13 +20138,13 @@
    "w": -2.1051,
    "n": 43.3943,
    "e": -1.8605,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 7915,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 7938,
    "lines": 1009,
    "buildings": 17448,
-   "source": "region-2.osm.pbf",
-   "bytes": 876127,
-   "rawBytes": 3080192,
+   "source": "region-3.osm.pbf",
+   "bytes": 877356,
+   "rawBytes": 3092480,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/sansebastian.sqlite.gz"
   },
   {
@@ -24456,13 +24456,13 @@
    "w": -2.7969,
    "n": 42.9274,
    "e": -2.5588,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 3874,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 3878,
    "lines": 1061,
    "buildings": 13808,
-   "source": "region-2.osm.pbf",
-   "bytes": 505812,
-   "rawBytes": 1757184,
+   "source": "region-3.osm.pbf",
+   "bytes": 506350,
+   "rawBytes": 1761280,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/vitoria.sqlite.gz"
   },
   {
