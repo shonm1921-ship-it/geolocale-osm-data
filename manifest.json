@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T19:00:35.577Z",
+ "generated": "2026-12-13T19:01:24.886Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -14647,13 +14647,13 @@
    "w": -56.2892,
    "n": -34.8176,
    "e": -55.9708,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 6776,
-   "lines": 1125,
-   "buildings": 13767,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 6782,
+   "lines": 1126,
+   "buildings": 13780,
    "source": "region-8.osm.pbf",
-   "bytes": 852104,
-   "rawBytes": 3121152,
+   "bytes": 853517,
+   "rawBytes": 3125248,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/montevideo.sqlite.gz"
   },
   {
@@ -18387,12 +18387,12 @@
    "w": -55.1223,
    "n": -34.7941,
    "e": -54.7792,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 1407,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 1408,
    "lines": 227,
    "buildings": 3886,
    "source": "region-8.osm.pbf",
-   "bytes": 190448,
+   "bytes": 190509,
    "rawBytes": 716800,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/puntadeleste.sqlite.gz"
   },
