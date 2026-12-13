@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T15:26:33.040Z",
+ "generated": "2026-12-13T15:28:43.582Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -5042,13 +5042,13 @@
    "w": 7.2468,
    "n": 48.1497,
    "e": 7.4611,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 1862,
-   "lines": 1099,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 1864,
+   "lines": 1098,
    "buildings": 54418,
    "source": "region-0.osm.pbf",
-   "bytes": 408533,
-   "rawBytes": 1441792,
+   "bytes": 409111,
+   "rawBytes": 1445888,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/colmar.sqlite.gz"
   },
   {
@@ -14851,12 +14851,12 @@
    "w": 7.2226,
    "n": 47.8384,
    "e": 7.4447,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 11518,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 11523,
    "lines": 2285,
-   "buildings": 160086,
+   "buildings": 160085,
    "source": "region-0.osm.pbf",
-   "bytes": 1212272,
+   "bytes": 1212862,
    "rawBytes": 4411392,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/mulhouse.sqlite.gz"
   },
