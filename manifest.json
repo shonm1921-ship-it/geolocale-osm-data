@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:53:20.195Z",
+ "generated": "2026-12-13T20:56:43.879Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2305,12 +2305,12 @@
    "w": -48.5701,
    "n": -1.2376,
    "e": -48.3776,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 3152,
-   "lines": 1229,
+   "lines": 1230,
    "buildings": 186583,
    "source": "region-8.osm.pbf",
-   "bytes": 552215,
+   "bytes": 552332,
    "rawBytes": 1933312,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/belem.sqlite.gz"
   },
@@ -13576,12 +13576,12 @@
    "w": -60.1655,
    "n": -2.9625,
    "e": -59.9226,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 3703,
-   "lines": 731,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 3710,
+   "lines": 735,
    "buildings": 45998,
    "source": "region-8.osm.pbf",
-   "bytes": 482968,
+   "bytes": 483674,
    "rawBytes": 1634304,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/manaus.sqlite.gz"
   },
