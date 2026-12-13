@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T17:26:45.203Z",
+ "generated": "2026-12-13T17:28:03.724Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -17554,13 +17554,13 @@
    "w": -75.3119,
    "n": 40.0944,
    "e": -75.0411,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 16904,
-   "lines": 10753,
-   "buildings": 539182,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 16912,
+   "lines": 10760,
+   "buildings": 539560,
    "source": "region-3.osm.pbf+region-3.osm.pbf",
-   "bytes": 2949943,
-   "rawBytes": 11833344,
+   "bytes": 2953087,
+   "rawBytes": 11853824,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/philadelphia.sqlite.gz"
   },
   {
@@ -17707,12 +17707,12 @@
    "w": -80.0995,
    "n": 40.5324,
    "e": -79.8345,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 6474,
-   "lines": 4409,
-   "buildings": 265528,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 6475,
+   "lines": 4411,
+   "buildings": 265525,
    "source": "region-3.osm.pbf",
-   "bytes": 1514161,
+   "bytes": 1514620,
    "rawBytes": 5906432,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/pittsburgh.sqlite.gz"
   },
