@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T14:28:24.397Z",
+ "generated": "2026-12-13T14:28:36.879Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -12369,13 +12369,13 @@
    "w": -1.265,
    "n": 52.7154,
    "e": -0.9613,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 3895,
-   "lines": 2780,
-   "buildings": 57146,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 3947,
+   "lines": 2787,
+   "buildings": 57946,
    "source": "region-4.osm.pbf",
-   "bytes": 872918,
-   "rawBytes": 3325952,
+   "bytes": 876518,
+   "rawBytes": 3350528,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/leicester.sqlite.gz"
   },
   {
