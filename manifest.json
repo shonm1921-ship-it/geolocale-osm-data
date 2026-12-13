@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T18:29:14.894Z",
+ "generated": "2026-12-13T18:30:37.962Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -13712,12 +13712,12 @@
    "w": 32.4701,
    "n": -25.8287,
    "e": 32.7246,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 4798,
    "lines": 983,
    "buildings": 305471,
-   "source": "region-4.osm.pbf",
-   "bytes": 657652,
+   "source": "region-1.osm.pbf",
+   "bytes": 657905,
    "rawBytes": 2269184,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/maputo.sqlite.gz"
   },
