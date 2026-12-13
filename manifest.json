@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:56:06.456Z",
+ "generated": "2026-12-13T16:57:16.826Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -10686,13 +10686,13 @@
    "w": 134.8984,
    "n": 48.5774,
    "e": 135.2216,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 2800,
-   "lines": 2512,
-   "buildings": 77452,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 2802,
+   "lines": 2538,
+   "buildings": 77512,
    "source": "region-4.osm.pbf",
-   "bytes": 849982,
-   "rawBytes": 3477504,
+   "bytes": 853731,
+   "rawBytes": 3485696,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-russia/khabarovsk.sqlite.gz"
   },
   {
@@ -24473,12 +24473,12 @@
    "w": 131.7777,
    "n": 43.2774,
    "e": 132.0323,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 4751,
    "lines": 1529,
-   "buildings": 50865,
+   "buildings": 50841,
    "source": "region-4.osm.pbf",
-   "bytes": 790400,
+   "bytes": 790636,
    "rawBytes": 3043328,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-russia/vladivostok.sqlite.gz"
   },
