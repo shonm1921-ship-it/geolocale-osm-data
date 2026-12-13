@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T14:34:31.992Z",
+ "generated": "2026-12-13T14:35:17.970Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2203,13 +2203,13 @@
    "w": 116.2291,
    "n": 40.0604,
    "e": 116.5703,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 14909,
-   "lines": 8668,
-   "buildings": 65675,
-   "source": "region-0.osm.pbf",
-   "bytes": 2574156,
-   "rawBytes": 9142272,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 14929,
+   "lines": 8676,
+   "buildings": 65726,
+   "source": "region-3.osm.pbf",
+   "bytes": 2576088,
+   "rawBytes": 9138176,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/beijing.sqlite.gz"
   },
   {
