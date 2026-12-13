@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T15:57:34.895Z",
+ "generated": "2026-12-13T15:58:05.087Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -12165,13 +12165,13 @@
    "w": -15.5215,
    "n": 28.2197,
    "e": -15.3393,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 8128,
-   "lines": 1483,
-   "buildings": 23407,
-   "source": "region-9.osm.pbf",
-   "bytes": 776442,
-   "rawBytes": 2605056,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 8152,
+   "lines": 1484,
+   "buildings": 23422,
+   "source": "region-5.osm.pbf",
+   "bytes": 780538,
+   "rawBytes": 2617344,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/laspalmas.sqlite.gz"
   },
   {
