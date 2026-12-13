@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T17:22:33.848Z",
+ "generated": "2026-12-13T17:26:45.203Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1336,13 +1336,13 @@
    "w": -84.4921,
    "n": 33.9064,
    "e": -84.2149,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 7052,
-   "lines": 4680,
-   "buildings": 252925,
-   "source": "region-0.osm.pbf",
-   "bytes": 1976447,
-   "rawBytes": 7417856,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 7048,
+   "lines": 4682,
+   "buildings": 252945,
+   "source": "region-4.osm.pbf",
+   "bytes": 1977108,
+   "rawBytes": 7413760,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/atlanta.sqlite.gz"
   },
   {
