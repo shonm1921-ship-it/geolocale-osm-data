@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T18:13:49.156Z",
+ "generated": "2026-12-13T18:15:48.040Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2815,12 +2815,12 @@
    "w": -86.9508,
    "n": 33.5892,
    "e": -86.6972,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 2435,
+   "osm_date": "2026-12-12T21:21:21Z",
+   "places": 2436,
    "lines": 2860,
-   "buildings": 23766,
+   "buildings": 23767,
    "source": "region-1.osm.pbf",
-   "bytes": 667346,
+   "bytes": 667827,
    "rawBytes": 2719744,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/birminghamus.sqlite.gz"
   },
