@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T21:59:01.756Z",
+ "generated": "2026-12-13T21:59:48.563Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -15684,13 +15684,13 @@
    "w": 14.9611,
    "n": 12.2174,
    "e": 15.1589,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 1759,
    "lines": 434,
-   "buildings": 511846,
-   "source": "region-4.osm.pbf+region-4.osm.pbf",
-   "bytes": 495582,
-   "rawBytes": 1855488,
+   "buildings": 516132,
+   "source": "region-7.osm.pbf+region-7.osm.pbf",
+   "bytes": 495639,
+   "rawBytes": 1859584,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/ndjamena.sqlite.gz"
   },
   {
