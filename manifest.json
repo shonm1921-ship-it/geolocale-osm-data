@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T14:18:55.222Z",
+ "generated": "2026-12-13T14:19:05.537Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -13406,11 +13406,11 @@
    "w": 8.7045,
    "n": 3.8374,
    "e": 8.8725,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 316,
    "lines": 160,
    "buildings": 5553,
-   "source": "region-8.osm.pbf",
+   "source": "region-0.osm.pbf",
    "bytes": 78418,
    "rawBytes": 311296,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/malabo.sqlite.gz"
