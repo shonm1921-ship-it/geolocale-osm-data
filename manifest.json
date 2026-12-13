@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T18:26:06.993Z",
+ "generated": "2026-12-13T18:27:17.097Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -7252,12 +7252,12 @@
    "w": 179.0019,
    "n": -8.4206,
    "e": 179.2881,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-12T21:21:21Z",
    "places": 74,
    "lines": 10,
    "buildings": 1865,
-   "source": "region-0.osm.pbf",
-   "bytes": 16110,
+   "source": "region-8.osm.pbf",
+   "bytes": 16108,
    "rawBytes": 106496,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/funafuti.sqlite.gz"
   },
