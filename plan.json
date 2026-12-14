@@ -188,11 +188,11 @@
    "city": "athens",
    "name": "Athens",
    "country": "Greece",
-   "s": 37.7946,
+   "s": 37.7466,
    "w": 23.5715,
    "n": 38.1414,
    "e": 23.8965,
-   "centres": 11,
+   "centres": 20,
    "regions": [
     "greece"
    ],
@@ -17503,11 +17503,11 @@
    "city": "heraklion",
    "name": "Heraklion",
    "country": "Greece",
-   "s": 35.262,
-   "w": 25.0368,
+   "s": 35.2312,
+   "w": 24.9927,
    "n": 35.4095,
-   "e": 25.2405,
-   "centres": 4,
+   "e": 25.2426,
+   "centres": 6,
    "regions": [
     "greece"
    ],
@@ -20378,11 +20378,11 @@
    "city": "corfu",
    "name": "Corfu",
    "country": "Greece",
-   "s": 39.5032,
-   "w": 19.7656,
-   "n": 39.7269,
-   "e": 20.2705,
-   "centres": 11,
+   "s": 39.3156,
+   "w": 19.6142,
+   "n": 39.8611,
+   "e": 20.2025,
+   "centres": 15,
    "regions": [
     "greece",
     "albania"
@@ -20858,10 +20858,10 @@
    "city": "mykonos",
    "name": "Mykonos",
    "country": "Greece",
-   "s": 37.3589,
-   "w": 25.2224,
-   "n": 37.5314,
-   "e": 25.4276,
+   "s": 37.3427,
+   "w": 25.2258,
+   "n": 37.5377,
+   "e": 25.5055,
    "centres": 11,
    "regions": [
     "greece"
@@ -20900,10 +20900,10 @@
    "city": "naxos",
    "name": "Naxos",
    "country": "Greece",
-   "s": 36.9884,
-   "w": 25.1233,
-   "n": 37.1909,
-   "e": 25.5226,
+   "s": 36.9506,
+   "w": 25.2669,
+   "n": 37.1855,
+   "e": 25.6041,
    "centres": 11,
    "regions": [
     "greece"
@@ -21110,11 +21110,11 @@
    "city": "rhodes",
    "name": "Rhodes",
    "country": "Greece",
-   "s": 36.1481,
-   "w": 27.7543,
-   "n": 36.6807,
-   "e": 28.3111,
-   "centres": 11,
+   "s": 35.9981,
+   "w": 27.9741,
+   "n": 36.5111,
+   "e": 28.3208,
+   "centres": 12,
    "regions": [
     "greece",
     "turkey"
@@ -21195,10 +21195,10 @@
    "city": "santorini",
    "name": "Santorini",
    "country": "Greece",
-   "s": 36.3088,
-   "w": 25.3446,
-   "n": 36.5026,
-   "e": 25.569,
+   "s": 36.2896,
+   "w": 25.292,
+   "n": 36.5296,
+   "e": 25.5643,
    "centres": 11,
    "regions": [
     "greece"
@@ -21350,11 +21350,11 @@
    "city": "zakynthos",
    "name": "Zakynthos",
    "country": "Greece",
-   "s": 37.6736,
-   "w": 20.746,
-   "n": 37.883,
-   "e": 21.0325,
-   "centres": 11,
+   "s": 37.5937,
+   "w": 20.6825,
+   "n": 37.9101,
+   "e": 21.0679,
+   "centres": 8,
    "regions": [
     "greece"
    ],
@@ -21402,6 +21402,916 @@
     "hunan"
    ],
    "continent": "asia"
+  },
+  {
+   "city": "aegina",
+   "name": "Aegina",
+   "country": "Greece",
+   "s": 37.6254,
+   "w": 23.3384,
+   "n": 37.8357,
+   "e": 23.5671,
+   "centres": 6,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "agiosnikolaos",
+   "name": "Agios Nikolaos",
+   "country": "Greece",
+   "s": 35.1182,
+   "w": 25.6251,
+   "n": 35.272,
+   "e": 25.8035,
+   "centres": 6,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "agrinio",
+   "name": "Agrinio",
+   "country": "Greece",
+   "s": 38.545,
+   "w": 21.3143,
+   "n": 38.7026,
+   "e": 21.5074,
+   "centres": 4,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "aigio",
+   "name": "Aigio",
+   "country": "Greece",
+   "s": 38.1723,
+   "w": 21.9916,
+   "n": 38.3318,
+   "e": 22.1949,
+   "centres": 6,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "amfissa",
+   "name": "Amfissa",
+   "country": "Greece",
+   "s": 38.4419,
+   "w": 22.2923,
+   "n": 38.6162,
+   "e": 22.5049,
+   "centres": 3,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "argos",
+   "name": "Argos",
+   "country": "Greece",
+   "s": 37.5655,
+   "w": 22.6331,
+   "n": 37.7111,
+   "e": 22.8219,
+   "centres": 6,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "arta",
+   "name": "Arta",
+   "country": "Greece",
+   "s": 39.0851,
+   "w": 20.875,
+   "n": 39.2403,
+   "e": 21.1031,
+   "centres": 4,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "chalkida",
+   "name": "Chalkida",
+   "country": "Greece",
+   "s": 38.391,
+   "w": 23.4951,
+   "n": 38.5382,
+   "e": 23.6887,
+   "centres": 6,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "chios",
+   "name": "Chios",
+   "country": "Greece",
+   "s": 38.2341,
+   "w": 26.0105,
+   "n": 38.4772,
+   "e": 26.2379,
+   "centres": 6,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "corinth",
+   "name": "Corinth",
+   "country": "Greece",
+   "s": 37.8299,
+   "w": 22.7976,
+   "n": 38.0135,
+   "e": 23.0434,
+   "centres": 6,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "delphi",
+   "name": "Delphi",
+   "country": "Greece",
+   "s": 38.407,
+   "w": 22.3832,
+   "n": 38.5471,
+   "e": 22.5801,
+   "centres": 2,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "edessa",
+   "name": "Edessa",
+   "country": "Greece",
+   "s": 40.7335,
+   "w": 21.9613,
+   "n": 40.8816,
+   "e": 22.155,
+   "centres": 3,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "florina",
+   "name": "Florina",
+   "country": "Greece",
+   "s": 40.6964,
+   "w": 21.3178,
+   "n": 40.8564,
+   "e": 21.5055,
+   "centres": 4,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "giannitsa",
+   "name": "Giannitsa",
+   "country": "Greece",
+   "s": 40.7197,
+   "w": 22.3147,
+   "n": 40.8697,
+   "e": 22.5105,
+   "centres": 5,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "grevena",
+   "name": "Grevena",
+   "country": "Greece",
+   "s": 39.9966,
+   "w": 21.3064,
+   "n": 40.1862,
+   "e": 21.5155,
+   "centres": 3,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "hydra",
+   "name": "Hydra",
+   "country": "Greece",
+   "s": 37.2753,
+   "w": 23.3614,
+   "n": 37.4205,
+   "e": 23.5676,
+   "centres": 4,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "ierapetra",
+   "name": "Ierapetra",
+   "country": "Greece",
+   "s": 34.9407,
+   "w": 25.6108,
+   "n": 35.1004,
+   "e": 25.8349,
+   "centres": 4,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "igoumenitsa",
+   "name": "Igoumenitsa",
+   "country": "Greece",
+   "s": 39.4059,
+   "w": 20.1528,
+   "n": 39.592,
+   "e": 20.3627,
+   "centres": 6,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "ios",
+   "name": "Ios",
+   "country": "Greece",
+   "s": 36.6472,
+   "w": 25.1913,
+   "n": 36.8529,
+   "e": 25.4082,
+   "centres": 5,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "ithaca",
+   "name": "Ithaca (Vathy)",
+   "country": "Greece",
+   "s": 38.2803,
+   "w": 20.6169,
+   "n": 38.4519,
+   "e": 20.8276,
+   "centres": 5,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "kalambaka",
+   "name": "Kalambaka (Meteora)",
+   "country": "Greece",
+   "s": 39.6243,
+   "w": 21.4931,
+   "n": 39.7842,
+   "e": 21.7185,
+   "centres": 4,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "kalymnos",
+   "name": "Kalymnos",
+   "country": "Greece",
+   "s": 36.8842,
+   "w": 26.8487,
+   "n": 37.0643,
+   "e": 27.0948,
+   "centres": 6,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "karditsa",
+   "name": "Karditsa",
+   "country": "Greece",
+   "s": 39.2756,
+   "w": 21.812,
+   "n": 39.4591,
+   "e": 22.0286,
+   "centres": 4,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "karpathos",
+   "name": "Karpathos",
+   "country": "Greece",
+   "s": 35.4093,
+   "w": 27.0377,
+   "n": 35.6166,
+   "e": 27.2955,
+   "centres": 5,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "karystos",
+   "name": "Karystos",
+   "country": "Greece",
+   "s": 37.9385,
+   "w": 24.316,
+   "n": 38.0829,
+   "e": 24.5295,
+   "centres": 4,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "kassandra",
+   "name": "Kassandra (Halkidiki)",
+   "country": "Greece",
+   "s": 39.9315,
+   "w": 23.2734,
+   "n": 40.1663,
+   "e": 23.5353,
+   "centres": 6,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "kastoria",
+   "name": "Kastoria",
+   "country": "Greece",
+   "s": 40.4381,
+   "w": 21.1521,
+   "n": 40.5922,
+   "e": 21.3603,
+   "centres": 5,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "kefalonia",
+   "name": "Kefalonia (Argostoli)",
+   "country": "Greece",
+   "s": 38.0484,
+   "w": 20.3531,
+   "n": 38.2676,
+   "e": 20.6422,
+   "centres": 7,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "kilkis",
+   "name": "Kilkis",
+   "country": "Greece",
+   "s": 40.8907,
+   "w": 22.7693,
+   "n": 41.0938,
+   "e": 22.9783,
+   "centres": 4,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "kos",
+   "name": "Kos",
+   "country": "Greece",
+   "s": 36.7785,
+   "w": 27.0989,
+   "n": 36.9766,
+   "e": 27.4269,
+   "centres": 9,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "kozani",
+   "name": "Kozani",
+   "country": "Greece",
+   "s": 40.2298,
+   "w": 21.697,
+   "n": 40.3766,
+   "e": 21.8872,
+   "centres": 6,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "lefkada",
+   "name": "Lefkada",
+   "country": "Greece",
+   "s": 38.7018,
+   "w": 20.5256,
+   "n": 38.9173,
+   "e": 20.8302,
+   "centres": 7,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "lemnos",
+   "name": "Lemnos (Myrina)",
+   "country": "Greece",
+   "s": 39.7881,
+   "w": 24.9729,
+   "n": 39.9486,
+   "e": 25.1743,
+   "centres": 5,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "livadeia",
+   "name": "Livadeia",
+   "country": "Greece",
+   "s": 38.3627,
+   "w": 22.7763,
+   "n": 38.5229,
+   "e": 23.0054,
+   "centres": 3,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "loutraki",
+   "name": "Loutraki",
+   "country": "Greece",
+   "s": 37.8482,
+   "w": 22.8923,
+   "n": 38.0886,
+   "e": 23.1091,
+   "centres": 5,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "messolonghi",
+   "name": "Messolonghi",
+   "country": "Greece",
+   "s": 38.2614,
+   "w": 21.3323,
+   "n": 38.4543,
+   "e": 21.5235,
+   "centres": 4,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "milos",
+   "name": "Milos",
+   "country": "Greece",
+   "s": 36.6333,
+   "w": 24.339,
+   "n": 36.83,
+   "e": 24.6102,
+   "centres": 7,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "monemvasia",
+   "name": "Monemvasia (Gefyra)",
+   "country": "Greece",
+   "s": 36.6191,
+   "w": 22.9392,
+   "n": 36.7854,
+   "e": 23.1395,
+   "centres": 4,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "mytilene",
+   "name": "Mytilene (Lesbos)",
+   "country": "Greece",
+   "s": 39.0201,
+   "w": 26.4622,
+   "n": 39.1798,
+   "e": 26.6521,
+   "centres": 7,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "nafpaktos",
+   "name": "Nafpaktos",
+   "country": "Greece",
+   "s": 38.3222,
+   "w": 21.7195,
+   "n": 38.4635,
+   "e": 21.9252,
+   "centres": 6,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "nafplio",
+   "name": "Nafplio",
+   "country": "Greece",
+   "s": 37.4744,
+   "w": 22.711,
+   "n": 37.6531,
+   "e": 22.9111,
+   "centres": 7,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "naousa",
+   "name": "Naousa",
+   "country": "Greece",
+   "s": 40.5517,
+   "w": 21.9571,
+   "n": 40.7203,
+   "e": 22.1687,
+   "centres": 3,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "orestiada",
+   "name": "Orestiada",
+   "country": "Greece",
+   "s": 41.4257,
+   "w": 26.4141,
+   "n": 41.6056,
+   "e": 26.6229,
+   "centres": 3,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "parga",
+   "name": "Parga",
+   "country": "Greece",
+   "s": 39.2157,
+   "w": 20.2673,
+   "n": 39.3664,
+   "e": 20.4914,
+   "centres": 5,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "paros",
+   "name": "Paros",
+   "country": "Greece",
+   "s": 36.9309,
+   "w": 25.0169,
+   "n": 37.1909,
+   "e": 25.3427,
+   "centres": 10,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "patmos",
+   "name": "Patmos",
+   "country": "Greece",
+   "s": 37.2369,
+   "w": 26.4584,
+   "n": 37.4201,
+   "e": 26.6466,
+   "centres": 4,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "paxos",
+   "name": "Paxos (Gaios)",
+   "country": "Greece",
+   "s": 39.1201,
+   "w": 20.0757,
+   "n": 39.2783,
+   "e": 20.2843,
+   "centres": 5,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "polygyros",
+   "name": "Polygyros",
+   "country": "Greece",
+   "s": 40.3087,
+   "w": 23.354,
+   "n": 40.4525,
+   "e": 23.5379,
+   "centres": 3,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "preveza",
+   "name": "Preveza",
+   "country": "Greece",
+   "s": 38.8809,
+   "w": 20.6372,
+   "n": 39.0417,
+   "e": 20.8528,
+   "centres": 4,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "ptolemaida",
+   "name": "Ptolemaida",
+   "country": "Greece",
+   "s": 40.4209,
+   "w": 21.5926,
+   "n": 40.6287,
+   "e": 21.7993,
+   "centres": 3,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "pyrgos",
+   "name": "Pyrgos",
+   "country": "Greece",
+   "s": 37.5901,
+   "w": 21.3231,
+   "n": 37.7509,
+   "e": 21.5243,
+   "centres": 5,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "rethymno",
+   "name": "Rethymno",
+   "country": "Greece",
+   "s": 35.292,
+   "w": 24.384,
+   "n": 35.4365,
+   "e": 24.5843,
+   "centres": 7,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "samos",
+   "name": "Samos",
+   "country": "Greece",
+   "s": 37.6229,
+   "w": 26.8063,
+   "n": 37.8459,
+   "e": 27.067,
+   "centres": 6,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "sithonia",
+   "name": "Sithonia (Neos Marmaras)",
+   "country": "Greece",
+   "s": 40.0283,
+   "w": 23.6623,
+   "n": 40.2011,
+   "e": 23.9012,
+   "centres": 5,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "sitia",
+   "name": "Sitia",
+   "country": "Greece",
+   "s": 35.1111,
+   "w": 26.014,
+   "n": 35.274,
+   "e": 26.2334,
+   "centres": 4,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "skiathos",
+   "name": "Skiathos",
+   "country": "Greece",
+   "s": 39.0696,
+   "w": 23.3735,
+   "n": 39.251,
+   "e": 23.5827,
+   "centres": 5,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "skopelos",
+   "name": "Skopelos",
+   "country": "Greece",
+   "s": 39.0203,
+   "w": 23.5778,
+   "n": 39.1895,
+   "e": 23.8311,
+   "centres": 5,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "sparti",
+   "name": "Sparti",
+   "country": "Greece",
+   "s": 36.9968,
+   "w": 22.2913,
+   "n": 37.1475,
+   "e": 22.5217,
+   "centres": 5,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "spetses",
+   "name": "Spetses",
+   "country": "Greece",
+   "s": 37.1736,
+   "w": 23.0595,
+   "n": 37.3419,
+   "e": 23.248,
+   "centres": 5,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "syros",
+   "name": "Syros (Ermoupoli)",
+   "country": "Greece",
+   "s": 37.3523,
+   "w": 24.8163,
+   "n": 37.5176,
+   "e": 25.0324,
+   "centres": 7,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "thasos",
+   "name": "Thasos",
+   "country": "Greece",
+   "s": 40.6488,
+   "w": 24.5483,
+   "n": 40.8492,
+   "e": 24.8489,
+   "centres": 6,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "thiva",
+   "name": "Thiva",
+   "country": "Greece",
+   "s": 38.2338,
+   "w": 23.1798,
+   "n": 38.3949,
+   "e": 23.4034,
+   "centres": 3,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "tinos",
+   "name": "Tinos",
+   "country": "Greece",
+   "s": 37.4608,
+   "w": 25.055,
+   "n": 37.6373,
+   "e": 25.281,
+   "centres": 6,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "tripoligr",
+   "name": "Tripoli",
+   "country": "Greece",
+   "s": 37.4366,
+   "w": 22.2727,
+   "n": 37.5909,
+   "e": 22.4766,
+   "centres": 5,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
+  },
+  {
+   "city": "veria",
+   "name": "Veria",
+   "country": "Greece",
+   "s": 40.4172,
+   "w": 22.0915,
+   "n": 40.628,
+   "e": 22.3023,
+   "centres": 4,
+   "regions": [
+    "greece"
+   ],
+   "continent": "europe"
   }
  ],
  "unplaced": [
@@ -21688,7 +22598,72 @@
     "naxos",
     "rhodes",
     "santorini",
-    "zakynthos"
+    "zakynthos",
+    "aegina",
+    "agiosnikolaos",
+    "agrinio",
+    "aigio",
+    "amfissa",
+    "argos",
+    "arta",
+    "chalkida",
+    "chios",
+    "corinth",
+    "delphi",
+    "edessa",
+    "florina",
+    "giannitsa",
+    "grevena",
+    "hydra",
+    "ierapetra",
+    "igoumenitsa",
+    "ios",
+    "ithaca",
+    "kalambaka",
+    "kalymnos",
+    "karditsa",
+    "karpathos",
+    "karystos",
+    "kassandra",
+    "kastoria",
+    "kefalonia",
+    "kilkis",
+    "kos",
+    "kozani",
+    "lefkada",
+    "lemnos",
+    "livadeia",
+    "loutraki",
+    "messolonghi",
+    "milos",
+    "monemvasia",
+    "mytilene",
+    "nafpaktos",
+    "nafplio",
+    "naousa",
+    "orestiada",
+    "parga",
+    "paros",
+    "patmos",
+    "paxos",
+    "polygyros",
+    "preveza",
+    "ptolemaida",
+    "pyrgos",
+    "rethymno",
+    "samos",
+    "sithonia",
+    "sitia",
+    "skiathos",
+    "skopelos",
+    "sparti",
+    "spetses",
+    "syros",
+    "thasos",
+    "thiva",
+    "tinos",
+    "tripoligr",
+    "veria"
    ],
    "bytes": 342206731
   },
