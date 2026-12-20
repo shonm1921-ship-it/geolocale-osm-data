@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:24:30.620Z",
+ "generated": "2026-12-20T06:25:37.756Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -3070,12 +3070,12 @@
    "w": -82.3993,
    "n": 9.4818,
    "e": -82.1415,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 365,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 367,
    "lines": 21,
    "buildings": 4312,
    "source": "region-2.osm.pbf",
-   "bytes": 58257,
+   "bytes": 58415,
    "rawBytes": 258048,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/bocasdeltoro.sqlite.gz"
   },
@@ -17843,13 +17843,13 @@
    "w": -79.6264,
    "n": 9.0806,
    "e": -79.3999,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 5339,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 5349,
    "lines": 1173,
-   "buildings": 51816,
+   "buildings": 51933,
    "source": "region-2.osm.pbf",
-   "bytes": 717062,
-   "rawBytes": 2469888,
+   "bytes": 718525,
+   "rawBytes": 2486272,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/panamacity.sqlite.gz"
   },
   {
