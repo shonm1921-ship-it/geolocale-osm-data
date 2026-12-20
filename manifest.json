@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:29:30.961Z",
+ "generated": "2026-12-20T07:30:20.982Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -16959,13 +16959,13 @@
    "w": 10.9264,
    "n": 49.5324,
    "e": 11.2337,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 11766,
-   "lines": 6732,
-   "buildings": 185830,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 11767,
+   "lines": 6737,
+   "buildings": 185840,
    "source": "region-0.osm.pbf",
-   "bytes": 2193503,
-   "rawBytes": 8044544,
+   "bytes": 2193187,
+   "rawBytes": 8040448,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/nuremberg.sqlite.gz"
   },
   {
