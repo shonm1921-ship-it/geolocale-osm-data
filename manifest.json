@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:28:36.324Z",
+ "generated": "2026-12-20T07:28:56.093Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2815,13 +2815,13 @@
    "w": 8.4069,
    "n": 52.1206,
    "e": 8.6945,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 32871,
-   "lines": 3955,
-   "buildings": 230631,
-   "source": "region-8.osm.pbf",
-   "bytes": 3145820,
-   "rawBytes": 11653120,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 32886,
+   "lines": 3961,
+   "buildings": 230690,
+   "source": "region-2.osm.pbf",
+   "bytes": 3147778,
+   "rawBytes": 11661312,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/bielefeld.sqlite.gz"
   },
   {
@@ -17656,13 +17656,13 @@
    "w": 8.5781,
    "n": 51.829,
    "e": 8.8615,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 6537,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 6539,
    "lines": 1878,
-   "buildings": 100760,
-   "source": "region-8.osm.pbf",
-   "bytes": 1025381,
-   "rawBytes": 3944448,
+   "buildings": 100796,
+   "source": "region-2.osm.pbf",
+   "bytes": 1026610,
+   "rawBytes": 3952640,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/paderborn.sqlite.gz"
   },
   {
