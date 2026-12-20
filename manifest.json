@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:01:42.625Z",
+ "generated": "2026-12-20T06:02:12.849Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -5909,13 +5909,13 @@
    "w": 130.7527,
    "n": -12.3064,
    "e": 131.052,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 2033,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 2034,
    "lines": 775,
-   "buildings": 30538,
+   "buildings": 31620,
    "source": "region-0.osm.pbf",
-   "bytes": 339491,
-   "rawBytes": 1269760,
+   "bytes": 340359,
+   "rawBytes": 1273856,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/darwin.sqlite.gz"
   },
   {
