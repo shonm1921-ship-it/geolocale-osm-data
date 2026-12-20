@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T08:14:38.198Z",
+ "generated": "2026-12-20T08:16:57.015Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -8595,12 +8595,12 @@
    "w": 11.8153,
    "n": 51.5631,
    "e": 12.0821,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 6661,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 6665,
    "lines": 3275,
-   "buildings": 68937,
+   "buildings": 68955,
    "source": "region-1.osm.pbf",
-   "bytes": 1149082,
+   "bytes": 1150679,
    "rawBytes": 4128768,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/halle.sqlite.gz"
   },
@@ -13933,13 +13933,13 @@
    "w": 11.4885,
    "n": 52.2018,
    "e": 11.7495,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 18949,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 18978,
    "lines": 2633,
-   "buildings": 73810,
+   "buildings": 73848,
    "source": "region-1.osm.pbf",
-   "bytes": 1780079,
-   "rawBytes": 6770688,
+   "bytes": 1782174,
+   "rawBytes": 6782976,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/magdeburg.sqlite.gz"
   },
   {
@@ -25918,13 +25918,13 @@
    "w": 10.6082,
    "n": 52.5074,
    "e": 10.9477,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 7997,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 7995,
    "lines": 1849,
-   "buildings": 58784,
+   "buildings": 58785,
    "source": "region-1.osm.pbf+region-1.osm.pbf",
-   "bytes": 924401,
-   "rawBytes": 3444736,
+   "bytes": 924561,
+   "rawBytes": 3448832,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/wolfsburg.sqlite.gz"
   },
   {
