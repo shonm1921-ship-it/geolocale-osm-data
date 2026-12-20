@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:59:27.407Z",
+ "generated": "2026-12-20T06:59:40.658Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -21634,13 +21634,13 @@
    "w": 10.618,
    "n": 34.8674,
    "e": 10.852,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 1605,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 2108,
    "lines": 726,
-   "buildings": 35175,
+   "buildings": 35178,
    "source": "region-5.osm.pbf",
-   "bytes": 306186,
-   "rawBytes": 1175552,
+   "bytes": 347287,
+   "rawBytes": 1298432,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/sfax.sqlite.gz"
   },
   {
@@ -22314,13 +22314,13 @@
    "w": 10.4519,
    "n": 35.9611,
    "e": 10.7243,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 1555,
-   "lines": 942,
-   "buildings": 9140,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 1554,
+   "lines": 934,
+   "buildings": 9200,
    "source": "region-5.osm.pbf",
-   "bytes": 292850,
-   "rawBytes": 1069056,
+   "bytes": 289609,
+   "rawBytes": 1056768,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/sousse.sqlite.gz"
   },
   {
@@ -24490,13 +24490,13 @@
    "w": 10.0727,
    "n": 36.9454,
    "e": 10.4252,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 8107,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 8114,
    "lines": 1954,
-   "buildings": 60919,
+   "buildings": 60958,
    "source": "region-5.osm.pbf",
-   "bytes": 1045951,
-   "rawBytes": 3563520,
+   "bytes": 1046602,
+   "rawBytes": 3567616,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/tunis.sqlite.gz"
   },
   {
