@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:54:39.494Z",
+ "generated": "2026-12-20T07:55:22.023Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1829,13 +1829,13 @@
    "w": -76.7228,
    "n": 39.4171,
    "e": -76.4889,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 8576,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 8581,
    "lines": 8213,
    "buildings": 357384,
    "source": "region-4.osm.pbf",
-   "bytes": 2011289,
-   "rawBytes": 7856128,
+   "bytes": 2012065,
+   "rawBytes": 7864320,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/baltimore.sqlite.gz"
   },
   {
