@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:16:55.455Z",
+ "generated": "2026-12-20T11:20:17.726Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -4022,12 +4022,12 @@
    "w": -0.5054,
    "n": 49.2597,
    "e": -0.2527,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 11688,
-   "lines": 1931,
-   "buildings": 106083,
+   "lines": 1928,
+   "buildings": 106074,
    "source": "region-7.osm.pbf",
-   "bytes": 1419478,
+   "bytes": 1418982,
    "rawBytes": 4919296,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/caen.sqlite.gz"
   },
@@ -12896,12 +12896,12 @@
    "w": -0.0187,
    "n": 49.5788,
    "e": 0.2806,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 9163,
-   "lines": 2016,
-   "buildings": 127964,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 9165,
+   "lines": 2019,
+   "buildings": 127965,
    "source": "region-7.osm.pbf+region-7.osm.pbf",
-   "bytes": 1112041,
+   "bytes": 1112941,
    "rawBytes": 4005888,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/lehavre.sqlite.gz"
   },
