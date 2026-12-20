@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T09:33:31.281Z",
+ "generated": "2026-12-20T09:33:32.903Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -26224,12 +26224,12 @@
    "w": 166.8456,
    "n": -0.4356,
    "e": 167.0174,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 88,
    "lines": 32,
    "buildings": 2632,
    "source": "region-7.osm.pbf",
-   "bytes": 24381,
+   "bytes": 24385,
    "rawBytes": 126976,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/yaren.sqlite.gz"
   },
