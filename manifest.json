@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:54:24.746Z",
+ "generated": "2026-12-20T10:55:41.541Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -16823,13 +16823,13 @@
    "w": 1.1658,
    "n": 52.719,
    "e": 1.4253,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 3880,
-   "lines": 4121,
-   "buildings": 108323,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 3878,
+   "lines": 4122,
+   "buildings": 108328,
    "source": "region-7.osm.pbf",
-   "bytes": 1089493,
-   "rawBytes": 4214784,
+   "bytes": 1088811,
+   "rawBytes": 4210688,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/norwich.sqlite.gz"
   },
   {
