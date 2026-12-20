@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:53:41.200Z",
+ "generated": "2026-12-20T10:54:24.746Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -197,12 +197,12 @@
    "w": 38.6568,
    "n": 9.1124,
    "e": 38.9412,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 5526,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 5533,
    "lines": 3074,
    "buildings": 41519,
    "source": "region-7.osm.pbf",
-   "bytes": 989536,
+   "bytes": 989695,
    "rawBytes": 3420160,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/addisababa.sqlite.gz"
   },
@@ -1744,12 +1744,12 @@
    "w": 37.2512,
    "n": 11.7574,
    "e": 37.4788,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 503,
    "lines": 95,
    "buildings": 6221,
    "source": "region-7.osm.pbf",
-   "bytes": 126482,
+   "bytes": 126486,
    "rawBytes": 512000,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/bahirdar.sqlite.gz"
   },
@@ -6266,12 +6266,12 @@
    "w": 41.7717,
    "n": 9.6724,
    "e": 41.9433,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 217,
    "lines": 155,
    "buildings": 1941,
    "source": "region-7.osm.pbf",
-   "bytes": 58397,
+   "bytes": 58404,
    "rawBytes": 270336,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/diredawa.sqlite.gz"
   },
