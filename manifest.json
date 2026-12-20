@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:00:08.060Z",
+ "generated": "2026-12-20T12:02:13.576Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -14460,12 +14460,12 @@
    "w": 27.3827,
    "n": -29.2155,
    "e": 27.601,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 1228,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 1230,
    "lines": 777,
-   "buildings": 127749,
+   "buildings": 127968,
    "source": "region-8.osm.pbf+region-8.osm.pbf",
-   "bytes": 425378,
+   "bytes": 425411,
    "rawBytes": 1613824,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/maseru.sqlite.gz"
   },
