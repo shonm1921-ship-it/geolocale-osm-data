@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:58:39.620Z",
+ "generated": "2026-12-20T07:59:24.099Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -945,13 +945,13 @@
    "w": 0.0206,
    "n": 45.7222,
    "e": 0.2567,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 1969,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 1973,
    "lines": 1156,
-   "buildings": 108285,
+   "buildings": 108284,
    "source": "region-4.osm.pbf",
-   "bytes": 532900,
-   "rawBytes": 1900544,
+   "bytes": 533784,
+   "rawBytes": 1904640,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/angouleme.sqlite.gz"
   },
   {
@@ -5008,12 +5008,12 @@
    "w": -0.9951,
    "n": 47.1302,
    "e": -0.7497,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 1660,
    "lines": 1740,
    "buildings": 67177,
    "source": "region-4.osm.pbf+region-4.osm.pbf",
-   "bytes": 504969,
+   "bytes": 505032,
    "rawBytes": 1863680,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/cholet.sqlite.gz"
   },
