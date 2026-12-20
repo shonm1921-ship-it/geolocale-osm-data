@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:23:13.324Z",
+ "generated": "2026-12-20T12:25:47.674Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1404,13 +1404,13 @@
    "w": -57.7365,
    "n": -25.1963,
    "e": -57.4815,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 8462,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 8464,
    "lines": 5559,
    "buildings": 384465,
    "source": "region-8.osm.pbf+region-8.osm.pbf",
-   "bytes": 1649370,
-   "rawBytes": 6307840,
+   "bytes": 1649383,
+   "rawBytes": 6303744,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/asuncion.sqlite.gz"
   },
   {
