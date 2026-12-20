@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:38:41.307Z",
+ "generated": "2026-12-20T07:38:59.292Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -8578,12 +8578,12 @@
    "w": -63.7547,
    "n": 44.7924,
    "e": -63.4703,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 35657,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 35658,
    "lines": 1966,
-   "buildings": 95695,
+   "buildings": 95698,
    "source": "region-4.osm.pbf",
-   "bytes": 2681344,
+   "bytes": 2681700,
    "rawBytes": 10502144,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/halifax.sqlite.gz"
   },
