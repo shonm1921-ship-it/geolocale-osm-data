@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:27:35.395Z",
+ "generated": "2026-12-20T06:27:37.617Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -7830,13 +7830,13 @@
    "w": -3.8375,
    "n": 40.3903,
    "e": -3.6356,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 19321,
-   "lines": 4115,
-   "buildings": 72638,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 19367,
+   "lines": 4108,
+   "buildings": 72702,
    "source": "region-0.osm.pbf",
-   "bytes": 1993805,
-   "rawBytes": 6799360,
+   "bytes": 1999680,
+   "rawBytes": 6819840,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/getafe.sqlite.gz"
   },
   {
@@ -13899,13 +13899,13 @@
    "w": -3.8055,
    "n": 40.5274,
    "e": -3.5876,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 59343,
-   "lines": 8028,
-   "buildings": 135162,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 59465,
+   "lines": 8044,
+   "buildings": 135129,
    "source": "region-0.osm.pbf",
-   "bytes": 6145832,
-   "rawBytes": 20901888,
+   "bytes": 6157032,
+   "rawBytes": 20942848,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/madrid.sqlite.gz"
   },
   {
@@ -15412,13 +15412,13 @@
    "w": -4.0276,
    "n": 40.3984,
    "e": -3.765,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 13234,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 13226,
    "lines": 2845,
-   "buildings": 43836,
+   "buildings": 43831,
    "source": "region-0.osm.pbf",
-   "bytes": 1320439,
-   "rawBytes": 4661248,
+   "bytes": 1320086,
+   "rawBytes": 4657152,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/mostoles.sqlite.gz"
   },
   {
