@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:15:30.849Z",
+ "generated": "2026-12-20T10:16:38.416Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -16857,12 +16857,12 @@
    "w": -16.0735,
    "n": 18.1874,
    "e": -15.8391,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 2402,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 2404,
    "lines": 276,
    "buildings": 270502,
    "source": "region-9.osm.pbf",
-   "bytes": 432192,
+   "bytes": 432288,
    "rawBytes": 1642496,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/nouakchott.sqlite.gz"
   },
