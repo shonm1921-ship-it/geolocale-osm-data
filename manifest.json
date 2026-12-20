@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:35:23.163Z",
+ "generated": "2026-12-20T06:36:11.127Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1999,7 +1999,7 @@
    "w": -16.7843,
    "n": 13.5524,
    "e": -16.5027,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 990,
    "lines": 227,
    "buildings": 97434,
@@ -5773,13 +5773,13 @@
    "w": -17.5872,
    "n": 14.8254,
    "e": -17.3683,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 6878,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 7414,
    "lines": 706,
-   "buildings": 77441,
+   "buildings": 77472,
    "source": "region-2.osm.pbf",
-   "bytes": 741653,
-   "rawBytes": 2318336,
+   "bytes": 781782,
+   "rawBytes": 2449408,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/dakar.sqlite.gz"
   },
   {
@@ -23793,13 +23793,13 @@
    "w": -17.0047,
    "n": 14.8724,
    "e": -16.8403,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 466,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 553,
    "lines": 194,
    "buildings": 8973,
    "source": "region-2.osm.pbf",
-   "bytes": 94097,
-   "rawBytes": 368640,
+   "bytes": 98762,
+   "rawBytes": 397312,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/thies.sqlite.gz"
   },
   {
