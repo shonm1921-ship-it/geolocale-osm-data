@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:28:14.749Z",
+ "generated": "2026-12-20T06:28:57.543Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -5807,13 +5807,13 @@
    "w": 121.1814,
    "n": 39.1174,
    "e": 121.8766,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 1989,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 2003,
    "lines": 4037,
-   "buildings": 27568,
+   "buildings": 27574,
    "source": "region-5.osm.pbf",
-   "bytes": 789380,
-   "rawBytes": 2965504,
+   "bytes": 790373,
+   "rawBytes": 2973696,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/dalian.sqlite.gz"
   },
   {
@@ -21770,13 +21770,13 @@
    "w": 123.2196,
    "n": 41.9874,
    "e": 123.5604,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 1622,
-   "lines": 4493,
+   "lines": 4494,
    "buildings": 7086,
    "source": "region-5.osm.pbf",
-   "bytes": 658303,
-   "rawBytes": 2465792,
+   "bytes": 658563,
+   "rawBytes": 2469888,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/shenyang.sqlite.gz"
   },
   {
