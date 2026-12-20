@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:45:40.877Z",
+ "generated": "2026-12-20T06:46:39.149Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -20937,12 +20937,12 @@
    "w": -84.2514,
    "n": 10.0094,
    "e": -83.9646,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 15172,
-   "lines": 1843,
-   "buildings": 46508,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 15181,
+   "lines": 1839,
+   "buildings": 46502,
    "source": "region-4.osm.pbf",
-   "bytes": 1746287,
+   "bytes": 1746770,
    "rawBytes": 5844992,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/sanjose.sqlite.gz"
   },
