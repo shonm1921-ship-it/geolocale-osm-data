@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:36:13.699Z",
+ "generated": "2026-12-20T07:36:51.311Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -3597,13 +3597,13 @@
    "w": 16.4729,
    "n": 49.2985,
    "e": 16.7899,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 13989,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 13995,
    "lines": 3706,
-   "buildings": 123922,
+   "buildings": 123925,
    "source": "region-4.osm.pbf",
-   "bytes": 1898180,
-   "rawBytes": 6545408,
+   "bytes": 1899639,
+   "rawBytes": 6541312,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/brno.sqlite.gz"
   },
   {
