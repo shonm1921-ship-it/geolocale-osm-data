@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:08:52.310Z",
+ "generated": "2026-12-20T06:09:06.778Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -9241,12 +9241,12 @@
    "w": -158.1303,
    "n": 21.4024,
    "e": -157.6357,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 7449,
    "lines": 2248,
    "buildings": 67855,
    "source": "region-1.osm.pbf",
-   "bytes": 1037878,
+   "bytes": 1037918,
    "rawBytes": 4022272,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/honolulu.sqlite.gz"
   },
@@ -12471,12 +12471,12 @@
    "w": -156.762,
    "n": 21.0683,
    "e": -156.5767,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 374,
    "lines": 189,
    "buildings": 2481,
    "source": "region-1.osm.pbf",
-   "bytes": 76117,
+   "bytes": 76218,
    "rawBytes": 344064,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/lahaina.sqlite.gz"
   },
