@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T09:53:34.497Z",
+ "generated": "2026-12-20T09:58:09.810Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -4685,13 +4685,13 @@
    "w": -80.9425,
    "n": 35.3783,
    "e": -80.6699,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 7765,
-   "lines": 7164,
-   "buildings": 321654,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 7769,
+   "lines": 7170,
+   "buildings": 321683,
    "source": "region-3.osm.pbf+region-3.osm.pbf",
-   "bytes": 2601811,
-   "rawBytes": 10027008,
+   "bytes": 2603153,
+   "rawBytes": 10031104,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/charlotte.sqlite.gz"
   },
   {
