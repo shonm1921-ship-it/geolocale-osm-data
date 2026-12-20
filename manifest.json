@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:18:51.393Z",
+ "generated": "2026-12-20T10:20:03.218Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -9360,12 +9360,12 @@
    "w": -0.5067,
    "n": 42.2112,
    "e": -0.3074,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 3550,
    "lines": 1109,
    "buildings": 9765,
    "source": "region-8.osm.pbf",
-   "bytes": 414517,
+   "bytes": 414513,
    "rawBytes": 1458176,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/huesca.sqlite.gz"
   },
@@ -23691,12 +23691,12 @@
    "w": -1.1954,
    "n": 40.4104,
    "e": -1.0164,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 645,
-   "lines": 316,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 646,
+   "lines": 319,
    "buildings": 4243,
    "source": "region-8.osm.pbf",
-   "bytes": 115406,
+   "bytes": 115610,
    "rawBytes": 458752,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/teruel.sqlite.gz"
   },
@@ -26615,13 +26615,13 @@
    "w": -1.0153,
    "n": 41.7374,
    "e": -0.7741,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 7901,
-   "lines": 3039,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 7905,
+   "lines": 3041,
    "buildings": 17758,
    "source": "region-8.osm.pbf",
-   "bytes": 1136505,
-   "rawBytes": 3858432,
+   "bytes": 1137404,
+   "rawBytes": 3862528,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/zaragoza.sqlite.gz"
   },
   {
