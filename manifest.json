@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:44:07.577Z",
+ "generated": "2026-12-20T07:47:25.202Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1812,13 +1812,13 @@
    "w": 143.7148,
    "n": -37.4629,
    "e": 143.9594,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 1215,
    "lines": 1956,
    "buildings": 28540,
    "source": "region-0.osm.pbf",
-   "bytes": 364092,
-   "rawBytes": 1486848,
+   "bytes": 363468,
+   "rawBytes": 1482752,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/ballarat.sqlite.gz"
   },
   {
@@ -2543,13 +2543,13 @@
    "w": 144.1605,
    "n": -36.6526,
    "e": 144.401,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 1108,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 1114,
    "lines": 1860,
-   "buildings": 19319,
+   "buildings": 19681,
    "source": "region-0.osm.pbf",
-   "bytes": 380838,
-   "rawBytes": 1572864,
+   "bytes": 380859,
+   "rawBytes": 1576960,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/bendigo.sqlite.gz"
   },
   {
@@ -7711,13 +7711,13 @@
    "w": 144.2242,
    "n": -38.0001,
    "e": 144.5737,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 6032,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 6037,
    "lines": 3094,
-   "buildings": 142813,
+   "buildings": 142815,
    "source": "region-0.osm.pbf",
-   "bytes": 1155116,
-   "rawBytes": 4595712,
+   "bytes": 1154615,
+   "rawBytes": 4591616,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/geelong.sqlite.gz"
   },
   {
@@ -14715,13 +14715,13 @@
    "w": 144.8147,
    "n": -37.6996,
    "e": 145.0853,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 20472,
-   "lines": 11937,
-   "buildings": 201502,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 20506,
+   "lines": 11958,
+   "buildings": 202264,
    "source": "region-0.osm.pbf",
-   "bytes": 3442587,
-   "rawBytes": 12427264,
+   "bytes": 3443157,
+   "rawBytes": 12390400,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/melbourne.sqlite.gz"
   },
   {
