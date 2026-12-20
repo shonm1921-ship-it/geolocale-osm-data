@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:09:13.431Z",
+ "generated": "2026-12-20T12:12:24.994Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -26207,12 +26207,12 @@
    "w": 11.4155,
    "n": 3.9684,
    "e": 11.6095,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 23210,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 23211,
    "lines": 1087,
-   "buildings": 360043,
+   "buildings": 360044,
    "source": "region-7.osm.pbf",
-   "bytes": 2037892,
+   "bytes": 2037462,
    "rawBytes": 6889472,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/yaounde.sqlite.gz"
   },
