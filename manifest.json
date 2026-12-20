@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:15:08.706Z",
+ "generated": "2026-12-20T11:15:10.849Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -20308,13 +20308,13 @@
    "w": 0.9733,
    "n": 49.5077,
    "e": 1.1984,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 4884,
-   "lines": 3030,
-   "buildings": 172309,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 4887,
+   "lines": 3036,
+   "buildings": 172307,
    "source": "region-7.osm.pbf",
-   "bytes": 1117075,
-   "rawBytes": 4014080,
+   "bytes": 1119488,
+   "rawBytes": 4018176,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/rouen.sqlite.gz"
   },
   {
