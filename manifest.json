@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:02:13.576Z",
+ "generated": "2026-12-20T12:04:17.323Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -19951,12 +19951,12 @@
    "w": 9.0764,
    "n": 48.5878,
    "e": 9.3131,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 6264,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 6272,
    "lines": 1500,
-   "buildings": 90751,
+   "buildings": 90831,
    "source": "region-8.osm.pbf+region-8.osm.pbf",
-   "bytes": 898498,
+   "bytes": 898784,
    "rawBytes": 3342336,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/reutlingen.sqlite.gz"
   },
