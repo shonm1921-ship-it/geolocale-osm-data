@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:59:40.658Z",
+ "generated": "2026-12-20T07:00:23.559Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2118,13 +2118,13 @@
    "w": -69.4384,
    "n": 10.1524,
    "e": -69.2216,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 1141,
-   "lines": 309,
+   "lines": 315,
    "buildings": 1897,
    "source": "region-4.osm.pbf",
-   "bytes": 179171,
-   "rawBytes": 704512,
+   "bytes": 180026,
+   "rawBytes": 708608,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/barquisimeto.sqlite.gz"
   },
   {
@@ -4328,12 +4328,12 @@
    "w": -66.9825,
    "n": 10.5734,
    "e": -66.7565,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 6949,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 6952,
    "lines": 1287,
-   "buildings": 61576,
+   "buildings": 61577,
    "source": "region-4.osm.pbf",
-   "bytes": 1099357,
+   "bytes": 1099899,
    "rawBytes": 5365760,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/caracas.sqlite.gz"
   },
@@ -5603,12 +5603,12 @@
    "w": -72.598,
    "n": 7.9774,
    "e": -72.407,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 4581,
    "lines": 923,
    "buildings": 103111,
    "source": "region-4.osm.pbf+region-4.osm.pbf",
-   "bytes": 596176,
+   "bytes": 596181,
    "rawBytes": 2019328,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-south-america/cucuta.sqlite.gz"
   },
