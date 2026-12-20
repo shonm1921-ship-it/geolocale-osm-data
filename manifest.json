@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:29:44.572Z",
+ "generated": "2026-12-20T11:32:04.279Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -13576,12 +13576,12 @@
    "w": 13.1148,
    "n": -8.7096,
    "e": 13.4332,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 6033,
-   "lines": 2084,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 6034,
+   "lines": 2089,
    "buildings": 69222,
    "source": "region-7.osm.pbf",
-   "bytes": 827435,
+   "bytes": 828340,
    "rawBytes": 2822144,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/luanda.sqlite.gz"
   },
