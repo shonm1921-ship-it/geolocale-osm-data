@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:18:22.018Z",
+ "generated": "2026-12-20T06:19:15.646Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -13304,13 +13304,13 @@
    "w": -3.146,
    "n": 53.5544,
    "e": -2.751,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 12689,
-   "lines": 6849,
-   "buildings": 325553,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 12687,
+   "lines": 6844,
+   "buildings": 325589,
    "source": "region-4.osm.pbf+region-4.osm.pbf+region-4.osm.pbf",
-   "bytes": 2241366,
-   "rawBytes": 8306688,
+   "bytes": 2243648,
+   "rawBytes": 8314880,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/liverpool.sqlite.gz"
   },
   {
