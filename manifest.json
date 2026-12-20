@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:27:37.617Z",
+ "generated": "2026-12-20T06:27:47.293Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -13763,13 +13763,13 @@
    "w": 6.0018,
    "n": 49.6954,
    "e": 6.2692,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 9070,
-   "lines": 3047,
-   "buildings": 54612,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 9072,
+   "lines": 3051,
+   "buildings": 54643,
    "source": "region-1.osm.pbf",
-   "bytes": 1198568,
-   "rawBytes": 4362240,
+   "bytes": 1199185,
+   "rawBytes": 4370432,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/luxembourg.sqlite.gz"
   },
   {
