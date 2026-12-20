@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:40:17.554Z",
+ "generated": "2026-12-20T07:40:39.499Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -775,13 +775,13 @@
    "w": 5.2535,
    "n": 52.26,
    "e": 5.5434,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 4324,
-   "lines": 5470,
-   "buildings": 229044,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 4327,
+   "lines": 5471,
+   "buildings": 229061,
    "source": "region-1.osm.pbf+region-1.osm.pbf+region-1.osm.pbf",
-   "bytes": 1436947,
-   "rawBytes": 5939200,
+   "bytes": 1437652,
+   "rawBytes": 5943296,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/amersfoort.sqlite.gz"
   },
   {
@@ -1251,13 +1251,13 @@
    "w": 5.7877,
    "n": 52.0574,
    "e": 6.0327,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 4763,
-   "lines": 3993,
-   "buildings": 189724,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 4768,
+   "lines": 3991,
+   "buildings": 189864,
    "source": "region-1.osm.pbf",
-   "bytes": 1144293,
-   "rawBytes": 4370432,
+   "bytes": 1143764,
+   "rawBytes": 4366336,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/arnhem.sqlite.gz"
   },
   {
