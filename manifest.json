@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:13:07.445Z",
+ "generated": "2026-12-20T11:14:24.858Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -25986,13 +25986,13 @@
    "w": 114.0718,
    "n": 30.7199,
    "e": 114.4842,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 4741,
-   "lines": 9067,
-   "buildings": 40758,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 4747,
+   "lines": 9134,
+   "buildings": 40799,
    "source": "region-8.osm.pbf",
-   "bytes": 1624453,
-   "rawBytes": 6045696,
+   "bytes": 1627816,
+   "rawBytes": 6057984,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/wuhan.sqlite.gz"
   },
   {
