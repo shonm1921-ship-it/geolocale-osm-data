@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:28:04.091Z",
+ "generated": "2026-12-20T06:28:14.749Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2917,12 +2917,12 @@
    "w": -2.0606,
    "n": 52.6304,
    "e": -1.6674,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 50586,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 50584,
    "lines": 11856,
    "buildings": 502909,
    "source": "region-4.osm.pbf+region-4.osm.pbf+region-4.osm.pbf+region-4.osm.pbf",
-   "bytes": 5928214,
+   "bytes": 5929041,
    "rawBytes": 22564864,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/birmingham.sqlite.gz"
   },
