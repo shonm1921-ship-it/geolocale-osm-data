@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:26:26.556Z",
+ "generated": "2026-12-20T06:27:35.395Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -5552,13 +5552,13 @@
    "w": -1.694,
    "n": 52.501,
    "e": -1.3746,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 3919,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 3927,
    "lines": 2863,
-   "buildings": 185838,
+   "buildings": 185840,
    "source": "region-4.osm.pbf+region-4.osm.pbf",
-   "bytes": 947037,
-   "rawBytes": 3551232,
+   "bytes": 948447,
+   "rawBytes": 3559424,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/coventry.sqlite.gz"
   },
   {
