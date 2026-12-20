@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T09:31:05.631Z",
+ "generated": "2026-12-20T09:31:53.352Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1013,13 +1013,13 @@
    "w": 47.4367,
    "n": -18.8084,
    "e": 47.6298,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 4882,
-   "lines": 1003,
-   "buildings": 182822,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 4906,
+   "lines": 905,
+   "buildings": 184148,
    "source": "region-3.osm.pbf",
-   "bytes": 723650,
-   "rawBytes": 2596864,
+   "bytes": 720015,
+   "rawBytes": 2588672,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/antananarivo.sqlite.gz"
   },
   {
