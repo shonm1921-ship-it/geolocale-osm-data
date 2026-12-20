@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:16:38.416Z",
+ "generated": "2026-12-20T10:17:07.919Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -14562,13 +14562,13 @@
    "w": 132.6089,
    "n": 33.9574,
    "e": 132.8671,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 2319,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 2332,
    "lines": 2391,
-   "buildings": 68658,
+   "buildings": 69336,
    "source": "region-8.osm.pbf",
-   "bytes": 565760,
-   "rawBytes": 2306048,
+   "bytes": 567262,
+   "rawBytes": 2314240,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/matsuyama.sqlite.gz"
   },
   {
@@ -23096,12 +23096,12 @@
    "w": 133.9614,
    "n": 34.4234,
    "e": 134.1866,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 3516,
    "lines": 3612,
    "buildings": 45968,
    "source": "region-8.osm.pbf",
-   "bytes": 871304,
+   "bytes": 871206,
    "rawBytes": 3497984,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/takamatsu.sqlite.gz"
   },
