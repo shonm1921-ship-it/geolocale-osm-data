@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:06:39.398Z",
+ "generated": "2026-12-20T06:07:28.059Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -15582,13 +15582,13 @@
    "w": 7.4615,
    "n": 52.0398,
    "e": 7.7543,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 11460,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 11464,
    "lines": 3785,
-   "buildings": 132137,
+   "buildings": 132133,
    "source": "region-1.osm.pbf",
-   "bytes": 1656673,
-   "rawBytes": 6066176,
+   "bytes": 1659018,
+   "rawBytes": 6062080,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/munster.sqlite.gz"
   },
   {
