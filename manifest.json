@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:10:57.827Z",
+ "generated": "2026-12-20T06:11:07.045Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -18914,12 +18914,12 @@
    "w": 168.2243,
    "n": -17.6393,
    "e": 168.4087,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 574,
    "lines": 41,
    "buildings": 33200,
    "source": "region-5.osm.pbf",
-   "bytes": 130502,
+   "bytes": 130510,
    "rawBytes": 495616,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/portvila.sqlite.gz"
   },
