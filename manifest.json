@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:15:40.160Z",
+ "generated": "2026-12-20T06:15:42.555Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2968,12 +2968,12 @@
    "w": -15.6838,
    "n": 11.9574,
    "e": -15.5105,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 237,
    "lines": 100,
    "buildings": 35976,
    "source": "region-4.osm.pbf",
-   "bytes": 98637,
+   "bytes": 98645,
    "rawBytes": 397312,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/bissau.sqlite.gz"
   },
