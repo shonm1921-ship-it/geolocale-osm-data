@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:03:28.167Z",
+ "generated": "2026-12-20T07:04:26.785Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1540,13 +1540,13 @@
    "w": 3.4509,
    "n": 47.8677,
    "e": 3.6831,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 1573,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 1572,
    "lines": 1049,
    "buildings": 42452,
    "source": "region-3.osm.pbf",
-   "bytes": 379944,
-   "rawBytes": 1413120,
+   "bytes": 379808,
+   "rawBytes": 1409024,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/auxerre.sqlite.gz"
   },
   {
@@ -6181,13 +6181,13 @@
    "w": 4.9026,
    "n": 47.4074,
    "e": 5.1588,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 10687,
-   "lines": 2527,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 10691,
+   "lines": 2528,
    "buildings": 90311,
    "source": "region-3.osm.pbf",
-   "bytes": 1272108,
-   "rawBytes": 4415488,
+   "bytes": 1272642,
+   "rawBytes": 4423680,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/dijon.sqlite.gz"
   },
   {
