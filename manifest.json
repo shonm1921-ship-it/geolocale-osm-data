@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T09:33:32.903Z",
+ "generated": "2026-12-20T09:33:40.292Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -21209,12 +21209,12 @@
    "w": 6.6226,
    "n": 0.4154,
    "e": 6.8124,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 339,
    "lines": 106,
    "buildings": 12736,
    "source": "region-7.osm.pbf",
-   "bytes": 80103,
+   "bytes": 80106,
    "rawBytes": 315392,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/saotome.sqlite.gz"
   },
