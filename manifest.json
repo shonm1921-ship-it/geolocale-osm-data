@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T08:21:02.149Z",
+ "generated": "2026-12-20T08:21:21.065Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1268,13 +1268,13 @@
    "w": 2.6523,
    "n": 50.3584,
    "e": 2.8858,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 4611,
-   "lines": 1462,
-   "buildings": 77571,
+   "lines": 1476,
+   "buildings": 77568,
    "source": "region-1.osm.pbf",
-   "bytes": 654534,
-   "rawBytes": 2314240,
+   "bytes": 657951,
+   "rawBytes": 2326528,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/arras.sqlite.gz"
   },
   {
@@ -13134,13 +13134,13 @@
    "w": 2.9188,
    "n": 50.7124,
    "e": 3.1982,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 12840,
-   "lines": 4449,
-   "buildings": 335103,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 12843,
+   "lines": 4456,
+   "buildings": 335104,
    "source": "region-1.osm.pbf",
-   "bytes": 2281242,
-   "rawBytes": 7901184,
+   "bytes": 2282939,
+   "rawBytes": 7909376,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/lille.sqlite.gz"
   },
   {
@@ -24983,12 +24983,12 @@
    "w": 3.3788,
    "n": 50.4334,
    "e": 3.6291,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 2704,
    "lines": 1895,
    "buildings": 158376,
    "source": "region-1.osm.pbf",
-   "bytes": 683239,
+   "bytes": 683649,
    "rawBytes": 2682880,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/valenciennes.sqlite.gz"
   },
