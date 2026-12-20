@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:16:00.752Z",
+ "generated": "2026-12-20T07:16:56.226Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -8153,13 +8153,13 @@
    "w": -85.7721,
    "n": 43.0574,
    "e": -85.5329,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 3816,
-   "lines": 2271,
-   "buildings": 105940,
+   "lines": 2272,
+   "buildings": 106707,
    "source": "region-3.osm.pbf",
-   "bytes": 818988,
-   "rawBytes": 3440640,
+   "bytes": 820081,
+   "rawBytes": 3448832,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/grandrapids.sqlite.gz"
   },
   {
