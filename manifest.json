@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:50:30.163Z",
+ "generated": "2026-12-20T07:50:50.740Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2458,12 +2458,12 @@
    "w": 6.7432,
    "n": 47.7054,
    "e": 6.9705,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 2702,
    "lines": 2307,
    "buildings": 48658,
    "source": "region-0.osm.pbf",
-   "bytes": 642918,
+   "bytes": 642931,
    "rawBytes": 2367488,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/belfort.sqlite.gz"
   },
@@ -2713,12 +2713,12 @@
    "w": 5.8702,
    "n": 47.3083,
    "e": 6.1236,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 7718,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 7719,
    "lines": 1406,
    "buildings": 70723,
    "source": "region-0.osm.pbf",
-   "bytes": 961335,
+   "bytes": 961142,
    "rawBytes": 3481600,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/besancon.sqlite.gz"
   },
