@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:03:23.677Z",
+ "generated": "2026-12-20T06:03:33.151Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -23317,12 +23317,12 @@
    "w": 172.8536,
    "n": 1.4484,
    "e": 173.2144,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 304,
    "lines": 97,
    "buildings": 16755,
    "source": "region-1.osm.pbf",
-   "bytes": 63102,
+   "bytes": 63110,
    "rawBytes": 262144,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/tarawa.sqlite.gz"
   },
