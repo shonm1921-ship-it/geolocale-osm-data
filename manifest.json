@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T08:56:54.726Z",
+ "generated": "2026-12-20T08:57:37.671Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -6963,13 +6963,13 @@
    "w": 10.8773,
    "n": 49.6566,
    "e": 11.128,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 7818,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 7820,
    "lines": 2615,
-   "buildings": 94840,
+   "buildings": 94843,
    "source": "region-0.osm.pbf+region-0.osm.pbf",
-   "bytes": 1170458,
-   "rawBytes": 4325376,
+   "bytes": 1170722,
+   "rawBytes": 4329472,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/erlangen.sqlite.gz"
   },
   {
