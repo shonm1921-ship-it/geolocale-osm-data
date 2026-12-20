@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:20:21.542Z",
+ "generated": "2026-12-20T11:21:31.421Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -8901,12 +8901,12 @@
    "w": 9.0854,
    "n": 49.2097,
    "e": 9.3217,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 4009,
    "lines": 2409,
-   "buildings": 105501,
+   "buildings": 105541,
    "source": "region-8.osm.pbf",
-   "bytes": 784475,
+   "bytes": 784438,
    "rawBytes": 2875392,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/heilbronn.sqlite.gz"
   },
@@ -22586,13 +22586,13 @@
    "w": 9.0098,
    "n": 48.8764,
    "e": 9.3169,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 25870,
-   "lines": 5603,
-   "buildings": 233845,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 25894,
+   "lines": 5604,
+   "buildings": 233883,
    "source": "region-8.osm.pbf",
-   "bytes": 3350416,
-   "rawBytes": 12013568,
+   "bytes": 3352243,
+   "rawBytes": 12017664,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/stuttgart.sqlite.gz"
   },
   {
