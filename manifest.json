@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:56:01.519Z",
+ "generated": "2026-12-20T11:57:41.805Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1931,12 +1931,12 @@
    "w": -115.8133,
    "n": 51.3154,
    "e": -115.3858,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 877,
    "lines": 365,
-   "buildings": 2302,
+   "buildings": 2306,
    "source": "region-8.osm.pbf+region-8.osm.pbf",
-   "bytes": 166662,
+   "bytes": 166714,
    "rawBytes": 692224,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/banff.sqlite.gz"
   },
@@ -4107,13 +4107,13 @@
    "w": -114.2681,
    "n": 51.1194,
    "e": -113.9229,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 30401,
-   "lines": 2954,
-   "buildings": 268984,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 30409,
+   "lines": 2951,
+   "buildings": 268988,
    "source": "region-8.osm.pbf",
-   "bytes": 2793815,
-   "rawBytes": 10600448,
+   "bytes": 2794252,
+   "rawBytes": 10616832,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/calgary.sqlite.gz"
   },
   {
@@ -6725,12 +6725,12 @@
    "w": -113.7313,
    "n": 53.6346,
    "e": -113.1827,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 35601,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 35606,
    "lines": 4332,
    "buildings": 378201,
    "source": "region-8.osm.pbf",
-   "bytes": 3558525,
+   "bytes": 3557926,
    "rawBytes": 13635584,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/edmonton.sqlite.gz"
   },
