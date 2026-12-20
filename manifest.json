@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:25:23.987Z",
+ "generated": "2026-12-20T11:25:32.120Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -9071,13 +9071,13 @@
    "w": 132.3544,
    "n": 34.5054,
    "e": 132.5646,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 7536,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 7632,
    "lines": 2892,
-   "buildings": 306276,
+   "buildings": 306494,
    "source": "region-8.osm.pbf",
-   "bytes": 1235943,
-   "rawBytes": 4616192,
+   "bytes": 1246081,
+   "rawBytes": 4640768,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/hiroshima.sqlite.gz"
   },
   {
@@ -11570,12 +11570,12 @@
    "w": 130.6488,
    "n": 34.0027,
    "e": 131.0395,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 4452,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 4453,
    "lines": 5193,
-   "buildings": 65277,
+   "buildings": 65858,
    "source": "region-8.osm.pbf+region-8.osm.pbf",
-   "bytes": 1096755,
+   "bytes": 1097145,
    "rawBytes": 4317184,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/kitakyushu.sqlite.gz"
   },
@@ -17129,13 +17129,13 @@
    "w": 133.8281,
    "n": 34.7621,
    "e": 134.0519,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 14221,
-   "lines": 3719,
-   "buildings": 431282,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 14226,
+   "lines": 3728,
+   "buildings": 431266,
    "source": "region-8.osm.pbf",
-   "bytes": 1893385,
-   "rawBytes": 6967296,
+   "bytes": 1896423,
+   "rawBytes": 6995968,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/okayama.sqlite.gz"
   },
   {
