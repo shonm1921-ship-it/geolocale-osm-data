@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:04:26.785Z",
+ "generated": "2026-12-20T07:04:28.782Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11043,13 +11043,13 @@
    "w": -119.6876,
    "n": 50.0074,
    "e": -119.2454,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 1753,
    "lines": 657,
-   "buildings": 53405,
-   "source": "region-3.osm.pbf",
-   "bytes": 425527,
-   "rawBytes": 1654784,
+   "buildings": 53403,
+   "source": "region-2.osm.pbf",
+   "bytes": 425209,
+   "rawBytes": 1650688,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/kelowna.sqlite.gz"
   },
   {
