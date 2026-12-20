@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:55:07.780Z",
+ "generated": "2026-12-20T06:55:26.510Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -5042,12 +5042,12 @@
    "w": 106.3685,
    "n": 29.7394,
    "e": 106.6585,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 2963,
-   "lines": 6382,
-   "buildings": 13140,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 2964,
+   "lines": 6384,
+   "buildings": 13142,
    "source": "region-0.osm.pbf",
-   "bytes": 1007978,
+   "bytes": 1005558,
    "rawBytes": 3895296,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/chongqing.sqlite.gz"
   },
