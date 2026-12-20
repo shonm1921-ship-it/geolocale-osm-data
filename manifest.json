@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:43:45.374Z",
+ "generated": "2026-12-20T10:46:20.202Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1030,12 +1030,12 @@
    "w": -90.8508,
    "n": 14.6607,
    "e": -90.6051,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 2215,
    "lines": 366,
    "buildings": 43374,
    "source": "region-8.osm.pbf",
-   "bytes": 347288,
+   "bytes": 347299,
    "rawBytes": 1380352,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/antiguaguatemala.sqlite.gz"
   },
@@ -8272,12 +8272,12 @@
    "w": -90.6176,
    "n": 14.7094,
    "e": -90.4074,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 8509,
    "lines": 1858,
    "buildings": 62464,
    "source": "region-8.osm.pbf",
-   "bytes": 1080961,
+   "bytes": 1081006,
    "rawBytes": 3878912,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/guatemalacity.sqlite.gz"
   },
@@ -17826,12 +17826,12 @@
    "w": -91.3422,
    "n": 14.8396,
    "e": -91.0692,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 1707,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 1708,
    "lines": 122,
    "buildings": 54044,
    "source": "region-8.osm.pbf",
-   "bytes": 328456,
+   "bytes": 328999,
    "rawBytes": 1241088,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/panajachel.sqlite.gz"
   },
