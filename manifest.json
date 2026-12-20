@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:54:39.334Z",
+ "generated": "2026-12-20T06:54:57.359Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -21090,13 +21090,13 @@
    "w": -3.935,
    "n": 43.5494,
    "e": -3.6822,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 8289,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 8313,
    "lines": 2116,
-   "buildings": 29270,
+   "buildings": 29267,
    "source": "region-1.osm.pbf",
-   "bytes": 1014389,
-   "rawBytes": 3731456,
+   "bytes": 1016099,
+   "rawBytes": 3739648,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/santander.sqlite.gz"
   },
   {
