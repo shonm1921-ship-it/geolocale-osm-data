@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:59:24.099Z",
+ "generated": "2026-12-20T07:59:37.883Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -4736,13 +4736,13 @@
    "w": 61.192,
    "n": 55.3074,
    "e": 61.638,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 7534,
-   "lines": 4589,
-   "buildings": 108786,
-   "source": "region-1.osm.pbf",
-   "bytes": 1742302,
-   "rawBytes": 6971392,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 7535,
+   "lines": 4607,
+   "buildings": 108844,
+   "source": "region-2.osm.pbf",
+   "bytes": 1744763,
+   "rawBytes": 6983680,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-russia/chelyabinsk.sqlite.gz"
   },
   {
@@ -24592,13 +24592,13 @@
    "w": 65.3858,
    "n": 57.2374,
    "e": 65.8242,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 4335,
-   "lines": 2200,
-   "buildings": 64099,
-   "source": "region-1.osm.pbf",
-   "bytes": 933769,
-   "rawBytes": 3534848,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 4341,
+   "lines": 2199,
+   "buildings": 64229,
+   "source": "region-2.osm.pbf",
+   "bytes": 938551,
+   "rawBytes": 3543040,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-russia/tyumen.sqlite.gz"
   },
   {
@@ -26326,13 +26326,13 @@
    "w": 60.4168,
    "n": 56.9727,
    "e": 60.7582,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 11259,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 11302,
    "lines": 4397,
-   "buildings": 56315,
-   "source": "region-1.osm.pbf",
-   "bytes": 1880018,
-   "rawBytes": 7254016,
+   "buildings": 56351,
+   "source": "region-2.osm.pbf",
+   "bytes": 1884159,
+   "rawBytes": 7282688,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-russia/yekaterinburg.sqlite.gz"
   },
   {
