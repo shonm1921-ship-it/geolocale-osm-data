@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T09:10:38.058Z",
+ "generated": "2026-12-20T09:10:50.342Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -15378,12 +15378,12 @@
    "w": 43.1714,
    "n": -11.5976,
    "e": 43.3338,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 630,
    "lines": 30,
    "buildings": 22552,
    "source": "region-8.osm.pbf",
-   "bytes": 97016,
+   "bytes": 97020,
    "rawBytes": 393216,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/moroni.sqlite.gz"
   },
