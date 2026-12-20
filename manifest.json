@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T08:05:16.834Z",
+ "generated": "2026-12-20T08:06:08.849Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11281,12 +11281,12 @@
    "w": 9.9984,
    "n": 54.4244,
    "e": 10.2621,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 8619,
-   "lines": 2198,
-   "buildings": 83368,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 8624,
+   "lines": 2192,
+   "buildings": 83878,
    "source": "region-1.osm.pbf",
-   "bytes": 1197750,
+   "bytes": 1198439,
    "rawBytes": 4136960,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/kiel.sqlite.gz"
   },
@@ -13610,13 +13610,13 @@
    "w": 10.5704,
    "n": 54.007,
    "e": 10.973,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 17974,
-   "lines": 3461,
-   "buildings": 129997,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 17976,
+   "lines": 3460,
+   "buildings": 130005,
    "source": "region-1.osm.pbf+region-1.osm.pbf",
-   "bytes": 1936140,
-   "rawBytes": 6860800,
+   "bytes": 1935679,
+   "rawBytes": 6864896,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/lubeck.sqlite.gz"
   },
   {
