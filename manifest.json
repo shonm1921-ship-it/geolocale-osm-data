@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:22:39.746Z",
+ "generated": "2026-12-20T11:25:23.987Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -12879,12 +12879,12 @@
    "w": 16.0485,
    "n": 51.2756,
    "e": 16.3118,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 1514,
-   "lines": 1235,
+   "lines": 1236,
    "buildings": 28826,
    "source": "region-9.osm.pbf",
-   "bytes": 369417,
+   "bytes": 369476,
    "rawBytes": 1392640,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/legnica.sqlite.gz"
   },
@@ -25969,13 +25969,13 @@
    "w": 16.8427,
    "n": 51.2134,
    "e": 17.222,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 18621,
-   "lines": 4983,
-   "buildings": 202490,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 18631,
+   "lines": 4994,
+   "buildings": 202429,
    "source": "region-9.osm.pbf",
-   "bytes": 2668131,
-   "rawBytes": 9437184,
+   "bytes": 2670214,
+   "rawBytes": 9445376,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/wroclaw.sqlite.gz"
   },
   {
