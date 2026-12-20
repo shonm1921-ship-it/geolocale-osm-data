@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:13:14.799Z",
+ "generated": "2026-12-20T06:13:21.865Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -13967,12 +13967,12 @@
    "w": 170.9821,
    "n": 7.1838,
    "e": 171.4479,
-   "osm_date": "2026-12-05T21:22:02Z",
+   "osm_date": "2026-12-19T21:20:56Z",
    "places": 137,
    "lines": 17,
    "buildings": 4804,
-   "source": "region-1.osm.pbf",
-   "bytes": 35203,
+   "source": "region-2.osm.pbf",
+   "bytes": 35196,
    "rawBytes": 159744,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/majuro.sqlite.gz"
   },
