@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T08:02:58.454Z",
+ "generated": "2026-12-20T08:03:09.343Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1846,13 +1846,13 @@
    "w": -8.096,
    "n": 12.7324,
    "e": -7.9065,
-   "osm_date": "2026-12-05T21:22:02Z",
-   "places": 5497,
-   "lines": 761,
-   "buildings": 412872,
-   "source": "region-8.osm.pbf",
-   "bytes": 797226,
-   "rawBytes": 2760704,
+   "osm_date": "2026-12-19T21:20:56Z",
+   "places": 5503,
+   "lines": 762,
+   "buildings": 414124,
+   "source": "region-2.osm.pbf",
+   "bytes": 799886,
+   "rawBytes": 2777088,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/bamako.sqlite.gz"
   },
   {
