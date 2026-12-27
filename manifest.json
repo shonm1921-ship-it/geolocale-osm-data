@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:27:29.346Z",
+ "generated": "2026-12-27T09:27:41.648Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -25867,13 +25867,13 @@
    "w": -97.3248,
    "n": 49.9664,
    "e": -96.9014,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 6159,
-   "lines": 4526,
-   "buildings": 222627,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 6162,
+   "lines": 4502,
+   "buildings": 222623,
    "source": "region-7.osm.pbf",
-   "bytes": 1384935,
-   "rawBytes": 5214208,
+   "bytes": 1388781,
+   "rawBytes": 5238784,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/winnipeg.sqlite.gz"
   },
   {
