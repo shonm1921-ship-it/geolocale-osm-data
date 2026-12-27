@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T10:01:46.468Z",
+ "generated": "2026-12-27T10:02:23.543Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -6198,12 +6198,12 @@
    "w": 125.4619,
    "n": -8.4476,
    "e": 125.6781,
-   "osm_date": "2026-12-19T21:20:56Z",
+   "osm_date": "2026-12-26T21:21:21Z",
    "places": 946,
    "lines": 226,
    "buildings": 75170,
    "source": "region-9.osm.pbf",
-   "bytes": 213315,
+   "bytes": 213309,
    "rawBytes": 786432,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/dili.sqlite.gz"
   },
