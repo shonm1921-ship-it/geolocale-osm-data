@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T11:35:23.789Z",
+ "generated": "2026-12-27T11:37:30.325Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -503,13 +503,13 @@
    "w": -1.9545,
    "n": 39.0625,
    "e": -1.7692,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 24380,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 24383,
    "lines": 825,
-   "buildings": 8122,
+   "buildings": 8123,
    "source": "region-9.osm.pbf",
-   "bytes": 1638693,
-   "rawBytes": 6066176,
+   "bytes": 1639061,
+   "rawBytes": 6074368,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/albacete.sqlite.gz"
   },
   {
