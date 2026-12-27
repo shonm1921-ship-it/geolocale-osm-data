@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T11:16:06.049Z",
+ "generated": "2026-12-27T11:18:53.584Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -10414,12 +10414,12 @@
    "w": 17.9166,
    "n": 51.83,
    "e": 18.2061,
-   "osm_date": "2026-12-19T21:20:56Z",
+   "osm_date": "2026-12-26T21:21:21Z",
    "places": 1911,
    "lines": 958,
-   "buildings": 47296,
+   "buildings": 47297,
    "source": "region-9.osm.pbf",
-   "bytes": 450665,
+   "bytes": 450674,
    "rawBytes": 1703936,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/kalisz.sqlite.gz"
   },
@@ -18965,12 +18965,12 @@
    "w": 16.7832,
    "n": 52.5023,
    "e": 17.0804,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 27385,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 27391,
    "lines": 2965,
-   "buildings": 135081,
+   "buildings": 135093,
    "source": "region-9.osm.pbf",
-   "bytes": 2825345,
+   "bytes": 2824460,
    "rawBytes": 9768960,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/poznan.sqlite.gz"
   },
