@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T07:00:20.300Z",
+ "generated": "2026-12-27T07:00:44.101Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -13491,12 +13491,12 @@
    "w": -1.7904,
    "n": 37.7495,
    "e": -1.6051,
-   "osm_date": "2026-12-19T21:20:56Z",
+   "osm_date": "2026-12-26T21:21:21Z",
    "places": 515,
    "lines": 650,
    "buildings": 6507,
    "source": "region-0.osm.pbf",
-   "bytes": 137059,
+   "bytes": 137078,
    "rawBytes": 524288,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/lorca.sqlite.gz"
   },
@@ -15599,13 +15599,13 @@
    "w": -1.2411,
    "n": 38.0758,
    "e": -1.0323,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 6558,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 6564,
    "lines": 2396,
-   "buildings": 41872,
+   "buildings": 41884,
    "source": "region-0.osm.pbf",
-   "bytes": 810730,
-   "rawBytes": 2801664,
+   "bytes": 812303,
+   "rawBytes": 2805760,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/murcia.sqlite.gz"
   },
   {
