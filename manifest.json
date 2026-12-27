@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T08:20:02.575Z",
+ "generated": "2026-12-27T08:20:45.308Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -24830,12 +24830,12 @@
    "w": 87.3066,
    "n": 44.0474,
    "e": 87.7634,
-   "osm_date": "2026-12-19T21:20:56Z",
+   "osm_date": "2026-12-26T21:21:21Z",
    "places": 1631,
    "lines": 3757,
    "buildings": 23019,
    "source": "region-1.osm.pbf",
-   "bytes": 645597,
+   "bytes": 645566,
    "rawBytes": 2330624,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/urumqi.sqlite.gz"
   },
