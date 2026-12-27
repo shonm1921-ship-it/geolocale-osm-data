@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:58:28.062Z",
+ "generated": "2026-12-27T09:58:46.730Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -16279,13 +16279,13 @@
    "w": -77.6044,
    "n": 25.1504,
    "e": -77.1856,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 1334,
-   "lines": 540,
-   "buildings": 72722,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 1359,
+   "lines": 541,
+   "buildings": 72795,
    "source": "region-9.osm.pbf",
-   "bytes": 357964,
-   "rawBytes": 1400832,
+   "bytes": 360837,
+   "rawBytes": 1413120,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/nassau.sqlite.gz"
   },
   {
