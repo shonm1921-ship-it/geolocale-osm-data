@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:20:50.400Z",
+ "generated": "2026-12-27T09:21:41.786Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -5093,13 +5093,13 @@
    "w": 2.9826,
    "n": 45.8786,
    "e": 3.2141,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 5882,
-   "lines": 2387,
-   "buildings": 131935,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 5886,
+   "lines": 2379,
+   "buildings": 131936,
    "source": "region-0.osm.pbf",
-   "bytes": 983172,
-   "rawBytes": 3751936,
+   "bytes": 983735,
+   "rawBytes": 3764224,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/clermontferrand.sqlite.gz"
   },
   {
@@ -20529,13 +20529,13 @@
    "w": 4.274,
    "n": 45.5386,
    "e": 4.498,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 4101,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 4102,
    "lines": 1272,
-   "buildings": 102777,
+   "buildings": 102785,
    "source": "region-0.osm.pbf+region-0.osm.pbf",
-   "bytes": 790717,
-   "rawBytes": 2985984,
+   "bytes": 792625,
+   "rawBytes": 2998272,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/saintetienne.sqlite.gz"
   },
   {
