@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T08:16:14.869Z",
+ "generated": "2026-12-27T08:17:01.262Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -14868,13 +14868,13 @@
    "w": 6.0728,
    "n": 49.1876,
    "e": 6.3304,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 14978,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 14980,
    "lines": 2939,
    "buildings": 100611,
    "source": "region-5.osm.pbf",
-   "bytes": 1671956,
-   "rawBytes": 5832704,
+   "bytes": 1672129,
+   "rawBytes": 5836800,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/metz.sqlite.gz"
   },
   {
@@ -16041,13 +16041,13 @@
    "w": 6.0571,
    "n": 48.7656,
    "e": 6.3031,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 21554,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 21547,
    "lines": 1385,
    "buildings": 116876,
    "source": "region-5.osm.pbf",
-   "bytes": 1819356,
-   "rawBytes": 6344704,
+   "bytes": 1818572,
+   "rawBytes": 6348800,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/nancy.sqlite.gz"
   },
   {
