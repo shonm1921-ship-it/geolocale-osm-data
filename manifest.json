@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T08:34:35.220Z",
+ "generated": "2026-12-27T08:36:12.512Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -19254,13 +19254,13 @@
    "w": 125.5933,
    "n": 39.1066,
    "e": 125.8767,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 6469,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 6506,
    "lines": 3039,
    "buildings": 136102,
    "source": "region-6.osm.pbf",
-   "bytes": 1122572,
-   "rawBytes": 4702208,
+   "bytes": 1127127,
+   "rawBytes": 4710400,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/pyongyang.sqlite.gz"
   },
   {
