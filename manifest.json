@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T07:27:56.514Z",
+ "generated": "2026-12-27T07:28:01.854Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11366,12 +11366,12 @@
    "w": -76.9118,
    "n": 18.1217,
    "e": -76.6833,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 2107,
-   "lines": 728,
-   "buildings": 166102,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 2109,
+   "lines": 724,
+   "buildings": 166399,
    "source": "region-6.osm.pbf",
-   "bytes": 538377,
+   "bytes": 538332,
    "rawBytes": 2101248,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-central-america/kingston.sqlite.gz"
   },
