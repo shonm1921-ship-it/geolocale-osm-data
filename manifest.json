@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:25:31.217Z",
+ "generated": "2026-12-27T09:26:12.761Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -9649,12 +9649,12 @@
    "w": 11.2719,
    "n": 48.8425,
    "e": 11.5483,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 10987,
-   "lines": 2214,
-   "buildings": 74038,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 10985,
+   "lines": 2213,
+   "buildings": 74175,
    "source": "region-0.osm.pbf",
-   "bytes": 1106216,
+   "bytes": 1106386,
    "rawBytes": 4284416,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/ingolstadt.sqlite.gz"
   },
@@ -15548,13 +15548,13 @@
    "w": 11.43,
    "n": 48.2375,
    "e": 11.716,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 48316,
-   "lines": 6736,
-   "buildings": 231066,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 48703,
+   "lines": 6740,
+   "buildings": 231085,
    "source": "region-0.osm.pbf",
-   "bytes": 5424450,
-   "rawBytes": 19296256,
+   "bytes": 5448226,
+   "rawBytes": 19386368,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/munich.sqlite.gz"
   },
   {
@@ -20716,13 +20716,13 @@
    "w": 12.909,
    "n": 47.8935,
    "e": 13.1842,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 12341,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 12346,
    "lines": 3853,
-   "buildings": 81806,
+   "buildings": 81856,
    "source": "region-0.osm.pbf+region-0.osm.pbf",
-   "bytes": 1568030,
-   "rawBytes": 5791744,
+   "bytes": 1568683,
+   "rawBytes": 5783552,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/salzburg.sqlite.gz"
   },
   {
