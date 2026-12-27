@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T08:55:29.172Z",
+ "generated": "2026-12-27T08:57:10.168Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -18404,13 +18404,13 @@
    "w": -112.1548,
    "n": 33.6004,
    "e": -111.8452,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 18311,
-   "lines": 7521,
-   "buildings": 413053,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 21795,
+   "lines": 7548,
+   "buildings": 413088,
    "source": "region-6.osm.pbf",
-   "bytes": 3230294,
-   "rawBytes": 12238848,
+   "bytes": 3427698,
+   "rawBytes": 13021184,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/phoenix.sqlite.gz"
   },
   {
@@ -21413,12 +21413,12 @@
    "w": -111.9845,
    "n": 35.013,
    "e": -111.5581,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 426,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 427,
    "lines": 647,
-   "buildings": 12729,
+   "buildings": 12753,
    "source": "region-6.osm.pbf",
-   "bytes": 204587,
+   "bytes": 204993,
    "rawBytes": 847872,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/sedona.sqlite.gz"
   },
@@ -24439,13 +24439,13 @@
    "w": -111.0566,
    "n": 32.3874,
    "e": -110.7504,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 24050,
-   "lines": 3482,
-   "buildings": 278217,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 24061,
+   "lines": 3501,
+   "buildings": 278291,
    "source": "region-6.osm.pbf",
-   "bytes": 2490415,
-   "rawBytes": 9285632,
+   "bytes": 2493740,
+   "rawBytes": 9302016,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/tucson.sqlite.gz"
   },
   {
