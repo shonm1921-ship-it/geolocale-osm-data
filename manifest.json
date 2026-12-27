@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:15:24.154Z",
+ "generated": "2026-12-27T09:16:35.986Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11196,12 +11196,12 @@
    "w": 32.4071,
    "n": 15.7124,
    "e": 32.6376,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 7126,
-   "lines": 632,
-   "buildings": 1087089,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 7123,
+   "lines": 633,
+   "buildings": 1097311,
    "source": "region-5.osm.pbf",
-   "bytes": 1221562,
+   "bytes": 1221428,
    "rawBytes": 4263936,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/khartoum.sqlite.gz"
   },
