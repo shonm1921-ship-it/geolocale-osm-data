@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T07:48:44.734Z",
+ "generated": "2026-12-27T07:48:47.430Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -809,13 +809,13 @@
    "w": 2.1519,
    "n": 49.9811,
    "e": 2.4066,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-26T21:21:21Z",
    "places": 4717,
    "lines": 2644,
-   "buildings": 121010,
+   "buildings": 121009,
    "source": "region-6.osm.pbf",
-   "bytes": 868032,
-   "rawBytes": 3170304,
+   "bytes": 868215,
+   "rawBytes": 3166208,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/amiens.sqlite.gz"
   },
   {
@@ -5297,13 +5297,13 @@
    "w": 2.7037,
    "n": 49.4853,
    "e": 2.9299,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 2585,
-   "lines": 921,
-   "buildings": 51523,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 2586,
+   "lines": 922,
+   "buildings": 51520,
    "source": "region-6.osm.pbf",
-   "bytes": 428530,
-   "rawBytes": 1597440,
+   "bytes": 429136,
+   "rawBytes": 1601536,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/compiegne.sqlite.gz"
   },
   {
