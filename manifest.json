@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T07:12:38.876Z",
+ "generated": "2026-12-27T07:13:23.693Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -18013,12 +18013,12 @@
    "w": 89.2706,
    "n": 27.5618,
    "e": 89.583,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 530,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 531,
    "lines": 90,
    "buildings": 15664,
    "source": "region-6.osm.pbf",
-   "bytes": 168418,
+   "bytes": 168497,
    "rawBytes": 643072,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/paro.sqlite.gz"
   },
@@ -23810,12 +23810,12 @@
    "w": 89.5421,
    "n": 27.5827,
    "e": 89.7476,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-26T21:21:21Z",
    "places": 2479,
    "lines": 119,
    "buildings": 18548,
    "source": "region-6.osm.pbf",
-   "bytes": 303109,
+   "bytes": 303110,
    "rawBytes": 1048576,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-asia/thimphu.sqlite.gz"
   },
