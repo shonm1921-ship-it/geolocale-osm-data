@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:18:35.761Z",
+ "generated": "2026-12-27T09:18:46.666Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -21396,13 +21396,13 @@
    "w": -122.4865,
    "n": 47.7439,
    "e": -122.187,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 17955,
-   "lines": 5655,
-   "buildings": 282902,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 17953,
+   "lines": 5666,
+   "buildings": 282896,
    "source": "region-6.osm.pbf",
-   "bytes": 2620614,
-   "rawBytes": 9895936,
+   "bytes": 2621287,
+   "rawBytes": 9904128,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/seattle.sqlite.gz"
   },
   {
@@ -22399,13 +22399,13 @@
    "w": -117.545,
    "n": 47.7606,
    "e": -117.139,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-26T21:21:21Z",
    "places": 3742,
-   "lines": 2077,
-   "buildings": 126291,
+   "lines": 2121,
+   "buildings": 126288,
    "source": "region-6.osm.pbf",
-   "bytes": 838835,
-   "rawBytes": 3235840,
+   "bytes": 842218,
+   "rawBytes": 3260416,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/spokane.sqlite.gz"
   },
   {
