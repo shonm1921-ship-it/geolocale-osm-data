@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T07:00:44.101Z",
+ "generated": "2026-12-27T07:01:06.369Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -1115,12 +1115,12 @@
    "w": -171.8794,
    "n": -13.7546,
    "e": -171.6826,
-   "osm_date": "2026-12-12T21:21:21Z",
+   "osm_date": "2026-12-26T21:21:21Z",
    "places": 992,
    "lines": 170,
    "buildings": 22924,
    "source": "region-6.osm.pbf",
-   "bytes": 181321,
+   "bytes": 181317,
    "rawBytes": 663552,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/apia.sqlite.gz"
   },
