@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T08:17:18.898Z",
+ "generated": "2026-12-27T08:18:25.837Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -9887,12 +9887,12 @@
    "w": -110.9676,
    "n": 43.6554,
    "e": -110.6689,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 491,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 488,
    "lines": 791,
-   "buildings": 11728,
+   "buildings": 11723,
    "source": "region-5.osm.pbf",
-   "bytes": 340350,
+   "bytes": 340185,
    "rawBytes": 1740800,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/jackson.sqlite.gz"
   },
