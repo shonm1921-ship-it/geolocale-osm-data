@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:56:35.112Z",
+ "generated": "2026-12-27T09:57:03.915Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -6045,13 +6045,13 @@
    "w": -105.1326,
    "n": 39.8344,
    "e": -104.8654,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 28176,
-   "lines": 9226,
-   "buildings": 320107,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 28187,
+   "lines": 9232,
+   "buildings": 320105,
    "source": "region-6.osm.pbf",
-   "bytes": 3428129,
-   "rawBytes": 12980224,
+   "bytes": 3431608,
+   "rawBytes": 13000704,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-north-america/denver.sqlite.gz"
   },
   {
