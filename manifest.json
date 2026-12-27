@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T07:44:42.680Z",
+ "generated": "2026-12-27T07:45:17.757Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -19968,13 +19968,13 @@
    "w": -22.1634,
    "n": 64.2234,
    "e": -21.7216,
-   "osm_date": "2026-12-12T21:21:21Z",
-   "places": 38176,
-   "lines": 1222,
-   "buildings": 44920,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 38238,
+   "lines": 1224,
+   "buildings": 44937,
    "source": "region-6.osm.pbf",
-   "bytes": 2469544,
-   "rawBytes": 9822208,
+   "bytes": 2477031,
+   "rawBytes": 9834496,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/reykjavik.sqlite.gz"
   },
   {
