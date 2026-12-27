@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T07:01:39.249Z",
+ "generated": "2026-12-27T07:02:10.111Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -13440,12 +13440,12 @@
    "w": -0.3133,
    "n": 51.6106,
    "e": 0.1006,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 88891,
-   "lines": 35045,
-   "buildings": 754882,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 88936,
+   "lines": 35068,
+   "buildings": 755757,
    "source": "region-1.osm.pbf",
-   "bytes": 13621110,
+   "bytes": 13626369,
    "rawBytes": 46538752,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/london.sqlite.gz"
   },
