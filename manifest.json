@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T07:34:24.539Z",
+ "generated": "2026-12-27T07:36:45.809Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2730,13 +2730,13 @@
    "w": 3.1204,
    "n": 43.4298,
    "e": 3.3287,
-   "osm_date": "2026-12-19T21:20:56Z",
+   "osm_date": "2026-12-26T21:21:21Z",
    "places": 1176,
-   "lines": 1525,
+   "lines": 1541,
    "buildings": 93578,
    "source": "region-3.osm.pbf",
-   "bytes": 418365,
-   "rawBytes": 1536000,
+   "bytes": 419881,
+   "rawBytes": 1540096,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/beziers.sqlite.gz"
   },
   {
@@ -15310,13 +15310,13 @@
    "w": 3.7233,
    "n": 43.7005,
    "e": 4.0081,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 11159,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 11197,
    "lines": 3578,
-   "buildings": 238638,
+   "buildings": 238629,
    "source": "region-3.osm.pbf",
-   "bytes": 1793743,
-   "rawBytes": 6418432,
+   "bytes": 1797316,
+   "rawBytes": 6438912,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/montpellier.sqlite.gz"
   },
   {
@@ -16687,13 +16687,13 @@
    "w": 4.2662,
    "n": 43.9115,
    "e": 4.4815,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 2295,
-   "lines": 1595,
-   "buildings": 88426,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 2296,
+   "lines": 1584,
+   "buildings": 88477,
    "source": "region-3.osm.pbf",
-   "bytes": 563219,
-   "rawBytes": 1998848,
+   "bytes": 562908,
+   "rawBytes": 1990656,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/nimes.sqlite.gz"
   },
   {
@@ -18200,13 +18200,13 @@
    "w": 2.7943,
    "n": 42.7886,
    "e": 2.9951,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 3172,
-   "lines": 2004,
-   "buildings": 153233,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 3178,
+   "lines": 2010,
+   "buildings": 153227,
    "source": "region-3.osm.pbf",
-   "bytes": 897866,
-   "rawBytes": 3452928,
+   "bytes": 900386,
+   "rawBytes": 3469312,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/perpignan.sqlite.gz"
   },
   {
