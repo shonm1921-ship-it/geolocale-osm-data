@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T08:54:13.816Z",
+ "generated": "2026-12-27T08:55:29.172Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -18217,13 +18217,13 @@
    "w": 115.6686,
    "n": -31.6776,
    "e": 115.9721,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 16056,
-   "lines": 14135,
-   "buildings": 179588,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 16079,
+   "lines": 14137,
+   "buildings": 180170,
    "source": "region-7.osm.pbf",
-   "bytes": 2881563,
-   "rawBytes": 10153984,
+   "bytes": 2884055,
+   "rawBytes": 10158080,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-australia-oceania/perth.sqlite.gz"
   },
   {
