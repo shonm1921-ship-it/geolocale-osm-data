@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T07:46:35.605Z",
+ "generated": "2026-12-27T07:47:09.600Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -690,13 +690,13 @@
    "w": 5.0547,
    "n": 52.464,
    "e": 5.4231,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 3997,
-   "lines": 5543,
-   "buildings": 200549,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 4000,
+   "lines": 5562,
+   "buildings": 200548,
    "source": "region-1.osm.pbf+region-1.osm.pbf+region-1.osm.pbf",
-   "bytes": 1368181,
-   "rawBytes": 5390336,
+   "bytes": 1371419,
+   "rawBytes": 5406720,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/almere.sqlite.gz"
   },
   {
@@ -860,13 +860,13 @@
    "w": 4.7597,
    "n": 52.4669,
    "e": 5.0777,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 40041,
-   "lines": 23121,
-   "buildings": 374232,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 40083,
+   "lines": 23129,
+   "buildings": 374234,
    "source": "region-1.osm.pbf+region-1.osm.pbf",
-   "bytes": 7049966,
-   "rawBytes": 27705344,
+   "bytes": 7055337,
+   "rawBytes": 27734016,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/amsterdam.sqlite.gz"
   },
   {
@@ -24864,13 +24864,13 @@
    "w": 4.9245,
    "n": 52.1884,
    "e": 5.2837,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 13278,
-   "lines": 16132,
-   "buildings": 383080,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 13291,
+   "lines": 16145,
+   "buildings": 383085,
    "source": "region-1.osm.pbf+region-1.osm.pbf",
-   "bytes": 4090664,
-   "rawBytes": 16474112,
+   "bytes": 4093980,
+   "rawBytes": 16494592,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/utrecht.sqlite.gz"
   },
   {
