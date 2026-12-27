@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T07:28:01.854Z",
+ "generated": "2026-12-27T07:28:38.362Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2985,12 +2985,12 @@
    "w": 21.241,
    "n": 41.1056,
    "e": 21.4259,
-   "osm_date": "2026-12-19T21:20:56Z",
+   "osm_date": "2026-12-26T21:21:21Z",
    "places": 394,
    "lines": 182,
    "buildings": 5222,
    "source": "region-7.osm.pbf",
-   "bytes": 93994,
+   "bytes": 93986,
    "rawBytes": 380928,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/bitola.sqlite.gz"
   },
@@ -22144,13 +22144,13 @@
    "w": 21.2753,
    "n": 42.0804,
    "e": 21.5772,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 5114,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 5128,
    "lines": 900,
-   "buildings": 29391,
+   "buildings": 29436,
    "source": "region-7.osm.pbf",
-   "bytes": 665155,
-   "rawBytes": 2326528,
+   "bytes": 668161,
+   "rawBytes": 2334720,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/skopje.sqlite.gz"
   },
   {
