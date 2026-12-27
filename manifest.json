@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T11:23:38.660Z",
+ "generated": "2026-12-27T11:29:17.196Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -2645,12 +2645,12 @@
    "w": 5.1563,
    "n": 60.5374,
    "e": 5.5061,
-   "osm_date": "2026-12-19T21:20:56Z",
+   "osm_date": "2026-12-26T21:21:21Z",
    "places": 8770,
    "lines": 3447,
    "buildings": 133060,
    "source": "region-9.osm.pbf",
-   "bytes": 1531600,
+   "bytes": 1531682,
    "rawBytes": 5459968,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/bergen.sqlite.gz"
   },
@@ -2662,12 +2662,12 @@
    "w": 5.1596,
    "n": 60.5324,
    "e": 5.4844,
-   "osm_date": "2026-12-19T21:20:56Z",
+   "osm_date": "2026-12-26T21:21:21Z",
    "places": 7138,
    "lines": 3106,
    "buildings": 117919,
    "source": "region-9.osm.pbf",
-   "bytes": 1308470,
+   "bytes": 1308517,
    "rawBytes": 4775936,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/bergenno.sqlite.gz"
   },
@@ -22433,12 +22433,12 @@
    "w": 5.5444,
    "n": 59.0374,
    "e": 5.8801,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 8934,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 8937,
    "lines": 1098,
    "buildings": 76359,
    "source": "region-9.osm.pbf",
-   "bytes": 897193,
+   "bytes": 897614,
    "rawBytes": 3297280,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-europe/stavanger.sqlite.gz"
   },
