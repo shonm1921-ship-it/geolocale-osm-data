@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:05:39.552Z",
+ "generated": "2026-12-27T09:06:57.159Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0",
  "cities": [
   {
@@ -11315,12 +11315,12 @@
    "w": 29.9916,
    "n": -1.8596,
    "e": 30.2056,
-   "osm_date": "2026-12-19T21:20:56Z",
-   "places": 2314,
+   "osm_date": "2026-12-26T21:21:21Z",
+   "places": 2299,
    "lines": 360,
-   "buildings": 259974,
+   "buildings": 259945,
    "source": "region-1.osm.pbf",
-   "bytes": 520151,
+   "bytes": 518680,
    "rawBytes": 1830912,
    "url": "https://github.com/shonm1921-ship-it/geolocale-osm-data/releases/download/cities-africa/kigali.sqlite.gz"
   },
